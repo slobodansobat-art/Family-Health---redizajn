@@ -62,6 +62,9 @@
     </li>
     {%- endfor %}
   </ul>
+  {%- if d.prikaziJos %}
+  <button type="button" class="dugme dugme--obrub blog-lista__jos" data-blog-jos hidden>{{ d.prikaziJos }}</button>
+  {%- endif %}
   {%- if d.napomena %}
   <p class="blog-lista__napomena">{{ d.napomena }}</p>
   {%- endif %}

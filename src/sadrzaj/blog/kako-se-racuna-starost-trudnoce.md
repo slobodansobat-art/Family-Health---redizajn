@@ -12,6 +12,7 @@ slikaOpis: "Kalendar trudnoće i snimak ultrazvuka (privremena AI fotografija)"
 istaknuto: true
 kalkulatorTrudnoce: true
 predlogTeme: false
+staraAdresa: "/kako-se-racuna-starost-trudnoce-istine-zablude-i-sve-sto-treba-da-znate/"
 ---
 Kada lekar kaže da ste „u desetoj nedelji“, beba je zapravo stara oko osam nedelja. Razlog je jednostavan: trudnoća se ne računa od začeća, već od prvog dana poslednje menstruacije.
 

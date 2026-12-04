@@ -42,6 +42,10 @@
   {%- if opisStranice %}
   <meta property="og:description" content="{{ opisStranice }}">
   {%- endif %}
+  {%- if telo == "clanak" and slika %}
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="{{ podesavanja.sajt.url }}{{ slika }}">
+  {%- endif %}
   {%- if imaCanonical %}
   <meta property="og:url" content="{{ podesavanja.sajt.url }}{{ page.url }}">
   {%- endif %}

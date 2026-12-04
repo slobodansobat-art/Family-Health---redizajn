@@ -99,7 +99,8 @@ a.blog-stavka__unutra:hover .blog-stavka__naslov { color: var(--ljubicasta-600);
 .clanak-sadrzaj-mobilni__lista .clanak-sadrzaj__kalkulator { color: var(--ljubicasta-600); font-weight: 600; }
 
 /* Tekst članka (Markdown iz CMS-a) */
-.clanak-telo { font-size: 18px; line-height: 1.7; color: var(--tekst); }
+.clanak-telo { font-size: 18px; line-height: 1.7; color: var(--tekst); overflow-wrap: break-word; }
+.clanak-telo a { overflow-wrap: anywhere; }
 .clanak-telo p, .clanak-telo ul, .clanak-telo ol { margin: 0 0 20px; }
 .clanak-telo ul, .clanak-telo ol { padding-left: 1.3em; }
 .clanak-telo li + li { margin-top: .4em; }
@@ -107,6 +108,14 @@ a.blog-stavka__unutra:hover .blog-stavka__naslov { color: var(--ljubicasta-600);
 .clanak-telo h2 { margin: 36px 0 12px; font-family: var(--font-naslov); font-size: 30px; line-height: 1.2; color: var(--ljubicasta-800); scroll-margin-top: 24px; }
 .clanak-telo h3 { margin: 28px 0 10px; font-family: var(--font-naslov); font-size: 24px; line-height: 1.25; color: var(--ljubicasta-800); }
 .clanak-telo > :first-child { margin-top: 0; }
+.blog-lista__jos { display: flex; margin: 28px auto 0; }
+.blog-lista__jos[hidden] { display: none; }
+.clanak-naslovna { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; margin: 0 0 32px; border-radius: 24px; background: var(--ljubicasta-50); }
+.clanak-telo img { display: block; max-width: 100%; height: auto; margin: 28px auto; border-radius: 18px; }
+.clanak-telo a { color: var(--ljubicasta-600); text-underline-offset: 3px; }
+.clanak-telo table { width: 100%; margin: 0 0 24px; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
+.clanak-telo th, .clanak-telo td { padding: 10px 12px; border-bottom: 1px solid var(--linija-svetla); text-align: left; vertical-align: top; }
+.clanak-telo th { font-weight: 600; }
 /* Citat (> u Markdown-u) = istaknut okvir, npr. poziv na Harmony test */
 .clanak-telo blockquote { margin: 32px 0; padding: 22px 24px; border-radius: 22px; background: var(--mint-50); font-size: 16px; line-height: 1.55; }
 .clanak-telo blockquote p { margin: 0; }

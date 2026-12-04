@@ -21,7 +21,8 @@
     "sve": "Sve",
     "kategorije": ["Trudnoća", "Prenatalni testovi", "Matične ćelije", "Onkogenetika", "Genetika"],
     "oznakaPredloga": "[predlog teme]",
-    "napomena": "Tri članka su sa postojećeg bloga. Ostalo su predlozi tema koje direktno podržavaju prodaju, po jedna do dve za svaku oblast."
+  "prikaziJos": "Prikaži još članaka",
+    "napomena": ""
   },
   "clanak": {
     "putanja": "Blog",

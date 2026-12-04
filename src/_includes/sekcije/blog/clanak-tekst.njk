@@ -23,7 +23,7 @@
     <h1 id="clanak-naslov" class="clanak-zaglavlje__naslov">{{ naslov }}</h1>
     {%- if opis %}<p class="clanak-zaglavlje__opis">{{ opis }}</p>{% endif %}
     <p class="clanak-zaglavlje__meta">
-      <span class="clanak-zaglavlje__autor-slika" aria-hidden="true"></span>
+      {%- if autor %}<span class="clanak-zaglavlje__autor-slika" aria-hidden="true"></span>{% endif %}
       <span>
         {%- if autor %}{{ autor }}{% if autorUloga %}, {{ autorUloga }}{% endif %} · {% endif -%}
         {%- if datum %}<time datetime="{{ datum | isoDatum }}">{{ datum | mesecGodina }}</time>{% endif -%}
@@ -58,6 +58,9 @@
           <ul class="clanak-sadrzaj-mobilni__lista">{{ linkoviSadrzaja | safe }}</ul>
         </nav>
       </details>
+      {%- endif %}
+      {%- if slika %}
+      <img src="{{ slika }}" alt="{{ slikaOpis }}" class="clanak-naslovna" width="1600" height="1000" decoding="async" fetchpriority="high">
       {%- endif %}
       <div class="clanak-telo">
         {{ tekstClanka | safe }}

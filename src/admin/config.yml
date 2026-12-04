@@ -878,6 +878,10 @@ collections:
                 label: Oznaka predloga
                 required: false
                 widget: string
+              - name: prikaziJos
+                label: Prikazi jos
+                required: false
+                widget: string
               - name: napomena
                 label: Napomena
                 required: false

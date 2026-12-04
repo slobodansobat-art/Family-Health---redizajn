@@ -24,10 +24,35 @@
     var cipovi = Array.prototype.slice.call(filter.querySelectorAll("[data-kategorija]"));
     var stavke = Array.prototype.slice.call(ul.querySelectorAll("[data-kategorija]"));
 
+    // "Prikaži još": prvo se vidi KORAK članaka, dugme otkriva sledećih KORAK.
+    // Bez JS-a dugme ostaje skriveno, a lista je cela.
+    var KORAK = 12;
+    var jos = lista.querySelector("[data-blog-jos]");
+    var tema = "";
+    var prikazano = KORAK;
+    function osveziListu() {
+      var uTemi = stavke.filter(function (s) { return !tema || s.getAttribute("data-kategorija") === tema; });
+      stavke.forEach(function (s) { s.hidden = true; });
+      uTemi.forEach(function (s, i) { s.hidden = i >= prikazano; });
+      if (jos) jos.hidden = uTemi.length <= prikazano;
+    }
+    if (jos) {
+      jos.addEventListener("click", function () {
+        var prvaNova = stavke.filter(function (s) { return s.hidden && (!tema || s.getAttribute("data-kategorija") === tema); })[0];
+        prikazano += KORAK;
+        osveziListu();
+        // Fokus na prvi novi članak, da korisnik tastature ne izgubi mesto
+        var a = prvaNova && prvaNova.querySelector("a, div");
+        if (a && a.tagName === "A") a.focus();
+      });
+    }
+    osveziListu();
+
     function izaberi(cip) {
-      var tema = cip.getAttribute("data-kategorija");
+      tema = cip.getAttribute("data-kategorija");
       cipovi.forEach(function (c) { c.setAttribute("aria-pressed", c === cip ? "true" : "false"); });
-      stavke.forEach(function (s) { s.hidden = !!tema && s.getAttribute("data-kategorija") !== tema; });
+      prikazano = KORAK;
+      osveziListu();
       // Kratka animacija pojave liste
       ul.classList.remove("pojava");
       void ul.offsetWidth;
