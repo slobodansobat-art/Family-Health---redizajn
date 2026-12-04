@@ -228,6 +228,27 @@ html:not(.js) .zm-ras__panel + .zm-ras__panel { margin-top: 48px; }
 .zm-faq__odgovor > * + * { margin-top: .8em; }
 .zm-faq__partneri-red { font-size: 13px; color: var(--tekst-blag); }
 
+/* --- HVALA posle prijave (/skola-za-trudnice/hvala/) ---------------------- */
+.zm-hvala { min-height: 640px; }
+.zm-hvala__unutra { display: flex; flex-wrap: wrap; align-items: center; gap: 40px 72px; padding-top: 72px; padding-bottom: 96px; }
+.zm-hvala__tekst { flex: 1.1 1 500px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.zm-hvala__bedz { position: relative; flex-shrink: 0; }
+.zm-hvala__kvacica { position: absolute; right: -6px; bottom: -2px; }
+.zm-hvala__kvacica circle { fill: var(--zm-tirkiz-tamni); stroke: var(--bela); stroke-width: 3; transform-box: fill-box; transform-origin: center; animation: zm-hvala-krug .5s .2s cubic-bezier(.4, 0, .2, 1) both; }
+.zm-hvala__kvacica path { fill: none; stroke: var(--bela); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 30; animation: zm-hvala-kvacica .5s .55s cubic-bezier(.4, 0, .2, 1) both; }
+@keyframes zm-hvala-krug { from { transform: scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes zm-hvala-kvacica { from { stroke-dashoffset: 30; } to { stroke-dashoffset: 0; } }
+.zm-hvala__naslov { margin-top: 6px; }
+.zm-hvala__akcije { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 10px; }
+.zm-hvala__akcije .dugme { min-height: 54px; padding: 16px 26px; }
+.zm-hvala__kartica { flex: 1 1 400px; min-width: 0; padding: 32px 34px 14px; border-radius: 32px; background: var(--bela); box-shadow: var(--zm-senka-kartica); }
+.zm-hvala__podnaslov { font-family: var(--font-naslov); font-weight: 400; font-size: 32px; line-height: 1.1; color: var(--zm-naslov); }
+.zm-hvala__koraci { list-style: none; margin-top: 14px; }
+.zm-hvala__koraci li { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-top: 1px solid var(--zm-linija); }
+.zm-hvala__koraci .zm-kako__broj { flex-shrink: 0; }
+.zm-hvala__ime { display: block; font-size: 17px; font-weight: 600; color: var(--zm-naslov); }
+.zm-hvala__opis { display: block; margin-top: 2px; color: var(--tekst-blag); }
+
 /* ==========================================================================
    MOBILNI (ispod 960px)
    ========================================================================== */
@@ -288,6 +309,23 @@ html:not(.js) .zm-ras__panel + .zm-ras__panel { margin-top: 48px; }
   .zm-pred__zvanje { font-size: 13px; }
   .zm-pred__tema { margin-top: 4px; font-size: 13px; }
 
+  /* Hvala posle prijave */
+  .zm-hvala { min-height: 0; }
+  .zm-hvala__unutra { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 18px; padding-top: 24px; padding-bottom: 40px; }
+  .zm-hvala__tekst { flex: none; gap: 12px; }
+  .zm-hvala__kvacica { width: 38px; height: 38px; right: -6px; bottom: -4px; }
+  .zm-hvala__naslov { margin-top: 4px; }
+  .zm-hvala__akcije { flex-direction: column; align-items: stretch; gap: 12px; margin-top: 6px; }
+  .zm-hvala__akcije .dugme { min-height: 52px; padding: 15px; }
+  .zm-hvala__akcije .zm-hero__instagram { text-align: center; }
+  .zm-hvala__kartica { flex: none; padding: 20px 20px 6px; border-radius: 24px; box-shadow: none; }
+  .zm-hvala__podnaslov { font-size: 26px; }
+  .zm-hvala__koraci { margin-top: 8px; }
+  .zm-hvala__koraci li { gap: 12px; padding: 14px 0; }
+  .zm-hvala__koraci .zm-kako__broj { width: 32px; height: 32px; }
+  .zm-hvala__ime { font-size: 16px; }
+  .zm-hvala__opis { font-size: 15px; }
+
   /* Kako funkcioniše */
   .zm-kako { margin-top: 24px; }
   .zm-kako > .kontejner { padding-block: 28px; }
@@ -320,4 +358,5 @@ html:not(.js) .zm-ras__panel + .zm-ras__panel { margin-top: 48px; }
 /* "Smanji pokrete": bez mehurića (ukras), na svim širinama */
 @media (prefers-reduced-motion: reduce) {
   .zm-hero .zm-mehuri { display: none; }
+  .zm-hvala__kvacica circle, .zm-hvala__kvacica path { animation: none; }
 }

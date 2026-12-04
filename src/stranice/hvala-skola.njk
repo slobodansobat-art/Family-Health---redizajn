@@ -1,15 +1,24 @@
 ---
 # Stranica posle prijave za školu Zdravo mama (forma "zdravo-mama" vodi ovde).
-# Isti izgled kao /hvala/, drugi tekst: bez poziva telefonom (forma škole nema telefon).
-# Sadržaj: src/sadrzaj/stranice/hvala-skola.json
+# U stilu škole (boje, logo, mehurići); bez poziva telefonom (forma škole nema telefon).
+# Sadržaj: src/sadrzaj/stranice/hvala-skola.json · Sekcija: sekcije/zdravo-mama/hvala.njk
 kljuc: hvala-skola
 permalink: /skola-za-trudnice/hvala/
 bezIndeksiranja: true
 izostaviIzMape: true
-telo: hvala
+telo: zdravo-mama
 zaglavlje:
   tema: svetla
   oblast: trudnoca
   nazad: /skola-za-trudnice/
+  prekidacMobilni: false
+  linkovi:
+    - { tekst: "Raspored", link: "/skola-za-trudnice/#raspored" }
+    - { tekst: "Predavači", link: "/skola-za-trudnice/#predavaci" }
+    - { tekst: "Česta pitanja", link: "/skola-za-trudnice/#zm-faq-naslov" }
+  dugme: { tekst: "Nazad na školu", link: "/skola-za-trudnice/" }
+donjaTraka: { tekst: "Kontakt", link: "/kontakt/" }
 ---
-{% include "sekcije/hvala/potvrda.njk" %}
+<div class="zm">
+{% include "sekcije/zdravo-mama/hvala.njk" %}
+</div>

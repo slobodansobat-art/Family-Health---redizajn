@@ -1,0 +1,49 @@
+{#- ZDRAVO MAMA · Hvala posle prijave (/skola-za-trudnice/hvala/), u stilu škole:
+    breskva pozadina sa krugom i mehurićima, logo škole sa kvačicom, naslov,
+    dugmad i bela kartica "Šta sledi" sa koracima.
+    Sadržaj: stranice.hvalaSkola.potvrda (tekst) + stranice.zdravoMama.hero (logo, oznaka)
+    Stil: css/stranice/zdravo-mama.css (.zm-hvala) -#}
+{%- from "makroi/osnovni.njk" import slika -%}
+{%- set d = stranice.hvalaSkola.potvrda -%}
+{%- set h = stranice.zdravoMama.hero -%}
+<section class="zm-hero zm-hvala" aria-labelledby="zm-hvala-naslov">
+  {% include "sekcije/zdravo-mama/pozadina.njk" %}
+
+  <div class="kontejner zm-hvala__unutra">
+    <div class="zm-hvala__tekst">
+      <div class="zm-hero__skola">
+        <span class="zm-hvala__bedz">
+          <span class="zm-hero__logo">{{ slika(h.logoSlika, h.logoSlikaOpis, "zm-hero__logo-slika", 132, 132, ucitavanje="eager") }}</span>
+          <svg class="zm-hvala__kvacica" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="21"></circle><path d="M15 24.5 l6 6 l12 -13"></path></svg>
+        </span>
+        <p class="zm-hero__oznaka">{{ h.oznaka }}<span>{{ h.oznakaTekst }}</span></p>
+      </div>
+
+      <h1 id="zm-hvala-naslov" class="zm-hero__naslov zm-hvala__naslov">{{ d.naslov }}</h1>
+      {%- if d.tekstMdMobilni %}
+      <p class="zm-hero__uvod samo-desktop">{{ d.tekstMd | mdRed | safe }}</p>
+      <p class="zm-hero__uvod samo-mobilni">{{ d.tekstMdMobilni | mdRed | safe }}</p>
+      {%- else %}
+      <p class="zm-hero__uvod">{{ d.tekstMd | mdRed | safe }}</p>
+      {%- endif %}
+
+      <div class="zm-hvala__akcije">
+        <a href="{{ d.dugmeGlavno.link }}" class="dugme zm-dugme">{{ d.dugmeGlavno.tekst }}</a>
+        <a href="{{ d.dugmeSporedno.link }}" class="zm-hero__instagram">{{ d.dugmeSporedno.tekst }}</a>
+      </div>
+    </div>
+
+    <div class="zm-hvala__kartica">
+      <h2 class="zm-hvala__podnaslov">{{ d.sledi.naslov }}</h2>
+      <ol class="zm-hvala__koraci">
+        {%- for k in d.sledi.koraci %}
+        <li>
+          <span class="zm-kako__broj" aria-hidden="true">{{ loop.index }}</span>
+          <span><strong class="zm-hvala__ime">{{ k.naslov }}</strong>
+          {%- if k.tekstMobilni %}<span class="zm-hvala__opis samo-desktop">{{ k.tekst }}</span><span class="zm-hvala__opis samo-mobilni">{{ k.tekstMobilni }}</span>{% else %}<span class="zm-hvala__opis">{{ k.tekst }}</span>{% endif %}</span>
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+  </div>
+</section>
