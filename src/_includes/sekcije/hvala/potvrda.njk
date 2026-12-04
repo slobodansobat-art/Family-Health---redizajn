@@ -1,6 +1,7 @@
 {#- HVALA · potvrda slanja + "šta sledi"
-    Sadržaj: stranice.hvala.potvrda   ·   Stil: css/stranice/hvala.css -#}
-{%- set d = stranice.hvala.potvrda -%}
+    Koriste je /hvala/ (sve forme) i /skola-za-trudnice/hvala/ (prijava za školu).
+    Sadržaj: stranice.<kljuc stranice>.potvrda   ·   Stil: css/stranice/hvala.css -#}
+{%- set d = stranice[kljuc | camel].potvrda -%}
 <section class="hvala" aria-labelledby="hvala-naslov">
   <div class="kontejner hvala__mreza">
     <div class="hvala__levo">

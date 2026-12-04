@@ -1,0 +1,40 @@
+{
+  "_naziv": "Hvala (posle prijave za školu Zdravo mama)",
+  "seo": {
+    "naslov": "Hvala, prijava je primljena | Zdravo mama",
+    "opis": "Vaša prijava za školu za trudnice Zdravo mama je primljena."
+  },
+  "potvrda": {
+    "naslov": "Hvala, prijava je primljena.",
+    "tekstMd": "Prijavili ste se za sledeći ciklus škole Zdravo mama. Link za predavanja šaljemo na mejl koji ste ostavili, pred početak ciklusa.",
+    "tekstMdMobilni": "Prijavljeni ste za sledeći ciklus. Link za predavanja šaljemo na mejl, pred početak ciklusa.",
+    "dugmeGlavno": {
+      "tekst": "Raspored predavanja",
+      "link": "/skola-za-trudnice/#raspored"
+    },
+    "dugmeSporedno": {
+      "tekst": "Instagram @zdravo_mama",
+      "link": "https://www.instagram.com/zdravo_mama/"
+    },
+    "sledi": {
+      "naslov": "Šta sledi",
+      "koraci": [
+        {
+          "naslov": "Mesto je sačuvano",
+          "tekst": "Prijava važi za prvi sledeći ciklus. Ne morate ništa više da radite.",
+          "tekstMobilni": "Prijava važi za prvi sledeći ciklus."
+        },
+        {
+          "naslov": "Link stiže na mejl",
+          "tekst": "Pred početak ciklusa šaljemo vam link za online predavanja. Ako ga ne vidite, proverite i folder za neželjenu poštu.",
+          "tekstMobilni": "Pred početak ciklusa. Proverite i neželjenu poštu."
+        },
+        {
+          "naslov": "Pratite predavanja",
+          "tekst": "Četvrtkom od 14 do 16 h, od kuće. Posle sva četiri termina, vaučer za besplatan ultrazvuk u Euromediku.",
+          "tekstMobilni": "Četvrtkom 14–16 h. Posle sva četiri termina, vaučer za ultrazvuk."
+        }
+      ]
+    }
+  }
+}

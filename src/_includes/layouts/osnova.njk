@@ -29,7 +29,7 @@
   {%- if opisStranice %}
   <meta name="description" content="{{ opisStranice }}">
   {%- endif %}
-  {%- if podesavanja.sajt.zabraniIndeksiranje %}
+  {%- if podesavanja.sajt.zabraniIndeksiranje or bezIndeksiranja %}
   <meta name="robots" content="noindex, nofollow">
   {%- endif %}
   {%- if imaCanonical %}

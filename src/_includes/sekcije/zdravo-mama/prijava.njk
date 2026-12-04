@@ -19,7 +19,7 @@
       <p class="zm-prijava__napomena samo-desktop">{{ d.napomena }}</p>
     </div>
 
-    {% call forma("zdravo-mama", "forma zm-prijava__forma") %}
+    {% call forma("zdravo-mama", "forma zm-prijava__forma", false, "/skola-za-trudnice/hvala/") %}
       <input type="hidden" name="ciklus" value="{{ zm.ciklusPrijave }}" data-zm-ciklus-polje>
       {{ polje("zm-ime", "ime", d.poljeIme, autocomplete="name", obavezno=true) }}
       {{ polje("zm-email", "email", d.poljeEmail, tip="email", autocomplete="email", obavezno=true) }}

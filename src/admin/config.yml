@@ -2595,6 +2595,115 @@ collections:
                 label: Posalji
                 required: false
                 widget: string
+      - name: hvala-skola
+        label: Hvala (posle prijave za školu Zdravo mama)
+        file: src/sadrzaj/stranice/hvala-skola.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            required: false
+            widget: hidden
+          - name: seo
+            label: SEO (pretraživači)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: opis
+                label: Opis
+                required: false
+                widget: string
+          - name: potvrda
+            label: Potvrda
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekstMd
+                label: Tekst
+                required: false
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                  - bulleted-list
+                  - numbered-list
+                editor_components: []
+                modes:
+                  - rich_text
+              - name: tekstMdMobilni
+                label: Tekst (telefon)
+                required: false
+                widget: text
+                hint: Kraći tekst koji se prikazuje na telefonu.
+              - name: dugmeGlavno
+                label: Dugme glavno
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+              - name: dugmeSporedno
+                label: Dugme sporedno
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+              - name: sledi
+                label: Sledi
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: koraci
+                    label: Koraci
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    collapsed: true
+                    summary: "{{fields.naslov}}"
+                    fields:
+                      - name: naslov
+                        label: Naslov
+                        required: false
+                        widget: string
+                      - name: tekst
+                        label: Tekst
+                        required: false
+                        widget: text
+                      - name: tekstMobilni
+                        label: Tekst (telefon)
+                        required: false
+                        widget: string
+                        hint: Kraći tekst koji se prikazuje na telefonu.
       - name: hvala
         label: Hvala (posle slanja forme)
         file: src/sadrzaj/stranice/hvala.json
