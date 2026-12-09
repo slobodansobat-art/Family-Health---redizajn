@@ -3,7 +3,7 @@
   "slug": "mrd-pracenje",
   "redosled": 50,
   "premium": false,
-  "opis": "Genetski otisak tumora, pa praćenje istih promena u krvi, tokom i posle lečenja.",
+  "opis": "Otkriva povratak bolesti pre standardnih metoda: prati tumorsku DNK u krvi, tokom i posle lečenja.",
   "ciljevi": [
     "pra"
   ],
@@ -16,12 +16,12 @@
   "stranica": {
     "seo": {
       "naslov": "MRD praćenje – tumorska DNK u krvi posle lečenja | Family Health",
-      "opis": "MRD praćenje pravi genetski otisak tumora i zatim ga traži u uzorcima krvi, uz kontrole na 3 do 6 meseci. Bez ponovne biopsije."
+      "opis": "MRD praćenje otkriva povratak bolesti pre standardnih metoda, i nekoliko meseci pre nego što se vidi na snimanju. Genetski otisak tumora, pa kontrole iz krvi na 3 do 6 meseci."
     },
     "hero": {
       "animacija": true,
       "nadnaslov": "Praćenje bolesti posle lečenja, iz uzorka krvi",
-      "tekst": "Iz tkiva tumora pravi se genetski otisak, a zatim se u uzorcima krvi prate baš te promene. Tako se mogu otkriti veoma male količine tumorske DNK, i kada tumor nije vidljiv standardnim pregledima.",
+      "tekst": "Iz tkiva tumora pravi se genetski otisak, a zatim se u uzorcima krvi prate baš te promene. Tako se povratak bolesti otkriva pre standardnih metoda, i nekoliko meseci pre nego što se vidi na skeneru ili magnetnoj rezonanci.",
       "podaci": [
         {
           "oznaka": "Za koga",
@@ -57,6 +57,10 @@
           {
             "oznaka": "Osetljivost",
             "vrednost": "Do 0,02% tumorskog sadržaja (200 ppm)"
+          },
+          {
+            "oznaka": "Rano otkrivanje",
+            "vrednost": "Molekularni recidiv vidljiv i nekoliko meseci pre nego što se prikaže na standardnim snimanjima"
           },
           {
             "oznaka": "Prikaz",
@@ -110,7 +114,7 @@
     "zaPacijente": {
       "objasnjenje": {
         "naslov": "Šta analiza pokazuje, jednostavnim rečima",
-        "tekstMd": "Završetak lečenja ne znači uvek da su nestale sve tumorske ćelije. Ponekad ostanu veoma male količine koje standardni pregledi još ne mogu da vide.\n\nMRD praćenje prvo iz tkiva tumora pravi genetski otisak: skup promena koje ima samo vaš tumor. Posle toga se u uzorcima krvi proverava da li se te promene pojavljuju.\n\nRezultati svih kontrola prikazuju se zajedno, pa vaš onkolog vidi kako se nalaz menja kroz vreme. Promena u krvi ponekad može da se vidi i pre nego što se bolest vidi na skeneru ili magnetnoj rezonanci.",
+        "tekstMd": "Završetak lečenja ne znači uvek da su nestale sve tumorske ćelije. Ponekad ostanu veoma male količine koje standardni pregledi još ne mogu da vide.\n\nMRD praćenje prvo iz tkiva tumora pravi genetski otisak: skup promena koje ima samo vaš tumor. Posle toga se u uzorcima krvi proverava da li se te promene pojavljuju.\n\nRezultati svih kontrola prikazuju se zajedno, pa vaš onkolog vidi kako se nalaz menja kroz vreme. Povratak bolesti otkriva se pre standardnih metoda, i nekoliko meseci pre nego što se vidi na skeneru ili magnetnoj rezonanci.",
         "preporukaNaslov": "Kada se analiza preporučuje",
         "preporuka": [
           "Posle operacije ili završene terapije, kao dodatak redovnim kontrolama",

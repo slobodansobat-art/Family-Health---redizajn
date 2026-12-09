@@ -62,7 +62,7 @@
       {
         "pitanje": "Da li se bolest vratila?",
         "analiza": "MRD praćenje",
-        "opis": "Tragove tumorske DNK tražimo u krvi i kada tumor nije vidljiv standardnim pregledima, uz kontrolu na svaka 3 do 6 meseci.",
+        "opis": "Tragove tumorske DNK u krvi otkrivamo pre standardnih metoda, uz kontrolu na svaka 3 do 6 meseci.",
         "uzorak": "Jednom tkivo i krv, zatim samo krv",
         "rezultat": "Kontrola na 3 do 6 meseci",
         "dugme": {
