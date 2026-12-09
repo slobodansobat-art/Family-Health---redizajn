@@ -131,6 +131,23 @@
         "nasledjeno": "u oba tkiva: ne prati se",
         "napomena": "Otisak čine samo promene kojih nema u zdravom tkivu. Te iste promene se posle traže u krvi, na svakoj kontroli."
       },
+      "prednosti": {
+        "naslov": "Šta analiza može da vam donese",
+        "stavke": [
+          {
+            "naslov": "Visoka osetljivost",
+            "tekst": "Tumorska DNK se pronalazi u krvi i kada čini samo 0,02% uzorka."
+          },
+          {
+            "naslov": "Samo uzorak krvi",
+            "tekst": "Posle prvog koraka, za svaku kontrolu dovoljan je uzorak krvi, bez ponovne biopsije."
+          },
+          {
+            "naslov": "Ranije otkrivanje",
+            "tekst": "Povratak bolesti se otkriva pre standardnih metoda, i nekoliko meseci pre snimanja."
+          }
+        ]
+      },
       "koraci": {
         "naslov": "Šta je potrebno od vas",
         "stavke": [

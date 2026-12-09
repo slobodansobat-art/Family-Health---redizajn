@@ -140,6 +140,23 @@
         "nasledjeno": "u oba tkiva: nasleđena promena",
         "napomena": "Zato se uz tkivo tumora uzima i krv: poređenjem se vidi šta je promena samo u tumoru, a šta je nasleđeno."
       },
+      "prednosti": {
+        "naslov": "Šta analiza može da vam donese",
+        "stavke": [
+          {
+            "naslov": "Više genetskih informacija",
+            "tekst": "Analiza 781 gena povezanih sa tumorima i genskih fuzija u više od 30 gena, važnih za izbor ciljane terapije."
+          },
+          {
+            "naslov": "Bolje razumevanje tumora",
+            "tekst": "Poređenjem tumora i zdravog tkiva razlikuju se promene nastale u tumoru od onih koje su nasleđene."
+          },
+          {
+            "naslov": "Podrška izboru lečenja",
+            "tekst": "TMB, MSI i HRD pomažu onkologu da proceni da li bi imunoterapija ili PARP inhibitori mogli da deluju."
+          }
+        ]
+      },
       "koraci": {
         "naslov": "Šta je potrebno od vas",
         "stavke": [
