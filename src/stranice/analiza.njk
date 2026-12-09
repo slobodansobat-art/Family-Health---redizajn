@@ -50,11 +50,12 @@ const eleventyComputed = {
 <div class="analiza">
   {% include "sekcije/analiza/hero.njk" %}
 
-  {#- Tabovi "Za lekare" / "Za pacijente" + sve ispod njih (da traka sa tabovima ostane prilepljena) #}
+  {#- Tabovi "Za pacijente" / "Za lekare" + sve ispod njih (da traka sa tabovima ostane prilepljena) #}
   <div class="analiza__telo" data-tabovi>
     {% include "sekcije/analiza/prekidac.njk" %}
-    {% include "sekcije/analiza/za-lekare.njk" %}
+    {#- Prvi panel je "Za pacijente": on je otvoren kad se stranica učita #}
     {% include "sekcije/analiza/za-pacijente.njk" %}
+    {% include "sekcije/analiza/za-lekare.njk" %}
     {% include "sekcije/analiza/opcija.njk" %}
     {% include "sekcije/analiza/srodne.njk" %}
     {% include "sekcije/analiza/kontakt.njk" %}

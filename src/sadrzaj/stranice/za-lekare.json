@@ -58,12 +58,12 @@
     "kolonaRezultat": "Rezultat",
     "oznakaPremium": "Premium",
     "redovi": [
-      { "situacija": "Uznapredovali solidni tumor, izbor ciljane terapije", "analiza": "Cancer Precision", "link": "/onkogenetika/analize/cancer-precision/", "uzorak": "Tkivo i krv", "rezultat": "4–6 nedelja", "premium": false },
-      { "situacija": "Poznat tip tumora, ciljano pitanje", "analiza": "Cancer Essential", "link": "/onkogenetika/analize/cancer-essential/", "uzorak": "Tkivo", "rezultat": "3–4 nedelje", "premium": false },
-      { "situacija": "Tečna biopsija, analiza iz krvi", "analiza": "Cancer Detect", "link": "/onkogenetika/analize/cancer-detect/", "uzorak": "Krv, 3 × 8,5 ml", "rezultat": "4–6 nedelja", "premium": false },
-      { "situacija": "Praćenje posle operacije ili terapije", "analiza": "MRD praćenje", "link": "/onkogenetika/analize/mrd-pracenje/", "uzorak": "Tkivo i krv, zatim krv", "rezultat": "kontrole na 3–6 meseci", "premium": false },
+      { "situacija": "Uznapredovali solidni tumor, izbor ciljane terapije", "analiza": "Cancer Precision", "link": "/onkogenetika/analize/cancer-precision/#za-lekare", "uzorak": "Tkivo i krv", "rezultat": "4–6 nedelja", "premium": false },
+      { "situacija": "Poznat tip tumora, ciljano pitanje", "analiza": "Cancer Essential", "link": "/onkogenetika/analize/cancer-essential/#za-lekare", "uzorak": "Tkivo", "rezultat": "3–4 nedelje", "premium": false },
+      { "situacija": "Tečna biopsija, analiza iz krvi", "analiza": "Cancer Detect", "link": "/onkogenetika/analize/cancer-detect/#za-lekare", "uzorak": "Krv, 3 × 8,5 ml", "rezultat": "4–6 nedelja", "premium": false },
+      { "situacija": "Praćenje posle operacije ili terapije", "analiza": "MRD praćenje", "link": "/onkogenetika/analize/mrd-pracenje/#za-lekare", "uzorak": "Tkivo i krv, zatim krv", "rezultat": "kontrole na 3–6 meseci", "premium": false },
       { "situacija": "Kandidat za personalizovanu vakcinu", "analiza": "Cancer Neo", "link": "/onkogenetika/cancer-neo/", "uzorak": "Tkivo i krv", "rezultat": "4–6 nedelja", "premium": true },
-      { "situacija": "Postojeći nalaz, potrebno tumačenje", "analiza": "Cancer Advice", "link": "/onkogenetika/analize/cancer-advice/", "uzorak": "Postojeći nalazi", "rezultat": "2 nedelje", "premium": false }
+      { "situacija": "Postojeći nalaz, potrebno tumačenje", "analiza": "Cancer Advice", "link": "/onkogenetika/analize/cancer-advice/#za-lekare", "uzorak": "Postojeći nalazi", "rezultat": "2 nedelje", "premium": false }
     ]
   },
   "uzorak": {
