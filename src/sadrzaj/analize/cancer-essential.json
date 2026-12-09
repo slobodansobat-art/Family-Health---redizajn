@@ -114,6 +114,49 @@
           "Kod tumora pluća, dojke, jajnika, debelog creva, prostate, želuca, pankreasa i štitaste žlezde, kao i kod melanoma i glioma"
         ]
       },
+      "dijagram": {
+        "vrsta": "paneli",
+        "opis": "Primer za karcinom pluća: ispituju se geni važni za tu vrstu tumora; pronađena promena u genu EGFR znači da postoji ciljani lek.",
+        "vrsteNaslov": "Vrsta tumora",
+        "vrste": [
+          "Pluća",
+          "Dojka",
+          "Debelo crevo"
+        ],
+        "izabrana": "Pluća",
+        "panelNaslov": "Ciljani panel gena",
+        "geni": [
+          "ALK",
+          "ROS1",
+          "KRAS",
+          "BRAF",
+          "EGFR",
+          "MET",
+          "RET",
+          "ERBB2"
+        ],
+        "pogodak": "EGFR",
+        "meta": "promena: postoji ciljani lek",
+        "legenda": "",
+        "napomena": "Primer: kod karcinoma pluća ispituju se geni važni baš za tu vrstu tumora. Ako se u nekom od njih nađe promena, onkolog zna da postoji lek koji je cilja."
+      },
+      "prednosti": {
+        "naslov": "Zašto Cancer Essential",
+        "stavke": [
+          {
+            "naslov": "Više gena istovremeno",
+            "tekst": "Ciljana analiza od 6 do 24 gena, u zavisnosti od vrste tumora."
+          },
+          {
+            "naslov": "Personalizovan pristup",
+            "tekst": "Pronalazi genetske promene koje mogu biti značajne za izbor ciljane terapije."
+          },
+          {
+            "naslov": "Visoka preciznost",
+            "tekst": "Prosečna dubina sekvenciranja 1.000×, uz senzitivnost veću od 99,8%."
+          }
+        ]
+      },
       "koraci": {
         "naslov": "Šta je potrebno od vas",
         "stavke": [

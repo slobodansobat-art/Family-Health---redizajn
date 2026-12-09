@@ -1,5 +1,5 @@
 {#- ANALIZA · panel "Za pacijente": objašnjenje + dijagram, koraci, cena
-    Sadržaj: analiza.stranica.zaPacijente
+    Sadržaj: analiza.stranica.zaPacijente (dijagram.vrsta: krv, paneli, konzilijum ili bez = poređenje tkiva; prednosti = tri kartice)
     Koraci: makro "koraci" (makroi/komponente.njk), ilustracije u ilustracije/analiza/
     Stil: css/stranice/analiza.css (.analiza-objasnjenje, .analiza-koraci, .analiza-cena) -#}
 {%- from "makroi/komponente.njk" import koraci with context -%}
@@ -20,7 +20,7 @@
     {%- if imaDijagram %}
     {%- set dg = p.dijagram %}
     <figure class="analiza-objasnjenje__dijagram">
-      {% include "ilustracije/analiza/dijagram.njk" %}
+      {%- if dg.vrsta %}{% include "ilustracije/analiza/dijagram-" + dg.vrsta + ".njk" %}{% else %}{% include "ilustracije/analiza/dijagram.njk" %}{% endif %}
       {%- if dg.napomena %}<figcaption>{{ dg.napomena }}</figcaption>{% endif %}
     </figure>
     {%- endif %}
@@ -32,6 +32,22 @@
       </ul>
     </div>
     {%- endif %}
+  </section>
+  {%- endif %}
+
+  {#- Šta analiza donosi: tri kratke kartice (iz materijala firme) #}
+  {%- if imaPrednosti %}
+  <section class="kontejner analiza-prednosti" aria-labelledby="analiza-prednosti-naslov">
+    <h2 id="analiza-prednosti-naslov" class="analiza__h2 analiza-prednosti__naslov">{{ p.prednosti.naslov }}</h2>
+    <ul class="analiza-prednosti__lista">
+      {%- for st in p.prednosti.stavke %}
+      <li class="analiza-prednosti__stavka">
+        <span class="analiza-prednosti__broj" aria-hidden="true">{{ "0" + loop.index }}</span>
+        <h3 class="analiza-prednosti__ime">{{ st.naslov }}</h3>
+        <p>{{ st.tekst }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
   </section>
   {%- endif %}
 

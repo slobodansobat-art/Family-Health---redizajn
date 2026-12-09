@@ -40,11 +40,12 @@ const eleventyComputed = {
 {%- set imaIzvestaj = L.izvestaj.naslov or L.izvestaj.stavke.length -%}
 {%- set imaDokumente = L.dokumenti.stavke.length -%}
 {%- set imaObjasnjenje = P.objasnjenje.naslov or P.objasnjenje.tekstMd -%}
-{%- set imaDijagram = P.dijagram.tumor -%}
+{%- set imaPrednosti = P.prednosti.stavke.length -%}
+{%- set imaDijagram = P.dijagram.tumor or P.dijagram.vrsta -%}
 {%- set imaKorake = P.koraci.stavke.length -%}
 {%- set imaCenu = P.cena.naslov -%}
 {%- set imaLekare = imaTehnicke or imaUzorak or imaIzvestaj or imaDokumente -%}
-{%- set imaPacijente = imaObjasnjenje or imaDijagram or imaKorake or imaCenu -%}
+{%- set imaPacijente = imaObjasnjenje or imaDijagram or imaPrednosti or imaKorake or imaCenu -%}
 {%- set imaTabove = imaLekare and imaPacijente -%}
 <div class="analiza">
   {% include "sekcije/analiza/hero.njk" %}

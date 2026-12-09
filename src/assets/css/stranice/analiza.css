@@ -160,6 +160,15 @@
 .analiza-dijagram__legenda { font-size: 12px; fill: var(--tekst-blag); }
 /* Šira verzija crteža od 600px naviše, uža na telefonu */
 .analiza-dijagram--uski { display: none; }
+
+/* Šta analiza donosi: tri kartice */
+.analiza-prednosti { padding-block: 40px 20px; }
+.analiza-prednosti__naslov { margin-bottom: 28px; font-size: 36px; }
+.analiza-prednosti__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; list-style: none; }
+.analiza-prednosti__stavka { padding: 28px; border-radius: var(--zaobljenje); background: var(--ljubicasta-50); }
+.analiza-prednosti__broj { display: block; margin-bottom: 14px; font-family: var(--font-naslov); font-size: 28px; line-height: 1; color: var(--ljubicasta-500); }
+.analiza-prednosti__ime { margin-bottom: 8px; font-family: var(--font-tekst); font-size: 18px; font-weight: 600; color: var(--ljubicasta-800); }
+.analiza-prednosti__stavka p { color: var(--tekst-blag); }
 @media (max-width: 599px) {
   .analiza-dijagram--siroki { display: none; }
   .analiza-dijagram--uski { display: block; }
@@ -329,6 +338,14 @@
   .analiza-koraci .koraci__lista .koraci__dalje::before { content: attr(aria-label); }
   .analiza-koraci .koraci__lista .koraci__dalje svg { width: 16px; height: 16px; }
   .analiza-koraci .koraci__lista .koraci__dalje:hover { transform: none; background: var(--ljubicasta-50); }
+
+  .analiza-prednosti { padding-block: 28px 0; }
+  .analiza-prednosti__naslov { margin-bottom: 14px; font-size: 28px; }
+  .analiza-prednosti__lista { grid-template-columns: 1fr; gap: 10px; }
+  .analiza-prednosti__stavka { padding: 18px 20px; border-radius: 20px; }
+  .analiza-prednosti__broj { margin-bottom: 8px; font-size: 22px; }
+  .analiza-prednosti__ime { font-size: 17px; }
+  .analiza-prednosti__stavka p { font-size: 15px; }
 
   .analiza-opcija { padding-block: 26px 0; }
   .analiza-opcija__kartica { display: block; padding: 22px 20px; border-radius: 24px; }

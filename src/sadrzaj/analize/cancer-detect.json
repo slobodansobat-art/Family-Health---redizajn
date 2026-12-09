@@ -116,12 +116,40 @@
     "zaPacijente": {
       "objasnjenje": {
         "naslov": "Šta analiza pokazuje, jednostavnim rečima",
-        "tekstMd": "Tokom lečenja tumor može da menja svoje osobine. Može da razvije nove genetske promene i postane otporan na terapiju koja je ranije delovala.\n\nTumor u krv ispušta male delove svoje DNK. Cancer Detect ih traži u uzorku krvi, u 31 genu i odabranim genskim fuzijama, i može da otkrije i veoma male količine.\n\nZato nije potrebna nova biopsija, a analiza može da se ponovi kada vaš onkolog želi da vidi šta se promenilo.",
+        "tekstMd": "Tokom lečenja tumor može da menja svoje osobine. Može da razvije nove genetske promene i postane otporan na terapiju koja je ranije delovala.\n\nTumor u krv ispušta male delove svoje DNK. Cancer Detect ih traži u uzorku krvi, u 31 genu i odabranim genskim fuzijama, i može da otkrije i veoma male količine.\n\nZato nije potrebna nova biopsija, a analiza može da se ponovi kada vaš onkolog želi da vidi šta se promenilo.\n\nAnaliza se radi u nemačkoj laboratoriji CeGaT. Rezultat je stručni medicinski izveštaj koji lekaru daje dodatne informacije za planiranje i prilagođavanje terapije.",
         "preporukaNaslov": "Kada se analiza preporučuje",
         "preporuka": [
           "Kada tkivo tumora nije dostupno ili nova biopsija nije moguća",
           "Tokom lečenja, da se vidi da li tumor razvija otpornost na terapiju",
           "Posle lečenja, kao dodatak redovnim kontrolama kod onkologa"
+        ]
+      },
+      "dijagram": {
+        "vrsta": "krv",
+        "opis": "Tumor ispušta delove svoje DNK u krv. Iz uzorka krvi laboratorija pronalazi DNK tumora i promene važne za terapiju.",
+        "tumor": "Tumor",
+        "sud": "Krv",
+        "uzorak": "Uzorak krvi",
+        "lab": "Laboratorija pronalazi DNK tumora",
+        "legendaTumor": "DNK tumora",
+        "legendaZdravo": "DNK zdravih ćelija",
+        "napomena": "Tumor u krv ispušta male delove svoje DNK. Zato je za analizu dovoljan uzorak krvi, bez nove biopsije."
+      },
+      "prednosti": {
+        "naslov": "Šta analiza može da vam donese",
+        "stavke": [
+          {
+            "naslov": "Promene važne za terapiju",
+            "tekst": "Može pomoći lekarima da pronađu dodatne genetske promene značajne za izbor terapije."
+          },
+          {
+            "naslov": "Otpornost na terapiju",
+            "tekst": "Može ukazati na nove mutacije povezane sa otpornošću na terapiju koja je ranije delovala."
+          },
+          {
+            "naslov": "Praćenje bez biopsije",
+            "tekst": "Ponavljanjem analize iz krvi može se pratiti mogući povratak bolesti, bez nove invazivne biopsije."
+          }
         ]
       },
       "koraci": {

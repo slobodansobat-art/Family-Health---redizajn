@@ -7807,12 +7807,114 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
+                  - name: vrsta
+                    label: Vrsta
+                    required: false
+                    widget: string
                   - name: opis
                     label: Opis
                     required: false
                     widget: text
+                  - name: nalazi
+                    label: Nalazi
+                    required: false
+                    widget: string
+                  - name: nalaziStavke
+                    label: Nalazi Stavke
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: konzilijum
+                    label: Konzilijum
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: poziv
+                    label: Poziv
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: opcije
+                    label: Opcije
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: izvestaj
+                    label: Izvestaj
+                    required: false
+                    widget: string
                   - name: tumor
                     label: Tumor
+                    required: false
+                    widget: string
+                  - name: sud
+                    label: Sud
+                    required: false
+                    widget: string
+                  - name: uzorak
+                    label: Uzorak
+                    required: false
+                    widget: string
+                  - name: lab
+                    label: Lab
+                    required: false
+                    widget: string
+                  - name: legendaTumor
+                    label: Legenda tumor
+                    required: false
+                    widget: string
+                  - name: legendaZdravo
+                    label: Legenda zdravo
+                    required: false
+                    widget: string
+                  - name: vrsteNaslov
+                    label: Vrste Naslov
+                    required: false
+                    widget: string
+                  - name: vrste
+                    label: Vrste
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: izabrana
+                    label: Izabrana
+                    required: false
+                    widget: string
+                  - name: panelNaslov
+                    label: Panel Naslov
+                    required: false
+                    widget: string
+                  - name: geni
+                    label: Geni
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: pogodak
+                    label: Pogodak
                     required: false
                     widget: string
                   - name: zdravo
@@ -7823,6 +7925,10 @@ collections:
                     label: Meta
                     required: false
                     widget: string
+                  - name: legenda
+                    label: Legenda
+                    required: false
+                    widget: string
                   - name: nasledjeno
                     label: Nasledjeno
                     required: false
@@ -7831,6 +7937,32 @@ collections:
                     label: Napomena
                     required: false
                     widget: text
+              - name: prednosti
+                label: Prednosti
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: stavke
+                    label: Stavke
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    collapsed: true
+                    summary: "{{fields.naslov}}"
+                    fields:
+                      - name: naslov
+                        label: Naslov
+                        required: false
+                        widget: string
+                      - name: tekst
+                        label: Tekst
+                        required: false
+                        widget: text
               - name: koraci
                 label: Koraci
                 required: false

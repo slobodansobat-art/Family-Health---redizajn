@@ -1,0 +1,30 @@
+{#- Dijagram za Cancer Essential: izbor vrste tumora, ciljani panel gena, pronađena promena = ciljani lek.
+    Tekstovi: "dg" = analiza.stranica.zaPacijente.dijagram (vrste[], izabrana, panelNaslov, geni[], pogodak, meta, legenda, opis)
+    Boje su upisane u crtež (isti crtež se koristi i na kanvasu). -#}
+<svg class="analiza-dijagram analiza-dijagram--jedan" width="380" height="300" viewBox="0 0 380 300" role="img" aria-label="{{ dg.opis }}" focusable="false" font-family="IBM Plex Sans, system-ui, sans-serif">
+  <text x="20" y="22" font-size="13" font-weight="600" fill="#2F1544">{{ dg.vrsteNaslov }}</text>
+  {%- set sirine = [96, 96, 128] %}
+  {%- set xs = [20, 124, 228] %}
+  {%- for v in dg.vrste %}
+  {%- set izabrana = (v == dg.izabrana) %}
+  <rect x="{{ xs[loop.index0] }}" y="34" width="{{ sirine[loop.index0] }}" height="32" rx="16" fill="{{ '#662D91' if izabrana else '#FFFFFF' }}" stroke="#662D91" stroke-width="1.5"></rect>
+  <text x="{{ xs[loop.index0] + sirine[loop.index0] / 2 }}" y="55" text-anchor="middle" font-size="13" font-weight="600" fill="{{ '#FFFFFF' if izabrana else '#662D91' }}">{{ v }}</text>
+  {%- endfor %}
+  <path d="M68 68v22" stroke="#662D91" stroke-width="1.6" stroke-dasharray="3 4"></path>
+  <path d="M63 85l5 6 5-6" fill="none" stroke="#662D91" stroke-width="1.6" stroke-linecap="round"></path>
+  {#- Panel gena #}
+  <rect x="20" y="96" width="340" height="124" rx="20" fill="#FFFFFF"></rect>
+  <text x="36" y="120" font-size="13" font-weight="600" fill="#2F1544">{{ dg.panelNaslov }}</text>
+  {%- for g in dg.geni %}
+  {%- set k = loop.index0 % 4 %}{%- set r = (loop.index0 / 4) | int %}
+  {%- set x = 36 + k * 78 %}{%- set y = 134 + r * 40 %}
+  {%- set pog = (g == dg.pogodak) %}
+  <rect x="{{ x }}" y="{{ y }}" width="68" height="28" rx="14" fill="{{ '#B23A48' if pog else '#E6DCF0' }}"></rect>
+  <text x="{{ x + 34 }}" y="{{ y + 19 }}" text-anchor="middle" font-size="12.5" font-weight="600" fill="{{ '#FFFFFF' if pog else '#2F1544' }}">{{ g }}</text>
+  {%- endfor %}
+  {#- Pronađena promena -> ciljani lek #}
+  <path d="M70 204v46" stroke="#B23A48" stroke-width="2" stroke-dasharray="4 5"></path>
+  <rect x="20" y="250" width="200" height="34" rx="17" fill="#B23A48"></rect>
+  <text x="120" y="272" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">{{ dg.meta }}</text>
+  <text x="232" y="266" font-size="12" fill="#4B5363">{{ dg.legenda }}</text>
+</svg>

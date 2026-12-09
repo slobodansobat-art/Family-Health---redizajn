@@ -117,6 +117,66 @@
           "Kada postoje genetske promene koje mogu da ukažu na dodatne opcije"
         ]
       },
+      "dijagram": {
+        "vrsta": "konzilijum",
+        "opis": "Vaši nalazi idu konzilijumu nemačkih onkologa; posle video poziva dobijate izveštaj sa tri vrste mogućnosti lečenja.",
+        "nalazi": "Vaši nalazi",
+        "nalaziStavke": [
+          [
+            "Patohistološki",
+            "nalaz"
+          ],
+          [
+            "Genetske",
+            "analize"
+          ],
+          [
+            "Dosadašnje",
+            "terapije"
+          ]
+        ],
+        "konzilijum": [
+          "Konzilijum",
+          "nemačkih onkologa"
+        ],
+        "poziv": [
+          "Video poziv,",
+          "naš lekar prevodi"
+        ],
+        "opcije": [
+          [
+            "Standardne",
+            "terapije"
+          ],
+          [
+            "Van odobrene",
+            "indikacije"
+          ],
+          [
+            "Kliničke",
+            "studije"
+          ]
+        ],
+        "izvestaj": "Izveštaj za 2 nedelje",
+        "napomena": "Konzilijum razmatra tri vrste mogućnosti: standardne terapije, lekove van odobrene indikacije i kliničke studije koje odgovaraju vašem slučaju."
+      },
+      "prednosti": {
+        "naslov": "Šta konzilijum radi za vas",
+        "stavke": [
+          {
+            "naslov": "Individualna preporuka",
+            "tekst": "Analiza svih dostupnih podataka o tumoru i dosadašnjem lečenju, sa obrazloženjem svake preporuke."
+          },
+          {
+            "naslov": "Naučni dokazi",
+            "tekst": "Za lekove van odobrene indikacije prilažu se podaci iz studija i stručne literature."
+          },
+          {
+            "naslov": "Kliničke studije",
+            "tekst": "Pretraga aktivnih kliničkih studija koje bi mogle da odgovaraju vašem slučaju."
+          }
+        ]
+      },
       "koraci": {
         "naslov": "Šta je potrebno od vas",
         "stavke": [

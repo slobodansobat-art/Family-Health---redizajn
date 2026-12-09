@@ -1,0 +1,42 @@
+{#- Dijagram za Cancer Detect: tumor ispušta DNK u krv, iz uzorka krvi laboratorija pronalazi DNK tumora.
+    Tekstovi: "dg" = analiza.stranica.zaPacijente.dijagram (tumor, sud, uzorak, lab, legendaTumor, legendaZdravo, opis)
+    Boje su upisane u crtež (isti crtež se koristi i na kanvasu). -#}
+{%- macro fragment(x, y, boja) -%}
+<g transform="translate({{ x }} {{ y }})" fill="none" stroke="{{ boja }}" stroke-width="2.2" stroke-linecap="round"><path d="M0 0c4-7 9-7 13 0s9 7 13 0"></path><path d="M0 0c4 7 9 7 13 0s9-7 13 0"></path></g>
+{%- endmacro -%}
+<svg class="analiza-dijagram analiza-dijagram--jedan" width="380" height="318" viewBox="0 0 380 318" role="img" aria-label="{{ dg.opis }}" focusable="false" font-family="IBM Plex Sans, system-ui, sans-serif">
+  {#- Tumor #}
+  <text x="20" y="22" font-size="13" font-weight="600" fill="#2F1544">{{ dg.tumor }}</text>
+  <path d="M62 38c20-6 40 4 44 24s-6 38-26 42-40-2-46-20 8-40 28-46z" fill="#C5B5D9"></path>
+  <circle cx="58" cy="62" r="7" fill="#A27BC9" opacity=".55"></circle><circle cx="80" cy="56" r="5" fill="#A27BC9" opacity=".55"></circle>
+  <circle cx="74" cy="82" r="8" fill="#A27BC9" opacity=".55"></circle><circle cx="52" cy="86" r="4" fill="#A27BC9" opacity=".55"></circle>
+  {#- DNK tumora izlazi u krv #}
+  <path d="M104 70c40 0 62 18 74 64" fill="none" stroke="#B23A48" stroke-width="1.6" stroke-dasharray="4 5"></path>
+  <path d="M172 126l6 10 4-11" fill="none" stroke="#B23A48" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+  {{ fragment(128, 74, "#B23A48") }}
+  {#- Krvni sud #}
+  <text x="20" y="134" font-size="13" font-weight="600" fill="#2F1544">{{ dg.sud }}</text>
+  <rect x="20" y="144" width="340" height="62" rx="31" fill="#F6E3E6"></rect>
+  <ellipse cx="52" cy="162" rx="11" ry="7" fill="#E9BFC8"></ellipse><ellipse cx="110" cy="190" rx="11" ry="7" fill="#E9BFC8"></ellipse>
+  <ellipse cx="232" cy="164" rx="11" ry="7" fill="#E9BFC8"></ellipse><ellipse cx="300" cy="190" rx="11" ry="7" fill="#E9BFC8"></ellipse>
+  <ellipse cx="336" cy="160" rx="9" ry="6" fill="#E9BFC8"></ellipse>
+  {{ fragment(70, 184, "#A27BC9") }}{{ fragment(150, 160, "#B23A48") }}{{ fragment(196, 188, "#A27BC9") }}{{ fragment(262, 172, "#A27BC9") }}{{ fragment(318, 182, "#B23A48") }}
+  {#- Epruveta #}
+  <path d="M190 210v20" stroke="#662D91" stroke-width="1.6" stroke-dasharray="3 4"></path>
+  <rect x="178" y="232" width="24" height="64" rx="12" fill="#FFFFFF" stroke="#662D91" stroke-width="1.8"></rect>
+  <rect x="174" y="226" width="32" height="10" rx="3" fill="#662D91"></rect>
+  <path d="M180 262h20v22a10 10 0 0 1-20 0z" fill="#B23A48" opacity=".85"></path>
+  <text x="166" y="262" text-anchor="end" font-size="13" font-weight="600" fill="#2F1544">{{ dg.uzorak }}</text>
+  {#- Laboratorija: lupa nad DNK tumora #}
+  <path d="M212 264h44" stroke="#662D91" stroke-width="1.6" stroke-dasharray="3 4"></path>
+  <path d="M252 259l6 5-6 5" fill="none" stroke="#662D91" stroke-width="1.6" stroke-linecap="round"></path>
+  <circle cx="294" cy="258" r="26" fill="#FFFFFF" stroke="#662D91" stroke-width="2.5"></circle>
+  <path d="M313 277l16 16" stroke="#662D91" stroke-width="4" stroke-linecap="round"></path>
+  {{ fragment(281, 258, "#B23A48") }}
+  <text x="360" y="312" text-anchor="end" font-size="12" fill="#4B5363">{{ dg.lab }}</text>
+  {#- Legenda #}
+  <g font-size="12" fill="#4B5363">
+    <rect x="232" y="16" width="12" height="12" rx="3" fill="#B23A48"></rect><text x="250" y="26">{{ dg.legendaTumor }}</text>
+    <rect x="232" y="36" width="12" height="12" rx="3" fill="#A27BC9"></rect><text x="250" y="46">{{ dg.legendaZdravo }}</text>
+  </g>
+</svg>
