@@ -20,6 +20,7 @@
     },
     "hero": {
       "animacija": true,
+      "animacijaVrsta": "paneli",
       "nadnaslov": "Ciljana analiza tumora, prema njegovoj vrsti",
       "tekst": "Ispituje gene koji su važni baš za vrstu tumora koju pacijent ima, od 6 do 24, i navodi da li za pronađene promene postoji ciljani lek.",
       "podaci": [

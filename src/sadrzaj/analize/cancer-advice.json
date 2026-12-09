@@ -20,6 +20,7 @@
     },
     "hero": {
       "animacija": true,
+      "animacijaVrsta": "konzilijum",
       "nadnaslov": "Konzilijum nemačkih onkologa za vaš slučaj",
       "tekst": "Onkolozi laboratorije CeGaT pregledaju vaše nalaze i dosadašnje lečenje, razgovaraju sa vama preko video poziva i pišu preporuku za sledeći korak u lečenju.",
       "podaci": [

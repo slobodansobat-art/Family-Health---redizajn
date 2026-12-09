@@ -2,11 +2,12 @@
     Sadržaj: analiza.naziv + analiza.stranica.hero (putanja: stranice.analiza.putanja)
     Animacija (redovi slova zdravog tkiva i tumora, nišan na mutaciji) se crta na <canvas>
     u js/stranice/analiza.js; isključuje se poljem hero.animacija = false.
+    hero.animacijaVrsta bira crtež: niz (podrazumevano), krv, paneli, kontrole, konzilijum.
     Stil: css/stranice/analiza.css (.analiza-hero) -#}
 {%- set h = s.hero or {} -%}
 <section class="analiza-hero" aria-labelledby="analiza-naslov">
   {%- if h.animacija != false %}
-  <div class="analiza-hero__niz" aria-hidden="true"><canvas class="analiza-hero__platno" data-analiza-niz></canvas></div>
+  <div class="analiza-hero__niz" aria-hidden="true"><canvas class="analiza-hero__platno" data-analiza-niz="{{ h.animacijaVrsta or 'niz' }}"></canvas></div>
   {%- endif %}
   <div class="kontejner analiza-hero__unutra">
     {%- if z.putanja.length %}

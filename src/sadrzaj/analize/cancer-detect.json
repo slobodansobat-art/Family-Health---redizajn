@@ -21,6 +21,7 @@
     },
     "hero": {
       "animacija": true,
+      "animacijaVrsta": "krv",
       "nadnaslov": "Tečna biopsija: genetika tumora iz uzorka krvi",
       "tekst": "Tumor u krv ispušta delove svoje DNK. Analiza ih pronalazi u uzorku krvi i pokazuje promene važne za izbor terapije, bez nove biopsije tumora.",
       "podaci": [

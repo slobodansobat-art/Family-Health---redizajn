@@ -20,6 +20,7 @@
     },
     "hero": {
       "animacija": true,
+      "animacijaVrsta": "kontrole",
       "nadnaslov": "Praćenje bolesti posle lečenja, iz uzorka krvi",
       "tekst": "Iz tkiva tumora pravi se genetski otisak, a zatim se u uzorcima krvi prate baš te promene. Tako se povratak bolesti otkriva pre standardnih metoda, i nekoliko meseci pre nego što se vidi na skeneru ili magnetnoj rezonanci.",
       "podaci": [

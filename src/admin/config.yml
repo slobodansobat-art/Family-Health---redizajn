@@ -7624,6 +7624,10 @@ collections:
                 label: Animacija
                 required: false
                 widget: boolean
+              - name: animacijaVrsta
+                label: Animacija vrsta
+                required: false
+                widget: string
               - name: nadnaslov
                 label: Nadnaslov
                 required: false
