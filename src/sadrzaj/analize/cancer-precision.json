@@ -133,11 +133,37 @@
         ]
       },
       "dijagram": {
-        "opis": "Poređenje tumora i zdravog tkiva: promena prisutna u oba je nasleđena, a promena samo u tumoru je meta za ciljani lek",
-        "tumor": "Tumor",
-        "zdravo": "Zdravo tkivo, iz krvi",
-        "meta": "samo u tumoru: meta za lek",
-        "nasledjeno": "u oba tkiva: nasleđena promena",
+        "vrsta": "precision",
+        "opis": "U tri koraka: uzimaju se tkivo tumora i krv; genetski zapis tumora poredi se sa zdravim tkivom, pa se vidi šta je promena samo u tumoru, a šta je nasleđeno; izveštaj navodi ciljane lekove i studije, biomarkere za imunoterapiju i nasledni rizik.",
+        "uzorciNaslov": "Dva uzorka",
+        "tumorOznaka": [
+          "Tkivo tumora",
+          "iz patologije"
+        ],
+        "krvOznaka": [
+          "Krv, kao zdravo",
+          "tkivo za poređenje"
+        ],
+        "poredjenjeNaslov": "Poređenje genetskog zapisa",
+        "redTumor": "Tumor",
+        "redZdravo": "Zdravo tkivo",
+        "legendaMeta": "samo u tumoru: meta za lek",
+        "legendaNasledjeno": "u oba: nasleđeno",
+        "rezultatNaslov": "Šta izveštaj pokazuje",
+        "rezultati": [
+          [
+            "Ciljani lekovi",
+            "i studije"
+          ],
+          [
+            "TMB, MSI, HRD",
+            "za imunoterapiju"
+          ],
+          [
+            "Nasledni",
+            "rizik"
+          ]
+        ],
         "napomena": "Zato se uz tkivo tumora uzima i krv: poređenjem se vidi šta je promena samo u tumoru, a šta je nasleđeno."
       },
       "prednosti": {

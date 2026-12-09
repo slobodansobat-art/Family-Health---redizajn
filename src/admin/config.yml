@@ -7937,6 +7937,61 @@ collections:
                     label: Legenda
                     required: false
                     widget: string
+                  - name: uzorciNaslov
+                    label: Uzorci Naslov
+                    required: false
+                    widget: string
+                  - name: tumorOznaka
+                    label: Tumor Oznaka
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: krvOznaka
+                    label: Krv Oznaka
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: poredjenjeNaslov
+                    label: Poređenje Naslov
+                    required: false
+                    widget: string
+                  - name: redTumor
+                    label: Red tumor
+                    required: false
+                    widget: string
+                  - name: redZdravo
+                    label: Red zdravo
+                    required: false
+                    widget: string
+                  - name: legendaMeta
+                    label: Legenda meta
+                    required: false
+                    widget: string
+                  - name: legendaNasledjeno
+                    label: Legenda nasledjeno
+                    required: false
+                    widget: string
+                  - name: rezultatNaslov
+                    label: Rezultat Naslov
+                    required: false
+                    widget: string
+                  - name: rezultati
+                    label: Rezultati
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
                   - name: nasledjeno
                     label: Nasledjeno
                     required: false

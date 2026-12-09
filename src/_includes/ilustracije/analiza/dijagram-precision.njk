@@ -1,0 +1,67 @@
+{#- Dijagram za Cancer Precision, u tri numerisana koraka (isti stil kao Cancer Advice):
+    1 dva uzorka (tkivo tumora i krv) -> 2 poređenje genetskog zapisa tumora i zdravog tkiva -> 3 šta izveštaj pokazuje.
+    Tekstovi: "dg" = analiza.stranica.zaPacijente.dijagram
+      (uzorciNaslov, tumorOznaka[2 reda], krvOznaka[2 reda], poredjenjeNaslov, redTumor, redZdravo,
+       legendaMeta, legendaNasledjeno, rezultatNaslov, rezultati[3 × 2 reda], opis)
+    Boje su upisane u crtež (isti crtež se koristi i na kanvasu). -#}
+{%- macro broj(n, y) -%}
+<circle cx="30" cy="{{ y }}" r="10" fill="#662D91"></circle><text x="30" y="{{ y + 4.5 }}" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">{{ n }}</text>
+{%- endmacro -%}
+{%- macro strelica(y) -%}
+<path d="M190 {{ y }}v18" stroke="#662D91" stroke-width="1.6" stroke-dasharray="3 4"></path><path d="M185 {{ y + 13 }}l5 6 5-6" fill="none" stroke="#662D91" stroke-width="1.6" stroke-linecap="round"></path>
+{%- endmacro -%}
+{#- Polja genetskog zapisa: 13 polja; "n" = nasleđena promena (u oba reda), "m" = promena samo u tumoru -#}
+{%- set polja = ["", "", "n", "", "", "m", "", "", "", "m", "", "", ""] -%}
+<svg class="analiza-dijagram analiza-dijagram--jedan" width="380" height="440" viewBox="0 0 380 440" role="img" aria-label="{{ dg.opis }}" focusable="false" font-family="IBM Plex Sans, system-ui, sans-serif">
+  {#- 1. Dva uzorka #}
+  {{ broj(1, 16) }}
+  <text x="48" y="21" font-size="13" font-weight="600" fill="#2F1544">{{ dg.uzorciNaslov }}</text>
+  <path d="M44 42c14-4 27 3 29 16s-4 25-17 28-26-1-30-13 5-27 18-31z" fill="#C5B5D9"></path>
+  <circle cx="50" cy="58" r="5" fill="#A27BC9" opacity=".6"></circle><circle cx="62" cy="70" r="6" fill="#A27BC9" opacity=".6"></circle><circle cx="44" cy="74" r="3.5" fill="#A27BC9" opacity=".6"></circle>
+  <text x="86" y="60" font-size="12" fill="#4B5363">{{ dg.tumorOznaka[0] }}</text>
+  <text x="86" y="75" font-size="12" fill="#4B5363">{{ dg.tumorOznaka[1] }}</text>
+  <rect x="222" y="40" width="20" height="50" rx="10" fill="#FFFFFF" stroke="#662D91" stroke-width="1.6"></rect>
+  <rect x="219" y="35" width="26" height="8" rx="3" fill="#662D91"></rect>
+  <path d="M223.5 64h17v16a8.5 8.5 0 0 1-17 0z" fill="#B23A48" opacity=".85"></path>
+  <text x="254" y="60" font-size="12" fill="#4B5363">{{ dg.krvOznaka[0] }}</text>
+  <text x="254" y="75" font-size="12" fill="#4B5363">{{ dg.krvOznaka[1] }}</text>
+  {{ strelica(100) }}
+  {#- 2. Poređenje zapisa tumora i zdravog tkiva #}
+  {{ broj(2, 138) }}
+  <text x="48" y="143" font-size="13" font-weight="600" fill="#2F1544">{{ dg.poredjenjeNaslov }}</text>
+  <rect x="20" y="154" width="340" height="118" rx="20" fill="#FFFFFF"></rect>
+  <text x="36" y="176" font-size="12" font-weight="600" fill="#2F1544">{{ dg.redTumor }}</text>
+  <text x="36" y="228" font-size="12" font-weight="600" fill="#2F1544">{{ dg.redZdravo }}</text>
+  {%- for p in polja %}
+  {%- set x = 36 + loop.index0 * 24 %}
+  {#- red tumora #}
+  {%- if p == "m" %}
+  <rect x="{{ x }}" y="184" width="18" height="22" rx="5" fill="#B23A48"></rect>
+  {%- elif p == "n" %}
+  <rect x="{{ x + 1.5 }}" y="185.5" width="15" height="19" rx="4" fill="#FFFFFF" stroke="#662D91" stroke-width="3"></rect>
+  {%- else %}
+  <rect x="{{ x }}" y="184" width="18" height="22" rx="5" fill="#C5B5D9"></rect>
+  {%- endif %}
+  {#- red zdravog tkiva #}
+  {%- if p == "n" %}
+  <rect x="{{ x + 1.5 }}" y="237.5" width="15" height="19" rx="4" fill="#FFFFFF" stroke="#662D91" stroke-width="3"></rect>
+  {%- else %}
+  <rect x="{{ x }}" y="236" width="18" height="22" rx="5" fill="#E6DCF0"></rect>
+  {%- endif %}
+  {%- endfor %}
+  {#- Legenda #}
+  <rect x="20" y="282" width="14" height="14" rx="4" fill="#B23A48"></rect>
+  <text x="40" y="293" font-size="12" fill="#4B5363">{{ dg.legendaMeta }}</text>
+  <rect x="200" y="283" width="12" height="12" rx="3" fill="#FFFFFF" stroke="#662D91" stroke-width="2.5"></rect>
+  <text x="218" y="293" font-size="12" fill="#4B5363">{{ dg.legendaNasledjeno }}</text>
+  {{ strelica(304) }}
+  {#- 3. Šta izveštaj pokazuje #}
+  {{ broj(3, 342) }}
+  <text x="48" y="347" font-size="13" font-weight="600" fill="#2F1544">{{ dg.rezultatNaslov }}</text>
+  {%- for r in dg.rezultati %}
+  {%- set x = 20 + loop.index0 * 116 %}
+  <rect x="{{ x }}" y="358" width="108" height="58" rx="14" fill="{{ '#F6E3E6' if loop.first else '#E6DCF0' }}"></rect>
+  <text x="{{ x + 54 }}" y="382" text-anchor="middle" font-size="12" font-weight="600" fill="#2F1544">{{ r[0] }}</text>
+  <text x="{{ x + 54 }}" y="398" text-anchor="middle" font-size="12" font-weight="600" fill="#2F1544">{{ r[1] }}</text>
+  {%- endfor %}
+</svg>
