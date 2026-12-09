@@ -32,7 +32,8 @@
 .analiza-hero__putanja a:hover { color: var(--bela); }
 .analiza-hero__nadnaslov { margin-bottom: 14px; font-size: 15px; color: var(--ljubicasta-400); }
 .analiza-hero__naslov { font-family: var(--font-naslov); font-size: 72px; line-height: 1; letter-spacing: -0.8px; }
-.analiza-hero__tekst { margin-top: 22px; max-width: 560px; font-size: 19px; color: var(--tekst-na-tamnom); }
+/* Uvod uvek zauzima isto mesto (3 reda), da hero ima istu visinu na svim analizama */
+.analiza-hero__tekst { margin-top: 22px; max-width: 560px; min-height: 3lh; font-size: 19px; color: var(--tekst-na-tamnom); }
 .analiza-hero__podaci {
   display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px 32px;
   max-width: 980px; margin: 44px 0 0; padding: 26px 0 30px;
@@ -249,7 +250,7 @@
   .analiza-hero__putanja { margin-bottom: 22px; }
   .analiza-hero__nadnaslov { margin-bottom: 6px; font-size: 14px; }
   .analiza-hero__naslov { font-size: 44px; letter-spacing: -0.4px; }
-  .analiza-hero__tekst { margin-top: 14px; font-size: 16px; }
+  .analiza-hero__tekst { margin-top: 14px; min-height: 4lh; font-size: 16px; }
   .analiza-hero__podaci { grid-template-columns: 1fr 1fr; gap: 16px 14px; margin-top: 22px; padding: 18px 0 0; }
   .analiza-hero__podaci dd { margin-top: 3px; font-size: 15px; }
   .analiza-hero__unutra > :last-child:not(dl) { margin-bottom: 0; }

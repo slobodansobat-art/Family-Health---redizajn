@@ -13,11 +13,12 @@
 /* --- Hero: naslov, pretraga i DNK lanac ----------------------------------- */
 .analize-hero { position: relative; overflow: hidden; background: var(--ljubicasta-800); --fokus: var(--fokus-na-tamnom); color: var(--bela); }
 /* Okvir DNK lanca (crta ga js/stranice/onko-analize.js); levo se blago gubi */
-/* Lanac se pruža preko celog hera (kao animacije na stranicama analiza); levo, iza teksta, se gubi */
+/* Okvir lanca: isti kao animacija na stranicama analiza (desna polovina hera, levo i desno se utapa) */
 .analize-hero__dnk {
-  position: absolute; inset: 0; pointer-events: none;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 30%, rgba(0,0,0,.5) 47%, black 62%);
-  mask-image: linear-gradient(90deg, transparent 0, transparent 30%, rgba(0,0,0,.5) 47%, black 62%);
+  position: absolute; top: 24px; bottom: 24px; right: 0; width: min(700px, 50%); pointer-events: none;
+  opacity: .6;   /* lanac je svetliji od ostalih crteža, pa je prigušen da intenzitet bude isti */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 30%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 30%, #000 92%, transparent 100%);
 }
 .analize-hero__platno { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
 .analize-hero__unutra { position: relative; padding-block: 40px 64px; }
@@ -133,21 +134,16 @@
 .analize-kontakt__tekst { color: var(--tekst-na-tamnom); max-width: 400px; }
 .analize-kontakt__forma { flex: 1 1 520px; min-width: 0; }
 
-/* --- Mali laptop: DNK lanac je providniji, da ne smeta naslovu ------------- */
-@media (max-width: 1200px) {
-  .analize-hero__dnk { opacity: .75; }
-}
-
 /* ==========================================================================
    MOBILNI (ispod 960px)
    ========================================================================== */
 @media (max-width: 959px) {
   /* Hero */
-  /* Lanac preko celog hera, providniji (kao na stranicama analiza) */
+  /* Isti okvir kao na stranicama analiza: traka uz vrh, providnija */
   .analize-hero__dnk {
-    opacity: .45;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 20%, black 75%);
-    mask-image: linear-gradient(90deg, transparent 0, transparent 20%, black 75%);
+    top: 4px; bottom: auto; width: 100%; height: 190px; opacity: .45;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 30%, #000 80%);
+    mask-image: linear-gradient(90deg, transparent 0, transparent 30%, #000 80%);
   }
   .analize-hero__unutra { padding-block: 20px 30px; }
   .analize-putanja { margin-bottom: 0; }

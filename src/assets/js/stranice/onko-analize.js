@@ -24,8 +24,8 @@
   // duzina: dužina lanca (deo visine), zavoja: broj zavoja, nagib: ugao (rad),
   // brzina: okretanje, korak: gustina kuglica, rb: veličina kuglice,
   // bokeh/iskre: broj čestica u pozadini, mut: redni brojevi "mutiranih" parova
-  var DNK_DESKTOP = { R: 62, cx: 0.69, cy: 0.5, duzina: 2.5, zavoja: 6.2, nagib: 1.3, brzina: 0.28, korak: 3, rb: 5.2, bokeh: 26, iskre: 60, mut: [14, 33, 52] };
-  var DNK_MOBILNI = { R: 30, cx: 0.6, cy: 0.5, duzina: 2.2, zavoja: 4.4, nagib: 1.25, brzina: 0.28, korak: 2.4, rb: 3.2, bokeh: 10, iskre: 22, mut: [9, 26] };
+  var DNK_DESKTOP = { R: 46, cx: 0.56, cy: 0.5, duzina: 1.9, zavoja: 4.6, nagib: 1.32, brzina: 0.28, korak: 3, rb: 4.4, bokeh: 18, iskre: 40, mut: [12, 30] };
+  var DNK_MOBILNI = { R: 26, cx: 0.6, cy: 0.5, duzina: 2.2, zavoja: 4.2, nagib: 1.32, brzina: 0.28, korak: 2.4, rb: 3, bokeh: 8, iskre: 16, mut: [9, 24] };
 
   function pokreniDNK() {
     var platno = document.querySelector("[data-analize-dnk]");

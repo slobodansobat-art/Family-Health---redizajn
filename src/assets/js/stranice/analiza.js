@@ -164,17 +164,17 @@
   // Cancer Detect: krvni sud sa zrncima krvi i fragmentima DNK; tumorska DNK zasvetli zlatno
   function napraviKrv(o) {
     var M = o.mobilni, zrnca = [], fragmenti = [];
-    for (var i = 0; i < (M ? 30 : 54); i++) {
+    for (var i = 0; i < (M ? 44 : 84); i++) {
       zrnca.push({ x: Math.random(), traka: slucajno(-1, 1), r: slucajno(4, 8) * (M ? 0.85 : 1), d: slucajno(0.3, 1), f: slucajno(0, 6.28), ugao: slucajno(-0.6, 0.6) });
     }
-    for (var j = 0; j < (M ? 7 : 11); j++) {
-      fragmenti.push({ x: j / (M ? 7 : 11) + slucajno(-0.03, 0.03), traka: slucajno(-0.7, 0.7), d: slucajno(0.55, 1), f: slucajno(0, 6.28), tumor: j % 4 === 1 });
+    for (var j = 0; j < (M ? 9 : 14); j++) {
+      fragmenti.push({ x: j / (M ? 9 : 14) + slucajno(-0.03, 0.03), traka: slucajno(-0.7, 0.7), d: slucajno(0.55, 1), f: slucajno(0, 6.28), tumor: j % 4 === 1 });
     }
     var nisan = null, sledeci = 1.2;
     return function crtaj(ctx, t, W, H) {
       ctx.clearRect(0, 0, W, H);
-      var sredina = function (x) { return H * 0.5 + Math.sin(x / W * 5.2 + t * 0.25) * H * 0.07; };
-      var pola = H * (M ? 0.36 : 0.32);
+      var sredina = function (x) { return H * 0.5 + Math.sin(x / W * 5.2 + t * 0.25) * H * 0.04; };
+      var pola = H * (M ? 0.44 : 0.42);
       // Zidovi suda i blaga ispuna
       var g = ctx.createLinearGradient(0, 0, 0, H);
       g.addColorStop(0, rgba(BOJA.roze, 0)); g.addColorStop(0.5, rgba(BOJA.roze, 0.06)); g.addColorStop(1, rgba(BOJA.roze, 0));
@@ -320,21 +320,25 @@
     var M = o.mobilni, CIKLUS = 12;
     return function crtaj(ctx, t, W, H) {
       ctx.clearRect(0, 0, W, H);
-      var faza = o.mirno ? 0.8 : (t % CIKLUS) / CIKLUS;
+      var faza = o.mirno ? 0.8 : ((t + CIKLUS * 0.22) % CIKLUS) / CIKLUS;
       var prov = faza < 0.06 ? faza / 0.06 : faza > 0.92 ? (1 - faza) / 0.08 : 1;
-      var x0 = W * (M ? 0.34 : 0.3), x1 = W * 0.94, yDno = H * (M ? 0.84 : 0.8), yVrh = H * 0.12;
+      var x0 = W * (M ? 0.36 : 0.24), x1 = W * 0.97, yDno = H * 0.86, yVrh = H * 0.08;
       var n = MRD_VREDNOSTI.length, korak = (x1 - x0) / (n - 1);
       var tacka = function (i) { return { x: x0 + i * korak, y: yDno - MRD_VREDNOSTI[i] * (yDno - yVrh) }; };
       var ySnimak = yDno - 0.55 * (yDno - yVrh);
-      var vel = M ? 10 : 12;
+      var vel = M ? 11 : 13;
       ctx.globalAlpha = prov;
+      // Mreža u pozadini (ispunjava ceo okvir, kao redovi slova u "nizu")
+      ctx.strokeStyle = rgba(BOJA.lav, 0.07); ctx.lineWidth = 1;
+      for (var gy = 1; gy <= 5; gy++) { var yy = yDno - gy * (yDno - yVrh) / 5; ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(W, yy); ctx.stroke(); }
+      for (var gx = -2; gx < n + 2; gx++) { var xx = x0 + gx * korak; ctx.beginPath(); ctx.moveTo(xx, yVrh); ctx.lineTo(xx, yDno); ctx.stroke(); }
       // Osa vremena sa kontrolama
       ctx.strokeStyle = rgba(BOJA.lav, 0.28); ctx.lineWidth = 1;
-      ctx.beginPath(); ctx.moveTo(x0 - korak * 0.4, yDno); ctx.lineTo(x1 + 10, yDno); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(0, yDno); ctx.lineTo(W, yDno); ctx.stroke();
       ctx.font = font(vel, 500); ctx.textBaseline = "top"; ctx.textAlign = "center";
       // Prag snimanja (isprekidano)
       ctx.setLineDash([5, 6]); ctx.strokeStyle = rgba(BOJA.lav, 0.4);
-      ctx.beginPath(); ctx.moveTo(x0 - korak * 0.4, ySnimak); ctx.lineTo(x1 + 10, ySnimak); ctx.stroke(); ctx.setLineDash([]);
+      ctx.beginPath(); ctx.moveTo(0, ySnimak); ctx.lineTo(W, ySnimak); ctx.stroke(); ctx.setLineDash([]);
       ctx.textAlign = "left"; ctx.textBaseline = "bottom"; ctx.fillStyle = rgba(BOJA.lav, 0.6);
       ctx.fillText("vidljivo na snimanju", x0 - korak * 0.4, ySnimak - 5);
       // Kriva se iscrtava kontrolu po kontrolu
@@ -384,12 +388,25 @@
 
   // Cancer Advice: nalazi stižu do konzilijuma; lekari razmenjuju mišljenje; nastaje zajednička preporuka
   function napraviKonzilijum(o) {
-    var M = o.mobilni, br = 5, nalazi = [];
-    for (var i = 0; i < (M ? 4 : 6); i++) nalazi.push({ f: i / (M ? 4 : 6), y: slucajno(-1, 1), d: slucajno(0.4, 1) });
+    var M = o.mobilni, br = 6, nalazi = [], zvezde = [];
+    for (var i = 0; i < (M ? 5 : 8); i++) nalazi.push({ f: i / (M ? 5 : 8), y: slucajno(-1, 1), d: slucajno(0.4, 1) });
+    for (var z = 0; z < (M ? 18 : 36); z++) zvezde.push({ x: Math.random(), y: Math.random(), v: slucajno(2, 5), f: slucajno(0, 6.28), r: slucajno(0.7, 1.6) });
     var CIKLUS = 7;
     return function crtaj(ctx, t, W, H) {
       ctx.clearRect(0, 0, W, H);
-      var cx = W * (M ? 0.7 : 0.64), cy = H * 0.5, rx = Math.min(W * 0.26, H * 0.75), ry = H * (M ? 0.36 : 0.34);
+      var cx = W * (M ? 0.66 : 0.6), cy = H * 0.5, rx = W * (M ? 0.3 : 0.33), ry = H * 0.4;
+      // Sazvežđe u pozadini: tačke koje plove i tanke niti između bliskih
+      var tz = [];
+      for (var zi = 0; zi < zvezde.length; zi++) {
+        var zv = zvezde[zi], zx = zv.x * W + Math.sin(t * 0.2 + zv.f) * 8, zy = ((zv.y * H - t * zv.v) % H + H) % H;
+        tz.push([zx, zy]);
+        ctx.fillStyle = rgba(BOJA.lav, 0.18 + 0.2 * (0.5 + 0.5 * Math.sin(t + zv.f))); ctx.beginPath(); ctx.arc(zx, zy, zv.r, 0, 6.283); ctx.fill();
+      }
+      ctx.lineWidth = 0.6;
+      for (var za = 0; za < tz.length; za++) for (var zb = za + 1; zb < tz.length; zb++) {
+        var ddx = tz[za][0] - tz[zb][0], ddy = tz[za][1] - tz[zb][1], dd = ddx * ddx + ddy * ddy;
+        if (dd < 5000) { ctx.strokeStyle = rgba(BOJA.lav, 0.1 * (1 - dd / 5000)); ctx.beginPath(); ctx.moveTo(tz[za][0], tz[za][1]); ctx.lineTo(tz[zb][0], tz[zb][1]); ctx.stroke(); }
+      }
       var lekari = [];
       for (var i = 0; i < br; i++) {
         var u = -Math.PI / 2 + i * 6.283 / br + t * 0.04;
