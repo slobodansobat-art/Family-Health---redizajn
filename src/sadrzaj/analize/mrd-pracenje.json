@@ -3,14 +3,206 @@
   "slug": "mrd-pracenje",
   "redosled": 50,
   "premium": false,
-  "opis": "Traži tragove tumorske DNK u krvi posle lečenja, pre standardnih metoda.",
+  "opis": "Genetski otisak tumora, pa praćenje istih promena u krvi, tokom i posle lečenja.",
   "ciljevi": [
     "pra"
   ],
   "tkivo": true,
   "krv": true,
   "uzorak": "Prvo tkivo i krv, zatim krv",
-  "vreme": "kontrola na 3–4 meseca",
-  "imaStranicu": false,
-  "posebanLink": ""
+  "vreme": "kontrola na 3–6 meseci",
+  "imaStranicu": true,
+  "posebanLink": "",
+  "stranica": {
+    "seo": {
+      "naslov": "MRD praćenje – tumorska DNK u krvi posle lečenja | Family Health",
+      "opis": "MRD praćenje pravi genetski otisak tumora i zatim ga traži u uzorcima krvi, uz kontrole na 3 do 6 meseci. Bez ponovne biopsije."
+    },
+    "hero": {
+      "animacija": true,
+      "nadnaslov": "Praćenje bolesti posle lečenja, iz uzorka krvi",
+      "tekst": "Iz tkiva tumora pravi se genetski otisak, a zatim se u uzorcima krvi prate baš te promene. Tako se mogu otkriti veoma male količine tumorske DNK, i kada tumor nije vidljiv standardnim pregledima.",
+      "podaci": [
+        {
+          "oznaka": "Za koga",
+          "vrednost": "Solidni tumori, tokom i posle lečenja"
+        },
+        {
+          "oznaka": "Uzorak",
+          "vrednost": "Prvo tkivo tumora i krv, zatim samo krv"
+        },
+        {
+          "oznaka": "Kontrole",
+          "vrednost": "Na 3 do 6 meseci"
+        },
+        {
+          "oznaka": "Laboratorija",
+          "vrednost": "CeGaT, Tibingen, Nemačka"
+        }
+      ]
+    },
+    "zaLekare": {
+      "tehnicki": {
+        "naslov": "Tehnički podaci",
+        "tekst": "Tkivno informisana (tissue-informed) analiza minimalne rezidualne bolesti, zasnovana na sekvenciranju celog genoma (WGS) i longitudinalnom praćenju cirkulišuće tumorske DNK (ctDNA).",
+        "stavke": [
+          {
+            "oznaka": "1. Otisak tumora",
+            "vrednost": "Paralelni WGS tumorskog i normalnog tkiva; somatske, tumor-specifične varijante, bez germinalnih"
+          },
+          {
+            "oznaka": "2. Praćenje",
+            "vrednost": "Tečna biopsija: iste varijante se traže u narednim uzorcima krvi"
+          },
+          {
+            "oznaka": "Osetljivost",
+            "vrednost": "Do 0,02% tumorskog sadržaja (200 ppm)"
+          },
+          {
+            "oznaka": "Prikaz",
+            "vrednost": "Kvantifikacija ctDNA i grafički prikaz kroz vreme"
+          },
+          {
+            "oznaka": "Kontrole",
+            "vrednost": "Na 3 do 6 meseci, samo uzorak krvi"
+          },
+          {
+            "oznaka": "Namenjeno",
+            "vrednost": "Solidni tumori koji u krv ispuštaju merljivu količinu ctDNA"
+          }
+        ]
+      },
+      "uzorak": {
+        "naslov": "Uzorak",
+        "stavke": [
+          {
+            "istaknuto": "Za otisak:",
+            "tekst": "tumorsko tkivo iz patologije, sa najmanje 20% tumorskih ćelija, i krv"
+          },
+          {
+            "istaknuto": "Za svaku kontrolu:",
+            "tekst": "samo uzorak krvi"
+          },
+          {
+            "istaknuto": "",
+            "tekst": "Uz prvi uzorak: patohistološki nalaz i popunjen uputni obrazac"
+          }
+        ],
+        "napomena": "Uzorak iz patologije donosi pacijent. Transport u laboratoriju organizuje Family Health."
+      },
+      "izvestaj": {
+        "naslov": "Medicinski izveštaj sadrži",
+        "stavke": [
+          "Da li je tumorska DNK pronađena u krvi i u kojoj količini",
+          "Grafički prikaz svih dosadašnjih kontrola",
+          "Poređenje sa prethodnim nalazom"
+        ]
+      },
+      "dokumenti": {
+        "stavke": [
+          {
+            "tekst": "Kako uputiti pacijenta, korak po korak",
+            "link": "/za-lekare/"
+          }
+        ]
+      }
+    },
+    "zaPacijente": {
+      "objasnjenje": {
+        "naslov": "Šta analiza pokazuje, jednostavnim rečima",
+        "tekstMd": "Završetak lečenja ne znači uvek da su nestale sve tumorske ćelije. Ponekad ostanu veoma male količine koje standardni pregledi još ne mogu da vide.\n\nMRD praćenje prvo iz tkiva tumora pravi genetski otisak: skup promena koje ima samo vaš tumor. Posle toga se u uzorcima krvi proverava da li se te promene pojavljuju.\n\nRezultati svih kontrola prikazuju se zajedno, pa vaš onkolog vidi kako se nalaz menja kroz vreme. Promena u krvi ponekad može da se vidi i pre nego što se bolest vidi na skeneru ili magnetnoj rezonanci.",
+        "preporukaNaslov": "Kada se analiza preporučuje",
+        "preporuka": [
+          "Posle operacije ili završene terapije, kao dodatak redovnim kontrolama",
+          "Tokom lečenja, za praćenje odgovora na terapiju",
+          "Kada lekar želi da prati bolest bez ponovne biopsije"
+        ]
+      },
+      "dijagram": {
+        "opis": "Pravljenje otiska: promene prisutne samo u tumoru ulaze u otisak, a promene prisutne i u zdravom tkivu se ne prate",
+        "tumor": "Tumor",
+        "zdravo": "Zdravo tkivo, iz krvi",
+        "meta": "samo u tumoru: deo otiska",
+        "nasledjeno": "u oba tkiva: ne prati se",
+        "napomena": "Otisak čine samo promene kojih nema u zdravom tkivu. Te iste promene se posle traže u krvi, na svakoj kontroli."
+      },
+      "koraci": {
+        "naslov": "Šta je potrebno od vas",
+        "stavke": [
+          {
+            "naslov": "Konsultacije",
+            "podnaslov": "Besplatno",
+            "glava": "Prvo razgovaramo o nalazu",
+            "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu.",
+            "cinjenice": [
+              "Bez obaveze",
+              "Javljamo se istog radnog dana"
+            ],
+            "ilustracija": "analiza/nalaz"
+          },
+          {
+            "naslov": "Tkivo iz bolnice",
+            "podnaslov": "Donosite ga vi",
+            "glava": "Tkivo već postoji u patologiji",
+            "tekst": "Uzorak tumora čuva patologija bolnice u kojoj je rađena biopsija ili operacija. Preuzimate ga vi i donosite nama, a mi vam kažemo tačno šta da tražite.",
+            "cinjenice": [
+              "Nije potrebna nova biopsija",
+              "Uz uzorak: patohistološki nalaz"
+            ],
+            "ilustracija": "analiza/tkivo"
+          },
+          {
+            "naslov": "Vađenje krvi",
+            "podnaslov": "U ordinaciji ili kod kuće",
+            "glava": "Krv za otisak i za svaku kontrolu",
+            "tekst": "Uz tkivo, za otisak je potrebna i krv. Na svakoj sledećoj kontroli dovoljan je samo uzorak krvi, bez biopsije.",
+            "cinjenice": [
+              "Bez ponovne biopsije",
+              "Dolazak na kućnu adresu ne naplaćujemo"
+            ],
+            "ilustracija": "analiza/krv"
+          },
+          {
+            "naslov": "Kontrole",
+            "podnaslov": "Na 3–6 meseci",
+            "glava": "Rezultati kroz vreme",
+            "tekst": "Posle svake kontrole izveštaj dobijate vi i vaš onkolog. Rezultati se prikazuju grafički, pa se vidi kako se nalaz menja.",
+            "cinjenice": [
+              "Grafički prikaz svih kontrola",
+              "Samo uzorak krvi"
+            ],
+            "ilustracija": "analiza/grafikon"
+          }
+        ],
+        "poslednje": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      },
+      "cena": {
+        "naslov": "Koliko košta?",
+        "tekst": "Cena zavisi od toga koja analiza i koji dodaci imaju smisla za vaš slučaj. Na besplatnim konsultacijama dobijate preporuku i tačnu cenu, pre nego što se za bilo šta odlučite.",
+        "dugme": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      }
+    },
+    "srodne": {
+      "stavke": [
+        {
+          "slug": "cancer-detect",
+          "opis": "Tečna biopsija, iz krvi"
+        },
+        {
+          "slug": "cancer-precision",
+          "opis": "Analiza tkiva tumora, 781 gen"
+        },
+        {
+          "slug": "cancer-advice",
+          "opis": "Konzilijum nemačkih onkologa"
+        }
+      ]
+    }
+  }
 }

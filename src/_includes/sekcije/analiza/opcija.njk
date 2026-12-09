@@ -1,0 +1,18 @@
+{#- ANALIZA · kartica "opcija": proširenje iste analize (npr. Cancer Precision Double Best)
+    Prikazuje se ispod oba taba (vidi je i lekar i pacijent), iznad srodnih analiza.
+    Sadržaj: analiza.stranica.opcija = { id, oznaka, naslov, tekst, dugme { tekst, link } }
+    "id" je sidro za link iz kataloga (npr. /onkogenetika/analize/cancer-precision/#double-best).
+    Stil: css/stranice/analiza.css (.analiza-opcija) -#}
+{%- set o = s.opcija or {} -%}
+{%- if o.naslov -%}
+<section class="kontejner analiza-opcija" id="{{ o.id or 'opcija' }}" aria-label="{{ o.naslov }}">
+  <div class="analiza-opcija__kartica">
+    <div class="analiza-opcija__tekst">
+      {%- if o.oznaka %}<p class="analiza-opcija__oznaka">{{ o.oznaka }}</p>{% endif %}
+      <h2 class="analiza-opcija__naslov">{{ o.naslov }}</h2>
+      {%- if o.tekst %}<p>{{ o.tekst }}</p>{% endif %}
+    </div>
+    {%- if o.dugme.tekst %}<a href="{{ o.dugme.link }}" class="dugme dugme--obrub analiza-opcija__dugme">{{ o.dugme.tekst }}</a>{% endif %}
+  </div>
+</section>
+{%- endif -%}

@@ -3,14 +3,182 @@
   "slug": "cancer-essential",
   "redosled": 20,
   "premium": false,
-  "opis": "Ciljani paneli za određeni tip tumora, sa pokrivenošću većom od 1000×.",
+  "opis": "Ciljani panel od 6 do 24 gena, prema vrsti tumora, za izbor ciljane terapije.",
   "ciljevi": [
     "ter"
   ],
   "tkivo": true,
   "krv": false,
-  "uzorak": "Tkivo [potvrditi]",
-  "vreme": "oko 3 nedelje",
-  "imaStranicu": false,
-  "posebanLink": ""
+  "uzorak": "Tkivo",
+  "vreme": "3–4 nedelje",
+  "imaStranicu": true,
+  "posebanLink": "",
+  "stranica": {
+    "seo": {
+      "naslov": "Cancer Essential – ciljana analiza tumora | Family Health",
+      "opis": "Cancer Essential ispituje od 6 do 24 gena važnih za vrstu tumora i navodi ciljane lekove za pronađene promene. Rezultat za 3 do 4 nedelje."
+    },
+    "hero": {
+      "animacija": true,
+      "nadnaslov": "Ciljana analiza tumora, prema njegovoj vrsti",
+      "tekst": "Ispituje gene koji su važni baš za vrstu tumora koju pacijent ima, od 6 do 24, i navodi da li za pronađene promene postoji ciljani lek.",
+      "podaci": [
+        {
+          "oznaka": "Za koga",
+          "vrednost": "Solidni tumori poznate vrste, kada se bira terapija"
+        },
+        {
+          "oznaka": "Uzorak",
+          "vrednost": "Tkivo tumora"
+        },
+        {
+          "oznaka": "Rezultat",
+          "vrednost": "Za 3 do 4 nedelje"
+        },
+        {
+          "oznaka": "Laboratorija",
+          "vrednost": "CeGaT, Tibingen, Nemačka"
+        }
+      ]
+    },
+    "zaLekare": {
+      "tehnicki": {
+        "naslov": "Tehnički podaci",
+        "tekst": "Ciljana NGS analiza somatskih promena u tumorskom tkivu, za identifikaciju klinički relevantnih biomarkera koji utiču na izbor ciljane terapije.",
+        "stavke": [
+          {
+            "oznaka": "Paneli",
+            "vrednost": "6 do 24 gena, prema lokalizaciji tumora"
+          },
+          {
+            "oznaka": "Tumori",
+            "vrednost": "Pluća, dojka, jajnik, debelo crevo, prostata, želudac, pankreas, štitasta žlezda, melanom, gliom i drugi"
+          },
+          {
+            "oznaka": "Promene",
+            "vrednost": "SNV, odabrane genske fuzije, MSI na zahtev; kod određenih tumora strukturne promene u 8 gena"
+          },
+          {
+            "oznaka": "Metoda",
+            "vrednost": "Ciljani NGS; prosečna dubina 1.000×"
+          },
+          {
+            "oznaka": "Senzitivnost i specifičnost",
+            "vrednost": "> 99,8% / > 99,9%"
+          },
+          {
+            "oznaka": "Vreme izrade",
+            "vrednost": "3–4 nedelje od prijema uzorka u laboratoriju"
+          }
+        ]
+      },
+      "uzorak": {
+        "naslov": "Uzorak",
+        "stavke": [
+          {
+            "istaknuto": "Tumorsko tkivo:",
+            "tekst": "uzorak iz patologije, sa najmanje 20% tumorskih ćelija"
+          },
+          {
+            "istaknuto": "",
+            "tekst": "Uz uzorak: patohistološki nalaz i popunjen uputni obrazac"
+          }
+        ],
+        "napomena": "Uzorak iz patologije donosi pacijent. Transport u laboratoriju organizuje Family Health."
+      },
+      "izvestaj": {
+        "naslov": "Medicinski izveštaj sadrži",
+        "stavke": [
+          "Klinički relevantne mutacije",
+          "Potencijalne terapijske opcije, uključujući lekove sa EMA i/ili FDA odobrenjem",
+          "Stručnu interpretaciju, koju potpisuju dva nemačka onkologa"
+        ]
+      },
+      "dokumenti": {
+        "stavke": [
+          {
+            "tekst": "Kako uputiti pacijenta, korak po korak",
+            "link": "/za-lekare/"
+          }
+        ]
+      }
+    },
+    "zaPacijente": {
+      "objasnjenje": {
+        "naslov": "Šta analiza pokazuje, jednostavnim rečima",
+        "tekstMd": "Svaki tumor ima svoje genetske karakteristike. Cancer Essential ispituje gene za koje se zna da su važni baš za vrstu tumora koju imate: od 6 do 24, u zavisnosti od tumora.\n\nRezultat pokazuje da li tumor ima promenu za koju postoji ciljani lek. Vaš onkolog tako dobija osnovu za izbor daljeg lečenja.",
+        "preporukaNaslov": "Kada se analiza preporučuje",
+        "preporuka": [
+          "Kada onkolog bira terapiju za tumor poznate vrste",
+          "Kod tumora pluća, dojke, jajnika, debelog creva, prostate, želuca, pankreasa i štitaste žlezde, kao i kod melanoma i glioma"
+        ]
+      },
+      "koraci": {
+        "naslov": "Šta je potrebno od vas",
+        "stavke": [
+          {
+            "naslov": "Konsultacije",
+            "podnaslov": "Besplatno",
+            "glava": "Prvo razgovaramo o nalazu",
+            "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu.",
+            "cinjenice": [
+              "Bez obaveze",
+              "Javljamo se istog radnog dana"
+            ],
+            "ilustracija": "analiza/nalaz"
+          },
+          {
+            "naslov": "Tkivo iz bolnice",
+            "podnaslov": "Donosite ga vi",
+            "glava": "Tkivo već postoji u patologiji",
+            "tekst": "Uzorak tumora čuva patologija bolnice u kojoj je rađena biopsija ili operacija. Preuzimate ga vi i donosite nama, a mi vam kažemo tačno šta da tražite.",
+            "cinjenice": [
+              "Nije potrebna nova biopsija",
+              "Uz uzorak: patohistološki nalaz"
+            ],
+            "ilustracija": "analiza/tkivo"
+          },
+          {
+            "naslov": "Izveštaj",
+            "podnaslov": "Za 3–4 nedelje",
+            "glava": "Izveštaj za vas i vašeg onkologa",
+            "tekst": "Izveštaj dobijate vi i vaš onkolog. Navodi pronađene promene i ciljane lekove za njih, a potpisuju ga dva nemačka onkologa.",
+            "cinjenice": [
+              "Ciljani lekovi za pronađene promene",
+              "Po želji: Cancer Advice konzilijum"
+            ],
+            "ilustracija": "analiza/izvestaj"
+          }
+        ],
+        "poslednje": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      },
+      "cena": {
+        "naslov": "Koliko košta?",
+        "tekst": "Cena zavisi od toga koja analiza i koji dodaci imaju smisla za vaš slučaj. Na besplatnim konsultacijama dobijate preporuku i tačnu cenu, pre nego što se za bilo šta odlučite.",
+        "dugme": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      }
+    },
+    "srodne": {
+      "stavke": [
+        {
+          "slug": "cancer-precision",
+          "opis": "Šira analiza: 781 gen, TMB, MSI i HRD"
+        },
+        {
+          "slug": "cancer-detect",
+          "opis": "Tečna biopsija, iz krvi"
+        },
+        {
+          "slug": "cancer-advice",
+          "opis": "Konzilijum nemačkih onkologa"
+        }
+      ]
+    }
+  }
 }

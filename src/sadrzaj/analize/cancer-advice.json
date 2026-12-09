@@ -3,7 +3,7 @@
   "slug": "cancer-advice",
   "redosled": 80,
   "premium": false,
-  "opis": "Konzilijum nemačkih onkologa tumači nalaz i, zajedno sa vašim lekarom, predlaže terapiju.",
+  "opis": "Konzilijum nemačkih onkologa: razgovor preko video poziva i pisana preporuka za sledeći korak u lečenju.",
   "ciljevi": [
     "tum"
   ],
@@ -11,6 +11,177 @@
   "krv": false,
   "uzorak": "Postojeći nalazi",
   "vreme": "2 nedelje",
-  "imaStranicu": false,
-  "posebanLink": ""
+  "imaStranicu": true,
+  "posebanLink": "",
+  "stranica": {
+    "seo": {
+      "naslov": "Cancer Advice – konzilijum nemačkih onkologa | Family Health",
+      "opis": "Onkolozi laboratorije CeGaT pregledaju vaše nalaze, razgovaraju sa vama preko video poziva i za 2 nedelje šalju pisanu preporuku za dalje lečenje."
+    },
+    "hero": {
+      "animacija": true,
+      "nadnaslov": "Konzilijum nemačkih onkologa za vaš slučaj",
+      "tekst": "Onkolozi laboratorije CeGaT pregledaju vaše nalaze i dosadašnje lečenje, razgovaraju sa vama preko video poziva i pišu preporuku za sledeći korak u lečenju.",
+      "podaci": [
+        {
+          "oznaka": "Za koga",
+          "vrednost": "Kada standardna terapija nije dala očekivani rezultat ili su opcije ograničene"
+        },
+        {
+          "oznaka": "Potrebno",
+          "vrednost": "Vaši postojeći nalazi, bez novog uzorka"
+        },
+        {
+          "oznaka": "Izveštaj",
+          "vrednost": "Za 2 nedelje, na engleskom"
+        },
+        {
+          "oznaka": "Konzilijum",
+          "vrednost": "Onkolozi laboratorije CeGaT, Nemačka"
+        }
+      ]
+    },
+    "zaLekare": {
+      "tehnicki": {
+        "naslov": "Šta konzilijum radi",
+        "tekst": "Individualna terapijska preporuka na osnovu svih dostupnih podataka o tumoru i dosadašnjem lečenju pacijenta.",
+        "stavke": [
+          {
+            "oznaka": "Ulazni podaci",
+            "vrednost": "Rezultati molekularnih analiza, imunohistohemija, prethodne terapije"
+          },
+          {
+            "oznaka": "Terapijske opcije",
+            "vrednost": "Standardne terapije (in-label), primena van odobrene indikacije (off-label) i kliničke studije"
+          },
+          {
+            "oznaka": "Naučna osnova",
+            "vrednost": "Za off-label opcije: podaci iz studija i stručne literature"
+          },
+          {
+            "oznaka": "Kliničke studije",
+            "vrednost": "Pretraga aktivnih studija koje odgovaraju pacijentu"
+          },
+          {
+            "oznaka": "Razgovor",
+            "vrednost": "Video poziv sa pacijentom, na engleskom; razgovor vodi i prevodi lekar Family Health"
+          },
+          {
+            "oznaka": "Izveštaj",
+            "vrednost": "Za 2 nedelje, na engleskom"
+          }
+        ]
+      },
+      "uzorak": {
+        "naslov": "Šta je potrebno",
+        "stavke": [
+          {
+            "istaknuto": "Novi uzorak:",
+            "tekst": "nije potreban"
+          },
+          {
+            "istaknuto": "Nalazi:",
+            "tekst": "patohistološki nalaz, rezultati molekularnih analiza i imunohistohemije, podaci o dosadašnjim terapijama"
+          }
+        ],
+        "napomena": "Pacijent ništa ne šalje laboratoriji. Potrebno je samo da ima svoje nalaze."
+      },
+      "izvestaj": {
+        "naslov": "Izveštaj konzilijuma sadrži",
+        "stavke": [
+          "Pregled terapijskih mogućnosti u tri kategorije",
+          "Obrazloženje svake preporuke",
+          "Naučne dokaze za primenu van odobrene indikacije",
+          "Odgovarajuće aktivne kliničke studije"
+        ]
+      },
+      "dokumenti": {
+        "stavke": [
+          {
+            "tekst": "Kako uputiti pacijenta, korak po korak",
+            "link": "/za-lekare/"
+          }
+        ]
+      }
+    },
+    "zaPacijente": {
+      "objasnjenje": {
+        "naslov": "Šta je konzilijum, jednostavnim rečima",
+        "tekstMd": "Kada se čini da su mogućnosti lečenja ograničene, korisno je dodatno stručno mišljenje. Cancer Advice je konzilijum nemačkih onkologa koji pregleda sve vaše nalaze i dosadašnje lečenje.\n\nSa lekarima konzilijuma razgovarate preko video poziva. Razgovor je na engleskom, a vodi ga naš lekar, koji vam ujedno i prevodi.\n\nZa dve nedelje dobijate pisani izveštaj sa mogućnostima za sledeći korak. Izveštaj je podrška vašem onkologu: odluku o terapiji i dalje donosi lekar koji vas leči.",
+        "preporukaNaslov": "Kada konzilijum ima smisla",
+        "preporuka": [
+          "Kada standardna terapija nije dala očekivani rezultat",
+          "Kada je bolest uznapredovala ili se vratila",
+          "Kada su standardne mogućnosti lečenja ograničene",
+          "Kada postoje genetske promene koje mogu da ukažu na dodatne opcije"
+        ]
+      },
+      "koraci": {
+        "naslov": "Šta je potrebno od vas",
+        "stavke": [
+          {
+            "naslov": "Konsultacije",
+            "podnaslov": "Besplatno",
+            "glava": "Prvo razgovaramo o nalazima",
+            "tekst": "Zakažite konsultacije i ponesite nalaze koje imate. Naš lekar procenjuje da li konzilijum ima smisla i predlaže cenu.",
+            "cinjenice": [
+              "Bez obaveze",
+              "Novi uzorak nije potreban"
+            ],
+            "ilustracija": "analiza/nalaz"
+          },
+          {
+            "naslov": "Video poziv",
+            "podnaslov": "Naš lekar prevodi",
+            "glava": "Razgovor sa konzilijumom",
+            "tekst": "Sa nemačkim onkolozima razgovarate preko video poziva. Razgovor je na engleskom, a naš lekar ga vodi i prevodi.",
+            "cinjenice": [
+              "Na engleskom, uz prevod",
+              "Nalaze ne šaljete sami"
+            ],
+            "ilustracija": "analiza/video"
+          },
+          {
+            "naslov": "Izveštaj",
+            "podnaslov": "Za 2 nedelje",
+            "glava": "Preporuka za vašeg onkologa",
+            "tekst": "Pisani izveštaj, na engleskom, dobijate vi i vaš onkolog. Sadrži moguće terapije, obrazloženje i odgovarajuće kliničke studije.",
+            "cinjenice": [
+              "Standardne i dodatne opcije",
+              "Kliničke studije za vaš slučaj"
+            ],
+            "ilustracija": "analiza/izvestaj"
+          }
+        ],
+        "poslednje": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      },
+      "cena": {
+        "naslov": "Koliko košta?",
+        "tekst": "Cena zavisi od toga koja analiza i koji dodaci imaju smisla za vaš slučaj. Na besplatnim konsultacijama dobijate preporuku i tačnu cenu, pre nego što se za bilo šta odlučite.",
+        "dugme": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      }
+    },
+    "srodne": {
+      "stavke": [
+        {
+          "slug": "cancer-precision",
+          "opis": "Analiza tkiva tumora, 781 gen"
+        },
+        {
+          "slug": "cancer-detect",
+          "opis": "Tečna biopsija, iz krvi"
+        },
+        {
+          "slug": "mrd-pracenje",
+          "opis": "Praćenje posle lečenja"
+        }
+      ]
+    }
+  }
 }

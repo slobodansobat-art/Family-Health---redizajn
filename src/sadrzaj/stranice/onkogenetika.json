@@ -42,7 +42,7 @@
         "analiza": "Cancer Precision ili Cancer Essential",
         "opis": "Poredimo tumorsko i zdravo tkivo i za svaku relevantnu promenu navodimo da li postoji ciljani lek ili klinička studija.",
         "uzorak": "Uzorak tumora iz patologije i krv",
-        "rezultat": "Za 3 do 4 nedelje",
+        "rezultat": "Za 3 do 6 nedelja, zavisno od analize",
         "dugme": {
           "tekst": "Sve o analizi Cancer Precision →",
           "link": "/onkogenetika/analize/cancer-precision/"
@@ -53,21 +53,21 @@
         "analiza": "Tečna biopsija (Cancer Detect)",
         "opis": "Genetski profil tumora dobijamo iz uzorka krvi, bez nove biopsije.",
         "uzorak": "Tri epruvete za slobodnu DNK, po 8,5 ml",
-        "rezultat": "Za 3 do 4 nedelje",
+        "rezultat": "Za 4 do 6 nedelja",
         "dugme": {
-          "tekst": "",
-          "link": ""
+          "tekst": "Sve o analizi Cancer Detect →",
+          "link": "/onkogenetika/analize/cancer-detect/"
         }
       },
       {
         "pitanje": "Da li se bolest vratila?",
         "analiza": "MRD praćenje",
-        "opis": "Tragove tumorske DNK u krvi otkrivamo pre standardnih metoda, uz kontrolu na svaka 3 do 4 meseca.",
+        "opis": "Tragove tumorske DNK tražimo u krvi i kada tumor nije vidljiv standardnim pregledima, uz kontrolu na svaka 3 do 6 meseci.",
         "uzorak": "Jednom tkivo i krv, zatim samo krv",
-        "rezultat": "[potvrditi]",
+        "rezultat": "Kontrola na 3 do 6 meseci",
         "dugme": {
-          "tekst": "",
-          "link": ""
+          "tekst": "Sve o MRD praćenju →",
+          "link": "/onkogenetika/analize/mrd-pracenje/"
         }
       },
       {
@@ -95,12 +95,12 @@
       {
         "pitanje": "Šta rezultati znače za lečenje?",
         "analiza": "Cancer Advice",
-        "opis": "Konzilijum nemačkih onkologa tumači nalaz i, zajedno sa vašim lekarom, predlaže terapiju.",
-        "uzorak": "Postojeći genetski nalazi",
-        "rezultat": "Za 2 nedelje",
+        "opis": "Konzilijum nemačkih onkologa pregleda vaše nalaze, razgovara sa vama preko video poziva i predlaže mogućnosti za sledeći korak u lečenju.",
+        "uzorak": "Postojeći nalazi, bez novog uzorka",
+        "rezultat": "Izveštaj za 2 nedelje, na engleskom",
         "dugme": {
-          "tekst": "",
-          "link": ""
+          "tekst": "Sve o konzilijumu Cancer Advice →",
+          "link": "/onkogenetika/analize/cancer-advice/"
         }
       }
     ]
@@ -136,12 +136,12 @@
       },
       {
         "naslov": "Analiza u Nemačkoj",
-        "podnaslov": "Obično 3 do 4 nedelje",
+        "podnaslov": "Obično 3 do 6 nedelja",
         "glava": "Sekvenciranje tumora i zdravog tkiva",
         "tekst": "Uzorci putuju u laboratoriju CeGaT u Tibingenu, gde se porede tumorsko i zdravo tkivo.",
         "cinjenice": [
           "Transport organizujemo mi",
-          "Rezultat za 3 do 4 nedelje"
+          "Rezultat za 3 do 6 nedelja"
         ],
         "ilustracija": "onkogenetika/analiza"
       },

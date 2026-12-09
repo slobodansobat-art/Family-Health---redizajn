@@ -3,30 +3,42 @@
   "slug": "cancer-precision",
   "redosled": 10,
   "premium": false,
-  "opis": "Široka analiza tumora: stotine gena, RNA fuzije, TMB, MSI i HRD, za izbor ciljane terapije.",
+  "opis": "Široka analiza tumora: 781 gen, fuzije, TMB, MSI i HRD, za izbor ciljane terapije.",
   "ciljevi": [
     "ter"
   ],
   "tkivo": true,
   "krv": true,
   "uzorak": "Tkivo i krv",
-  "vreme": "3–4 nedelje",
+  "vreme": "4–6 nedelja",
   "imaStranicu": true,
   "posebanLink": "",
   "stranica": {
     "seo": {
       "naslov": "Cancer Precision – test za ciljanu terapiju | Family Health",
-      "opis": "Cancer Precision poredi tumorsko i zdravo tkivo i navodi ciljane lekove i kliničke studije za relevantne promene. Rezultat za 3 do 4 nedelje."
+      "opis": "Cancer Precision poredi tumorsko i zdravo tkivo i navodi ciljane lekove i kliničke studije za relevantne promene. Rezultat za 4 do 6 nedelja."
     },
     "hero": {
       "animacija": true,
       "nadnaslov": "Analiza tumora za izbor ciljane terapije",
       "tekst": "Poredimo genetski zapis tumora sa zdravim tkivom istog pacijenta i za svaku relevantnu promenu navodimo da li postoji ciljani lek ili klinička studija.",
       "podaci": [
-        { "oznaka": "Za koga", "vrednost": "Solidni tumori, najčešće kada se bira terapija" },
-        { "oznaka": "Uzorak", "vrednost": "Tkivo tumora i epruveta krvi" },
-        { "oznaka": "Rezultat", "vrednost": "Za 3 do 4 nedelje" },
-        { "oznaka": "Laboratorija", "vrednost": "CeGaT, Tibingen, Nemačka" }
+        {
+          "oznaka": "Za koga",
+          "vrednost": "Solidni tumori, najčešće kada se bira terapija"
+        },
+        {
+          "oznaka": "Uzorak",
+          "vrednost": "Tkivo tumora i epruveta krvi"
+        },
+        {
+          "oznaka": "Rezultat",
+          "vrednost": "Za 4 do 6 nedelja"
+        },
+        {
+          "oznaka": "Laboratorija",
+          "vrednost": "CeGaT, Tibingen, Nemačka"
+        }
       ]
     },
     "zaLekare": {
@@ -34,20 +46,59 @@
         "naslov": "Tehnički podaci",
         "tekst": "Sveobuhvatna NGS analiza solidnih tumora uz poređenje tumorskog i normalnog tkiva, koje pouzdano razdvaja somatske od germinativnih varijanti.",
         "stavke": [
-          { "oznaka": "Panel", "vrednost": "787 somatskih gena povezanih sa tumorima [potvrditi broj]" },
-          { "oznaka": "RNA fuzije", "vrednost": "Ciljana analiza fuzija 31 gena od terapijskog značaja" },
-          { "oznaka": "Biomarkeri", "vrednost": "TMB, MSI, HRD, CNV, onkogeni virusi" },
-          { "oznaka": "Metoda", "vrednost": "NGS, tumor–normal; pokrivenost 500–1000×" },
-          { "oznaka": "Senzitivnost i specifičnost", "vrednost": "99,9% / 99,9%" },
-          { "oznaka": "Vreme izrade", "vrednost": "3–4 nedelje od prijema uzorka u laboratoriju" }
+          {
+            "oznaka": "Panel",
+            "vrednost": "781 gen povezan sa razvojem i lečenjem solidnih tumora"
+          },
+          {
+            "oznaka": "Fuzije",
+            "vrednost": "Terapijski relevantne genske fuzije u više od 30 gena"
+          },
+          {
+            "oznaka": "Promene",
+            "vrednost": "SNV, insercije i delecije, translokacije, CNV"
+          },
+          {
+            "oznaka": "Biomarkeri",
+            "vrednost": "TMB, MSI i HRD, za procenu imunoterapije i PARP inhibitora"
+          },
+          {
+            "oznaka": "Onkogene infekcije",
+            "vrednost": "HPV, EBV, MCV, CMV, H. pylori, HBV"
+          },
+          {
+            "oznaka": "Metoda",
+            "vrednost": "NGS, tumor–normal; dubina 500–1.000×"
+          },
+          {
+            "oznaka": "Senzitivnost i specifičnost",
+            "vrednost": "> 97,6% / > 99,9%"
+          },
+          {
+            "oznaka": "Dodatno, po dogovoru",
+            "vrednost": "RNA analiza fuzionih transkripata, ekspresija gena, multiplex imunofluorescencija"
+          },
+          {
+            "oznaka": "Vreme izrade",
+            "vrednost": "4–6 nedelja od prijema uzorka u laboratoriju"
+          }
         ]
       },
       "uzorak": {
         "naslov": "Uzorak",
         "stavke": [
-          { "istaknuto": "Tumorsko tkivo:", "tekst": "uzorak iz patologije, sa najmanje 20% tumorskih ćelija" },
-          { "istaknuto": "Normalno tkivo:", "tekst": "krv u EDTA epruveti od 3,0 ml" },
-          { "istaknuto": "", "tekst": "Uz uzorak: patohistološki nalaz i popunjen uputni obrazac" }
+          {
+            "istaknuto": "Tumorsko tkivo:",
+            "tekst": "uzorak iz patologije, sa najmanje 20% tumorskih ćelija"
+          },
+          {
+            "istaknuto": "Normalno tkivo:",
+            "tekst": "krv u EDTA epruveti od 3,0 ml"
+          },
+          {
+            "istaknuto": "",
+            "tekst": "Uz uzorak: patohistološki nalaz i popunjen uputni obrazac"
+          }
         ],
         "napomena": "Uzorak iz patologije donosi pacijent. Transport u laboratoriju organizuje Family Health."
       },
@@ -55,15 +106,18 @@
         "naslov": "Medicinski izveštaj sadrži",
         "stavke": [
           "Varijante sa potencijalnim terapijskim značajem",
-          "Predlog ciljane terapije za svaku relevantnu varijantu",
-          "TMB i MSI status, značajne za imunoterapiju",
-          "CNV i opis puteva razvoja tumora",
-          "Opcija: proširen izveštaj i tumačenje konzilijuma (Cancer Advice)"
+          "Pregled terapijskih opcija, uključujući lekove sa EMA/FDA odobrenjem",
+          "TMB, MSI i HRD, značajne za imunoterapiju i PARP inhibitore",
+          "Klinički relevantne nasledne i odabrane farmakogenetske varijante",
+          "Opcija: tumačenje konzilijuma nemačkih onkologa (Cancer Advice)"
         ]
       },
       "dokumenti": {
         "stavke": [
-          { "tekst": "Kako uputiti pacijenta, korak po korak", "link": "/za-lekare/" }
+          {
+            "tekst": "Kako uputiti pacijenta, korak po korak",
+            "link": "/za-lekare/"
+          }
         ]
       }
     },
@@ -94,7 +148,10 @@
             "podnaslov": "Besplatno",
             "glava": "Prvo razgovaramo o nalazu",
             "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu.",
-            "cinjenice": ["Bez obaveze", "Javljamo se istog radnog dana"],
+            "cinjenice": [
+              "Bez obaveze",
+              "Javljamo se istog radnog dana"
+            ],
             "ilustracija": "analiza/nalaz"
           },
           {
@@ -102,7 +159,10 @@
             "podnaslov": "Donosite ga vi",
             "glava": "Tkivo već postoji u patologiji",
             "tekst": "Uzorak tumora čuva patologija bolnice u kojoj je rađena biopsija ili operacija. Preuzimate ga vi i donosite nama, a mi vam kažemo tačno šta da tražite.",
-            "cinjenice": ["Nije potrebna nova biopsija", "Uz uzorak: patohistološki nalaz"],
+            "cinjenice": [
+              "Nije potrebna nova biopsija",
+              "Uz uzorak: patohistološki nalaz"
+            ],
             "ilustracija": "analiza/tkivo"
           },
           {
@@ -110,32 +170,66 @@
             "podnaslov": "U ordinaciji ili kod kuće",
             "glava": "Jedna epruveta krvi",
             "tekst": "Krv služi kao zdravo tkivo za poređenje. Vadimo je u našoj ordinaciji ili kod vas kući, a uzorci zatim putuju u laboratoriju u Nemačkoj.",
-            "cinjenice": ["Jedna EDTA epruveta, 3,0 ml", "Dolazak na kućnu adresu ne naplaćujemo"],
+            "cinjenice": [
+              "Jedna EDTA epruveta, 3,0 ml",
+              "Dolazak na kućnu adresu ne naplaćujemo"
+            ],
             "ilustracija": "analiza/krv"
           },
           {
             "naslov": "Izveštaj",
-            "podnaslov": "Za 3–4 nedelje",
+            "podnaslov": "Za 4–6 nedelja",
             "glava": "Izveštaj za vas i vašeg onkologa",
             "tekst": "Izveštaj dobijate vi i vaš onkolog. Po želji ga tumači i konzilijum nemačkih onkologa, koji predlaže terapiju zajedno sa vašim lekarom.",
-            "cinjenice": ["Ciljani lekovi i studije za relevantne promene", "Po želji: Cancer Advice konzilijum"],
+            "cinjenice": [
+              "Ciljani lekovi i studije za relevantne promene",
+              "Po želji: Cancer Advice konzilijum"
+            ],
             "ilustracija": "analiza/izvestaj"
           }
         ],
-        "poslednje": { "tekst": "Zakažite konsultacije", "link": "#kontakt" }
+        "poslednje": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
       },
       "cena": {
         "naslov": "Koliko košta?",
-        "tekst": "Cena zavisi od toga koja analiza i koji dodaci imaju smisla za vaš slučaj. Posle besplatne procene nalaza dobijate preporuku i tačnu cenu, pre nego što se za bilo šta odlučite.",
-        "dugme": { "tekst": "Zatražite besplatnu procenu", "link": "#kontakt" }
+        "tekst": "Cena zavisi od toga koja analiza i koji dodaci imaju smisla za vaš slučaj. Na besplatnim konsultacijama dobijate preporuku i tačnu cenu, pre nego što se za bilo šta odlučite.",
+        "dugme": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      }
+    },
+    "opcija": {
+      "id": "double-best",
+      "oznaka": "Opcija: Double Best",
+      "naslov": "Cancer Precision Double Best: tkivo i krv zajedno",
+      "tekst": "Uz analizu tkiva radi se i tečna biopsija iz krvi (Cancer Detect). Tako se dobija detaljan profil tumora i dodatni uvid iz krvi, a analiza krvi kasnije može da se ponavlja tokom lečenja.",
+      "dugme": {
+        "tekst": "Više o analizi iz krvi",
+        "link": "/onkogenetika/analize/cancer-detect/"
       }
     },
     "srodne": {
       "stavke": [
-        { "slug": "cancer-essential", "opis": "Ciljani panel za određene tipove tumora" },
-        { "slug": "cancer-detect", "opis": "Tečna biopsija, iz krvi" },
-        { "slug": "cancer-precision-double-best", "opis": "Tkivo i tečna biopsija zajedno" },
-        { "slug": "mrd-pracenje", "opis": "Rano otkrivanje povratka bolesti" }
+        {
+          "slug": "cancer-essential",
+          "opis": "Ciljani panel za određene tipove tumora"
+        },
+        {
+          "slug": "cancer-detect",
+          "opis": "Tečna biopsija, iz krvi"
+        },
+        {
+          "slug": "mrd-pracenje",
+          "opis": "Praćenje posle lečenja"
+        },
+        {
+          "slug": "cancer-advice",
+          "opis": "Konzilijum nemačkih onkologa"
+        }
       ]
     }
   }

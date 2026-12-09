@@ -32,14 +32,14 @@ Spisak takvih promena i lekova stalno raste, a za mnoge retke promene postoje i 
 
 ## Kako izgleda analiza
 
-Analiza Cancer Precision ispituje 787 gena povezanih sa tumorima i odabrane fuzije 31 gena koje utiču na izbor terapije. Rade je u laboratoriji CeGaT u Tibingenu, u Nemačkoj.
+Analiza Cancer Precision ispituje 781 gen povezan sa tumorima i genske fuzije u više od 30 gena koje utiču na izbor terapije. Rade je u laboratoriji CeGaT u Tibingenu, u Nemačkoj.
 
 Analiza poredi dva uzorka:
 
 - **Tkivo tumora** iz patologije, koje je već sačuvano posle biopsije ili operacije. Nova biopsija najčešće nije potrebna. Uzorak preuzimate iz patologije i donosite nama, a mi vam kažemo tačno šta da tražite.
 - **Krv**, jedna EDTA epruveta od 3,0 ml, kao zdravo tkivo za poređenje. Krv vadimo u našoj ordinaciji ili kod vas kući.
 
-Poređenjem tumora i zdravog tkiva vidi se koje promene pripadaju samom tumoru, a koje su nasleđene. Rezultat stiže za 3 do 4 nedelje od prijema uzorka u laboratoriju.
+Poređenjem tumora i zdravog tkiva vidi se koje promene pripadaju samom tumoru, a koje su nasleđene. Rezultat stiže za 4 do 6 nedelja od prijema uzorka u laboratoriju.
 
 ## Šta piše u izveštaju
 

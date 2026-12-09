@@ -7683,7 +7683,7 @@ collections:
                       - name: vrednost
                         label: Vrednost
                         required: false
-                        widget: string
+                        widget: text
               - name: uzorak
                 label: Uzorak
                 required: false
@@ -7709,11 +7709,11 @@ collections:
                       - name: tekst
                         label: Tekst
                         required: false
-                        widget: string
+                        widget: text
                   - name: napomena
                     label: Napomena
                     required: false
-                    widget: string
+                    widget: text
               - name: izvestaj
                 label: Izvestaj
                 required: false
@@ -7796,7 +7796,7 @@ collections:
                     field:
                       name: stavka
                       label: Stavka
-                      widget: string
+                      widget: text
               - name: dijagram
                 label: Dijagram
                 required: false
@@ -7936,6 +7936,42 @@ collections:
                     widget: string
                   - name: opis
                     label: Opis
+                    required: false
+                    widget: string
+          - name: opcija
+            label: Opcija
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: id
+                label: Id
+                required: false
+                widget: string
+              - name: oznaka
+                label: Oznaka
+                required: false
+                widget: string
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
                     required: false
                     widget: string
   - name: blog

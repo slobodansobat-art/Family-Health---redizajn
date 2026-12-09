@@ -3,14 +3,14 @@
   "slug": "cancer-precision-double-best",
   "redosled": 30,
   "premium": false,
-  "opis": "Cancer Precision i tečna biopsija zajedno, za najpotpuniju sliku tumora.",
+  "opis": "Cancer Precision i tečna biopsija iz krvi zajedno: profil tumora iz tkiva i dodatni uvid iz krvi.",
   "ciljevi": [
     "ter"
   ],
   "tkivo": true,
   "krv": true,
   "uzorak": "Tkivo i krv",
-  "vreme": "[potvrditi]",
+  "vreme": "4–6 nedelja",
   "imaStranicu": false,
-  "posebanLink": ""
+  "posebanLink": "/onkogenetika/analize/cancer-precision/#double-best"
 }

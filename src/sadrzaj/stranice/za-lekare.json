@@ -15,7 +15,7 @@
     "telefonOznaka": "Direktna linija",
     "cinjenice": [
       { "oznaka": "Laboratorija", "vrednost": "CeGaT, Tibingen, Nemačka" },
-      { "oznaka": "Rezultat", "vrednost": "3 do 4 nedelje za većinu analiza" },
+      { "oznaka": "Rezultat", "vrednost": "3 do 6 nedelja, zavisno od analize" },
       { "oznaka": "Uzorak", "vrednost": "Iz patologije, donosi ga pacijent" },
       { "oznaka": "Izveštaj", "vrednost": "Stiže vama i pacijentu" }
     ]
@@ -30,7 +30,7 @@
     "koraci": [
       { "naslov": "Indikacija", "vasTekst": "Uput ili poziv, uz kratku anamnezu i patohistološki nalaz", "nasTekst": "Kontaktiramo pacijenta, besplatna procena i cena pre bilo kakve obaveze" },
       { "naslov": "Uzorak", "vasTekst": "", "nasTekst": "Pacijentu objašnjavamo koji uzorak da preuzme iz patologije; krv vadimo u ordinaciji ili kod pacijenta kući" },
-      { "naslov": "Analiza", "vasTekst": "", "nasTekst": "Transport u laboratoriju CeGaT u Tibingenu i sekvenciranje, 3 do 4 nedelje" },
+      { "naslov": "Analiza", "vasTekst": "", "nasTekst": "Transport u laboratoriju CeGaT u Tibingenu i sekvenciranje, 3 do 6 nedelja" },
       { "naslov": "Izveštaj", "vasTekst": "", "nasTekst": "Izveštaj sa varijantama, TMB, MSI i predlogom terapije šaljemo vama i pacijentu" },
       { "naslov": "Odluka", "vasTekst": "Odluka o terapiji, na osnovu izveštaja", "nasTekst": "Po potrebi, drugo mišljenje konzilijuma nemačkih onkologa" }
     ]
@@ -58,12 +58,12 @@
     "kolonaRezultat": "Rezultat",
     "oznakaPremium": "Premium",
     "redovi": [
-      { "situacija": "Uznapredovali solidni tumor, izbor ciljane terapije", "analiza": "Cancer Precision", "link": "/onkogenetika/analize/cancer-precision/", "uzorak": "Tkivo i krv", "rezultat": "3–4 nedelje", "premium": false },
-      { "situacija": "Poznat tip tumora, ciljano pitanje", "analiza": "Cancer Essential", "link": "/onkogenetika/analize/", "uzorak": "Tkivo [potvrditi]", "rezultat": "oko 3 nedelje", "premium": false },
-      { "situacija": "Tečna biopsija, analiza iz krvi", "analiza": "Cancer Detect", "link": "/onkogenetika/analize/", "uzorak": "Krv, 3 × 8,5 ml", "rezultat": "3–4 nedelje", "premium": false },
-      { "situacija": "Praćenje posle operacije ili terapije", "analiza": "MRD praćenje", "link": "/onkogenetika/analize/", "uzorak": "Tkivo i krv, zatim krv", "rezultat": "na 3–4 meseca", "premium": false },
+      { "situacija": "Uznapredovali solidni tumor, izbor ciljane terapije", "analiza": "Cancer Precision", "link": "/onkogenetika/analize/cancer-precision/", "uzorak": "Tkivo i krv", "rezultat": "4–6 nedelja", "premium": false },
+      { "situacija": "Poznat tip tumora, ciljano pitanje", "analiza": "Cancer Essential", "link": "/onkogenetika/analize/cancer-essential/", "uzorak": "Tkivo", "rezultat": "3–4 nedelje", "premium": false },
+      { "situacija": "Tečna biopsija, analiza iz krvi", "analiza": "Cancer Detect", "link": "/onkogenetika/analize/cancer-detect/", "uzorak": "Krv, 3 × 8,5 ml", "rezultat": "4–6 nedelja", "premium": false },
+      { "situacija": "Praćenje posle operacije ili terapije", "analiza": "MRD praćenje", "link": "/onkogenetika/analize/mrd-pracenje/", "uzorak": "Tkivo i krv, zatim krv", "rezultat": "kontrole na 3–6 meseci", "premium": false },
       { "situacija": "Kandidat za personalizovanu vakcinu", "analiza": "Cancer Neo", "link": "/onkogenetika/cancer-neo/", "uzorak": "Tkivo i krv", "rezultat": "4–6 nedelja", "premium": true },
-      { "situacija": "Postojeći nalaz, potrebno tumačenje", "analiza": "Cancer Advice", "link": "/onkogenetika/analize/", "uzorak": "Postojeći nalazi", "rezultat": "2 nedelje", "premium": false }
+      { "situacija": "Postojeći nalaz, potrebno tumačenje", "analiza": "Cancer Advice", "link": "/onkogenetika/analize/cancer-advice/", "uzorak": "Postojeći nalazi", "rezultat": "2 nedelje", "premium": false }
     ]
   },
   "uzorak": {

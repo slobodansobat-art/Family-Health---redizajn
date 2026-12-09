@@ -3,7 +3,7 @@
   "slug": "cancer-detect",
   "redosled": 40,
   "premium": false,
-  "opis": "Tečna biopsija: genetski profil tumora iz krvi, i praćenje odgovora na terapiju.",
+  "opis": "Tečna biopsija: genetske promene tumora iz uzorka krvi, bez nove biopsije, i praćenje tokom lečenja.",
   "ciljevi": [
     "bez",
     "pra"
@@ -11,7 +11,184 @@
   "tkivo": false,
   "krv": true,
   "uzorak": "Krv, 3 epruvete",
-  "vreme": "3–4 nedelje",
-  "imaStranicu": false,
-  "posebanLink": ""
+  "vreme": "4–6 nedelja",
+  "imaStranicu": true,
+  "posebanLink": "",
+  "stranica": {
+    "seo": {
+      "naslov": "Cancer Detect – tečna biopsija iz krvi | Family Health",
+      "opis": "Cancer Detect traži genetske promene tumora u DNK iz krvi, bez nove biopsije. Analiza može da se ponavlja tokom lečenja. Rezultat za 4 do 6 nedelja."
+    },
+    "hero": {
+      "animacija": true,
+      "nadnaslov": "Tečna biopsija: genetika tumora iz uzorka krvi",
+      "tekst": "Tumor u krv ispušta delove svoje DNK. Analiza ih pronalazi u uzorku krvi i pokazuje promene važne za izbor terapije, bez nove biopsije tumora.",
+      "podaci": [
+        {
+          "oznaka": "Za koga",
+          "vrednost": "Solidni tumori, kada tkivo nije dostupno ili tokom lečenja"
+        },
+        {
+          "oznaka": "Uzorak",
+          "vrednost": "Tri epruvete krvi"
+        },
+        {
+          "oznaka": "Rezultat",
+          "vrednost": "Za 4 do 6 nedelja"
+        },
+        {
+          "oznaka": "Laboratorija",
+          "vrednost": "CeGaT, Tibingen, Nemačka"
+        }
+      ]
+    },
+    "zaLekare": {
+      "tehnicki": {
+        "naslov": "Tehnički podaci",
+        "tekst": "Ciljana NGS analiza slobodne cirkulišuće DNK (cfDNA) iz krvi, za otkrivanje somatskih promena od terapijskog značaja. Posebno je indikovana kada tumorsko tkivo nije dostupno ili je potrebna neinvazivna molekularna procena.",
+        "stavke": [
+          {
+            "oznaka": "Panel",
+            "vrednost": "Hotspot regioni u 31 genu; kompletni kodirajući regioni TP53 i PTEN"
+          },
+          {
+            "oznaka": "Fuzije",
+            "vrednost": "Odabrane strukturne varijante i fuzije u 6 gena: ALK, RET, ROS1, FGFR2, FGFR3, NTRK1"
+          },
+          {
+            "oznaka": "Metoda",
+            "vrednost": "NGS sa duplex UMI tehnologijom"
+          },
+          {
+            "oznaka": "Prag prijavljivanja",
+            "vrednost": "NAF ≥ 0,25%"
+          },
+          {
+            "oznaka": "Dubina sekvenciranja",
+            "vrednost": "50.000–100.000× (sirova)"
+          },
+          {
+            "oznaka": "Ponavljanje",
+            "vrednost": "Serijsko testiranje: molekularni odgovor na terapiju, nove promene povezane sa rezistencijom ili progresijom"
+          },
+          {
+            "oznaka": "Vreme izrade",
+            "vrednost": "4–6 nedelja od prijema uzorka u laboratoriju"
+          }
+        ]
+      },
+      "uzorak": {
+        "naslov": "Uzorak",
+        "stavke": [
+          {
+            "istaknuto": "Krv:",
+            "tekst": "tri epruvete za cfDNA od 8,5 ml"
+          },
+          {
+            "istaknuto": "Tkivo tumora:",
+            "tekst": "nije potrebno"
+          },
+          {
+            "istaknuto": "",
+            "tekst": "Uz uzorak: patohistološki nalaz i popunjen uputni obrazac"
+          }
+        ],
+        "napomena": "Krv vadimo u ordinaciji ili kod pacijenta kući. Transport u laboratoriju organizuje Family Health."
+      },
+      "izvestaj": {
+        "naslov": "Medicinski izveštaj sadrži",
+        "stavke": [
+          "Klinički relevantne somatske promene pronađene u cfDNA",
+          "Pregled terapijskih opcija, uključujući lekove sa EMA/FDA odobrenjem",
+          "Opcija: tumačenje konzilijuma nemačkih onkologa (Cancer Advice)"
+        ]
+      },
+      "dokumenti": {
+        "stavke": [
+          {
+            "tekst": "Kako uputiti pacijenta, korak po korak",
+            "link": "/za-lekare/"
+          }
+        ]
+      }
+    },
+    "zaPacijente": {
+      "objasnjenje": {
+        "naslov": "Šta analiza pokazuje, jednostavnim rečima",
+        "tekstMd": "Tokom lečenja tumor može da menja svoje osobine. Može da razvije nove genetske promene i postane otporan na terapiju koja je ranije delovala.\n\nTumor u krv ispušta male delove svoje DNK. Cancer Detect ih traži u uzorku krvi, u 31 genu i odabranim genskim fuzijama, i može da otkrije i veoma male količine.\n\nZato nije potrebna nova biopsija, a analiza može da se ponovi kada vaš onkolog želi da vidi šta se promenilo.",
+        "preporukaNaslov": "Kada se analiza preporučuje",
+        "preporuka": [
+          "Kada tkivo tumora nije dostupno ili nova biopsija nije moguća",
+          "Tokom lečenja, da se vidi da li tumor razvija otpornost na terapiju",
+          "Posle lečenja, kao dodatak redovnim kontrolama kod onkologa"
+        ]
+      },
+      "koraci": {
+        "naslov": "Šta je potrebno od vas",
+        "stavke": [
+          {
+            "naslov": "Konsultacije",
+            "podnaslov": "Besplatno",
+            "glava": "Prvo razgovaramo o nalazu",
+            "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu.",
+            "cinjenice": [
+              "Bez obaveze",
+              "Javljamo se istog radnog dana"
+            ],
+            "ilustracija": "analiza/nalaz"
+          },
+          {
+            "naslov": "Vađenje krvi",
+            "podnaslov": "U ordinaciji ili kod kuće",
+            "glava": "Tri epruvete krvi",
+            "tekst": "Za analizu je dovoljan uzorak krvi. Vadimo ga u našoj ordinaciji ili kod vas kući, a uzorak zatim putuje u laboratoriju u Nemačkoj.",
+            "cinjenice": [
+              "Nije potrebna nova biopsija",
+              "Dolazak na kućnu adresu ne naplaćujemo"
+            ],
+            "ilustracija": "analiza/krv"
+          },
+          {
+            "naslov": "Izveštaj",
+            "podnaslov": "Za 4–6 nedelja",
+            "glava": "Izveštaj za vas i vašeg onkologa",
+            "tekst": "Izveštaj dobijate vi i vaš onkolog. Za pronađene promene navodi terapijske opcije, a analiza može da se ponovi tokom lečenja.",
+            "cinjenice": [
+              "Terapijske opcije za pronađene promene",
+              "Po želji: Cancer Advice konzilijum"
+            ],
+            "ilustracija": "analiza/izvestaj"
+          }
+        ],
+        "poslednje": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      },
+      "cena": {
+        "naslov": "Koliko košta?",
+        "tekst": "Cena zavisi od toga koja analiza i koji dodaci imaju smisla za vaš slučaj. Na besplatnim konsultacijama dobijate preporuku i tačnu cenu, pre nego što se za bilo šta odlučite.",
+        "dugme": {
+          "tekst": "Zakažite konsultacije",
+          "link": "#kontakt"
+        }
+      }
+    },
+    "srodne": {
+      "stavke": [
+        {
+          "slug": "cancer-precision",
+          "opis": "Analiza tkiva tumora, 781 gen"
+        },
+        {
+          "slug": "mrd-pracenje",
+          "opis": "Praćenje posle lečenja, iz krvi"
+        },
+        {
+          "slug": "cancer-advice",
+          "opis": "Konzilijum nemačkih onkologa"
+        }
+      ]
+    }
+  }
 }
