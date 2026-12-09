@@ -13,10 +13,11 @@
 /* --- Hero: naslov, pretraga i DNK lanac ----------------------------------- */
 .analize-hero { position: relative; overflow: hidden; background: var(--ljubicasta-800); --fokus: var(--fokus-na-tamnom); color: var(--bela); }
 /* Okvir DNK lanca (crta ga js/stranice/onko-analize.js); levo se blago gubi */
+/* Lanac se pruža preko celog hera (kao animacije na stranicama analiza); levo, iza teksta, se gubi */
 .analize-hero__dnk {
-  position: absolute; top: 0; bottom: 0; right: max(0px, calc(50% - 720px)); width: 560px; pointer-events: none;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, black 10%);
-  mask-image: linear-gradient(90deg, transparent 0, black 10%);
+  position: absolute; inset: 0; pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 30%, rgba(0,0,0,.5) 47%, black 62%);
+  mask-image: linear-gradient(90deg, transparent 0, transparent 30%, rgba(0,0,0,.5) 47%, black 62%);
 }
 .analize-hero__platno { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
 .analize-hero__unutra { position: relative; padding-block: 40px 64px; }
@@ -132,9 +133,9 @@
 .analize-kontakt__tekst { color: var(--tekst-na-tamnom); max-width: 400px; }
 .analize-kontakt__forma { flex: 1 1 520px; min-width: 0; }
 
-/* --- Mali laptop: DNK lanac je uži i providniji, da ne smeta naslovu ------- */
+/* --- Mali laptop: DNK lanac je providniji, da ne smeta naslovu ------------- */
 @media (max-width: 1200px) {
-  .analize-hero__dnk { width: 460px; opacity: .55; }
+  .analize-hero__dnk { opacity: .75; }
 }
 
 /* ==========================================================================
@@ -142,11 +143,11 @@
    ========================================================================== */
 @media (max-width: 959px) {
   /* Hero */
-  /* Uži i providniji lanac uz desnu ivicu (ceo u ekranu, nije odsečen) */
+  /* Lanac preko celog hera, providniji (kao na stranicama analiza) */
   .analize-hero__dnk {
-    right: 0; width: 200px; opacity: .4;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, black 50%);
-    mask-image: linear-gradient(90deg, transparent 0, black 50%);
+    opacity: .45;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 20%, black 75%);
+    mask-image: linear-gradient(90deg, transparent 0, transparent 20%, black 75%);
   }
   .analize-hero__unutra { padding-block: 20px 30px; }
   .analize-putanja { margin-bottom: 0; }
