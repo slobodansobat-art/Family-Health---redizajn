@@ -7828,6 +7828,10 @@ collections:
                       name: stavka
                       label: Stavka
                       widget: string
+                  - name: razgovor
+                    label: Razgovor
+                    required: false
+                    widget: string
                   - name: konzilijum
                     label: Konzilijum
                     required: false
@@ -7840,12 +7844,11 @@ collections:
                   - name: poziv
                     label: Poziv
                     required: false
-                    widget: list
-                    label_singular: stavku
-                    field:
-                      name: stavka
-                      label: Stavka
-                      widget: string
+                    widget: string
+                  - name: opcijeNaslov
+                    label: Opcije Naslov
+                    required: false
+                    widget: string
                   - name: opcije
                     label: Opcije
                     required: false
@@ -7858,7 +7861,12 @@ collections:
                   - name: izvestaj
                     label: Izvestaj
                     required: false
-                    widget: string
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
                   - name: tumor
                     label: Tumor
                     required: false

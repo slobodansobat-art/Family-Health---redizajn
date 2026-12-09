@@ -119,7 +119,7 @@
       },
       "dijagram": {
         "vrsta": "konzilijum",
-        "opis": "Vaši nalazi idu konzilijumu nemačkih onkologa; posle video poziva dobijate izveštaj sa tri vrste mogućnosti lečenja.",
+        "opis": "U četiri koraka: vaši nalazi, razgovor sa konzilijumom nemačkih onkologa preko video poziva, tri vrste mogućnosti lečenja koje se razmatraju i pisani izveštaj za vašeg onkologa.",
         "nalazi": "Vaši nalazi",
         "nalaziStavke": [
           [
@@ -135,14 +135,13 @@
             "terapije"
           ]
         ],
+        "razgovor": "Razgovor sa konzilijumom",
         "konzilijum": [
-          "Konzilijum",
-          "nemačkih onkologa"
+          "Nemački onkolozi,",
+          "laboratorija CeGaT"
         ],
-        "poziv": [
-          "Video poziv,",
-          "naš lekar prevodi"
-        ],
+        "poziv": "Video poziv uz prevod",
+        "opcijeNaslov": "Mogućnosti koje se razmatraju",
         "opcije": [
           [
             "Standardne",
@@ -157,7 +156,10 @@
             "studije"
           ]
         ],
-        "izvestaj": "Izveštaj za 2 nedelje",
+        "izvestaj": [
+          "Pisani izveštaj za vas i vašeg onkologa",
+          "Za 2 nedelje, na engleskom"
+        ],
         "napomena": "Konzilijum razmatra tri vrste mogućnosti: standardne terapije, lekove van odobrene indikacije i kliničke studije koje odgovaraju vašem slučaju."
       },
       "prednosti": {

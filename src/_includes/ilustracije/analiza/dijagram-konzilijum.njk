@@ -1,5 +1,7 @@
-{#- Dijagram za Cancer Advice: vaši nalazi -> konzilijum (video poziv) -> tri vrste mogućnosti -> izveštaj.
-    Tekstovi: "dg" = analiza.stranica.zaPacijente.dijagram (nalazi, nalaziStavke[], konzilijum[2 reda], poziv[2 reda], opcije[], izvestaj, opis)
+{#- Dijagram za Cancer Advice, u četiri numerisana koraka:
+    1 vaši nalazi -> 2 razgovor sa konzilijumom (video poziv) -> 3 mogućnosti koje se razmatraju -> 4 pisani izveštaj.
+    Tekstovi: "dg" = analiza.stranica.zaPacijente.dijagram
+      (nalazi, nalaziStavke[], razgovor, konzilijum[2 reda], poziv[2 reda], opcijeNaslov, opcije[], izvestaj[2 reda], opis)
     Boje su upisane u crtež (isti crtež se koristi i na kanvasu). -#}
 {%- macro dokument(x, y) -%}
 <g transform="translate({{ x }} {{ y }})"><rect width="30" height="38" rx="5" fill="#FFFFFF" stroke="#662D91" stroke-width="1.6"></rect><path d="M8 12h14M8 19h14M8 26h9" stroke="#C5B5D9" stroke-width="2" stroke-linecap="round"></path></g>
@@ -7,34 +9,46 @@
 {%- macro lekar(x, y) -%}
 <g transform="translate({{ x }} {{ y }})"><circle r="22" fill="#FFFFFF" stroke="#662D91" stroke-width="1.6"></circle><circle cy="-6" r="7" fill="#A27BC9"></circle><path d="M-12 14c2-8 7-11 12-11s10 3 12 11" fill="#A27BC9"></path></g>
 {%- endmacro -%}
-<svg class="analiza-dijagram analiza-dijagram--jedan" width="380" height="378" viewBox="0 0 380 378" role="img" aria-label="{{ dg.opis }}" focusable="false" font-family="IBM Plex Sans, system-ui, sans-serif">
-  {#- 1. Vaši nalazi: tri dokumenta sa natpisima ispod #}
-  <text x="20" y="20" font-size="13" font-weight="600" fill="#2F1544">{{ dg.nalazi }}</text>
+{%- macro broj(n, y) -%}
+<circle cx="30" cy="{{ y }}" r="10" fill="#662D91"></circle><text x="30" y="{{ y + 4.5 }}" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">{{ n }}</text>
+{%- endmacro -%}
+{%- macro strelica(y) -%}
+<path d="M190 {{ y }}v18" stroke="#662D91" stroke-width="1.6" stroke-dasharray="3 4"></path><path d="M185 {{ y + 13 }}l5 6 5-6" fill="none" stroke="#662D91" stroke-width="1.6" stroke-linecap="round"></path>
+{%- endmacro -%}
+<svg class="analiza-dijagram analiza-dijagram--jedan" width="380" height="438" viewBox="0 0 380 438" role="img" aria-label="{{ dg.opis }}" focusable="false" font-family="IBM Plex Sans, system-ui, sans-serif">
+  {#- 1. Vaši nalazi #}
+  {{ broj(1, 16) }}
+  <text x="48" y="21" font-size="13" font-weight="600" fill="#2F1544">{{ dg.nalazi }}</text>
   {%- for st in dg.nalaziStavke %}
   {%- set cx = 66 + loop.index0 * 124 %}
-  {{ dokument(cx - 15, 32) }}
-  <text x="{{ cx }}" y="88" text-anchor="middle" font-size="12" fill="#4B5363">{{ st[0] }}</text>
-  <text x="{{ cx }}" y="103" text-anchor="middle" font-size="12" fill="#4B5363">{{ st[1] }}</text>
+  {{ dokument(cx - 15, 36) }}
+  <text x="{{ cx }}" y="92" text-anchor="middle" font-size="12" fill="#4B5363">{{ st[0] }}</text>
+  <text x="{{ cx }}" y="107" text-anchor="middle" font-size="12" fill="#4B5363">{{ st[1] }}</text>
   {%- endfor %}
-  <path d="M190 112v22" stroke="#662D91" stroke-width="1.6" stroke-dasharray="3 4"></path>
-  <path d="M185 129l5 6 5-6" fill="none" stroke="#662D91" stroke-width="1.6" stroke-linecap="round"></path>
-  {#- 2. Konzilijum preko video poziva #}
-  <rect x="20" y="140" width="340" height="92" rx="20" fill="#FFFFFF"></rect>
-  {{ lekar(60, 186) }}{{ lekar(110, 186) }}{{ lekar(160, 186) }}
-  <text x="196" y="168" font-size="13" font-weight="600" fill="#2F1544">{{ dg.konzilijum[0] }}</text>
-  <text x="196" y="185" font-size="13" font-weight="600" fill="#2F1544">{{ dg.konzilijum[1] }}</text>
-  <g transform="translate(196 197)"><rect width="18" height="12" rx="3" fill="none" stroke="#662D91" stroke-width="1.5"></rect><path d="M18 4l6-3v10l-6-3" fill="none" stroke="#662D91" stroke-width="1.5" stroke-linejoin="round"></path></g>
-  <text x="226" y="207" font-size="12" fill="#4B5363">{{ dg.poziv[0] }}</text>
-  <text x="226" y="222" font-size="12" fill="#4B5363">{{ dg.poziv[1] }}</text>
-  <path d="M190 236v22" stroke="#662D91" stroke-width="1.6" stroke-dasharray="3 4"></path>
-  <path d="M185 253l5 6 5-6" fill="none" stroke="#662D91" stroke-width="1.6" stroke-linecap="round"></path>
-  {#- 3. Tri vrste mogućnosti #}
+  {{ strelica(114) }}
+  {#- 2. Razgovor sa konzilijumom #}
+  {{ broj(2, 152) }}
+  <text x="48" y="157" font-size="13" font-weight="600" fill="#2F1544">{{ dg.razgovor }}</text>
+  <rect x="20" y="168" width="340" height="84" rx="20" fill="#FFFFFF"></rect>
+  {{ lekar(60, 210) }}{{ lekar(110, 210) }}{{ lekar(160, 210) }}
+  <text x="196" y="200" font-size="12.5" font-weight="600" fill="#2F1544">{{ dg.konzilijum[0] }}</text>
+  <text x="196" y="216" font-size="12.5" font-weight="600" fill="#2F1544">{{ dg.konzilijum[1] }}</text>
+  <g transform="translate(196 226)"><rect width="16" height="11" rx="3" fill="none" stroke="#662D91" stroke-width="1.5"></rect><path d="M16 3.5l5-2.5v9l-5-2.5" fill="none" stroke="#662D91" stroke-width="1.5" stroke-linejoin="round"></path></g>
+  <text x="224" y="236" font-size="12" fill="#4B5363">{{ dg.poziv }}</text>
+  {{ strelica(256) }}
+  {#- 3. Mogućnosti koje konzilijum razmatra #}
+  {{ broj(3, 294) }}
+  <text x="48" y="299" font-size="13" font-weight="600" fill="#2F1544">{{ dg.opcijeNaslov }}</text>
   {%- for op in dg.opcije %}
   {%- set x = 20 + loop.index0 * 116 %}
-  <rect x="{{ x }}" y="264" width="108" height="58" rx="14" fill="{{ '#F6E3E6' if loop.last else '#E6DCF0' }}"></rect>
-  <text x="{{ x + 54 }}" y="288" text-anchor="middle" font-size="12" font-weight="600" fill="#2F1544">{{ op[0] }}</text>
-  <text x="{{ x + 54 }}" y="304" text-anchor="middle" font-size="12" font-weight="600" fill="#2F1544">{{ op[1] }}</text>
+  <rect x="{{ x }}" y="310" width="108" height="54" rx="14" fill="#E6DCF0"></rect>
+  <text x="{{ x + 54 }}" y="333" text-anchor="middle" font-size="12" font-weight="600" fill="#2F1544">{{ op[0] }}</text>
+  <text x="{{ x + 54 }}" y="349" text-anchor="middle" font-size="12" font-weight="600" fill="#2F1544">{{ op[1] }}</text>
   {%- endfor %}
-  <rect x="80" y="338" width="220" height="34" rx="17" fill="#662D91"></rect>
-  <text x="190" y="360" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">{{ dg.izvestaj }}</text>
+  {{ strelica(368) }}
+  {#- 4. Pisani izveštaj: dokument sa kvačicom (nije dugme) #}
+  {{ broj(4, 412) }}
+  <g transform="translate(48 392)"><path d="M0 4a4 4 0 0 1 4-4h18l8 8v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4z" fill="#FFFFFF" stroke="#662D91" stroke-width="1.6"></path><path d="M22 0v8h8" fill="none" stroke="#662D91" stroke-width="1.6"></path><path d="M8 22l5 5 9-10" fill="none" stroke="#B23A48" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></g>
+  <text x="90" y="408" font-size="13" font-weight="600" fill="#2F1544">{{ dg.izvestaj[0] }}</text>
+  <text x="90" y="425" font-size="12" fill="#4B5363">{{ dg.izvestaj[1] }}</text>
 </svg>
