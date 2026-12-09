@@ -1,6 +1,6 @@
 ---
 naslov: "Carski rez"
-opis: "Hitan carski rez – šta da očekujete(#razlozi-za-hitan-carski-rez)"
+opis: "Svaka treća žena porodi se carskim rezom, a procenat operativnog završavanja porođaja iz godine u godinu je sve veći."
 kategorija: "Trudnoća"
 datum: 2021-12-10
 vremeCitanja: "21 min"
@@ -19,7 +19,7 @@ U ovom članku:
 
 [Planirani carski rez](#planirani-carski-rez)
 
-[Hitan carski rez – šta da očekujete](#razlozi-za-hitan-carski-rez)
+[Hitan carski rez – šta da očekujete](#hitan-carski-rez-sta-da-ocekujete)
 
 ## Šta je carski rez?
 Carski rez je akušerska operacija kojom se kroz rezove na trbušnom zidu i donjem materičnom segmentu vrši porođaj bebe u odmaklom stadijumu trudnoće i završava porođaj abdominalnim putem. Zbog svog značaja jedna je od najvažnijih operacija koja se izvodi u ginekologiji i akušerstvu.

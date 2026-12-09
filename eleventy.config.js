@@ -19,6 +19,26 @@ import { onkoMreza } from "./scripts/onko-mreza.js";
 
 const md = markdownIt({ html: false, linkify: true, typographer: false });
 
+// Sidra za naslove u člancima: stari članci imaju sadržaj na vrhu sa linkovima
+// na #naslov (npr. "Šta je carski rez?" -> #sta-je-carski-rez), pa svaki naslov
+// dobija id napravljen od svog teksta (bez kvačica i znakova interpunkcije).
+function slugNaslova(tekst) {
+  return tekst.toLowerCase().replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9\s-]/g, "").trim().replace(/\s+/g, "-").replace(/-+/g, "-");
+}
+function sidraNaslova(biblioteka) {
+  biblioteka.core.ruler.push("sidra_naslova", (stanje) => {
+    const vidjeni = {};
+    stanje.tokens.forEach((tok, i) => {
+      if (tok.type !== "heading_open" || tok.attrGet("id")) return;
+      let id = slugNaslova(stanje.tokens[i + 1].content);
+      if (!id) return;
+      if (vidjeni[id]) id += "-" + ++vidjeni[id]; else vidjeni[id] = 1;
+      tok.attrSet("id", id);
+    });
+  });
+}
+
 const MESECI = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"];
 
 export default function (eleventyConfig) {
@@ -26,6 +46,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("src/sadrzaj/");
   eleventyConfig.addWatchTarget("src/assets/css/");
   eleventyConfig.addWatchTarget("scripts/");
+
+  // Članci (Markdown): id za svaki naslov, za linkove iz sadržaja na vrhu članka
+  eleventyConfig.amendLibrary("md", sidraNaslova);
 
   // --- Fajlovi koji se kopiraju bez obrade ----------------------------------
   eleventyConfig.addPassthroughCopy({ "src/assets/js": "assets/js" });

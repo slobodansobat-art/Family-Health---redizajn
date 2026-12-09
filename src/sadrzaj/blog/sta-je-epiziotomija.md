@@ -1,6 +1,6 @@
 ---
 naslov: "Šta je Epiziotomija?"
-opis: "Komplikacije koje mogu nastati usled Epiziotomije(#komplikacije-koje-mogu-nastati-usled-epiziotomije)"
+opis: "Epiziotomija (episiotomia) je akušerska operacija kojom se preseca međica u toku porođaja radi proširenja porođajnog kanala."
 kategorija: "Trudnoća"
 datum: 2021-12-07
 vremeCitanja: "3 min"
@@ -23,11 +23,13 @@ U ovom članku:
 
 [Infekcija Epiziotomije](#infekcija-epiziotomije)
 
-[Kako izgleda oporavak od Epiziotomije?](#kako-izgleda-oporavak-od-epiziotomije?)
+[Kako izgleda oporavak od Epiziotomije?](#kako-izgleda-oporavak-od-epiziotomije)
 
 [Nega rane od Epiziotomije](#nega-rane-od-epiziotomije)
 
 [Kada možete ponovo imati seksualne odnose?](#kada-mozete-ponovo-imati-seksualne-odnose)
+
+## ŠTA JE EPIZIOTOMIJA?
 
 **Epiziotomija (episiotomia)** je akušerska operacija kojom se preseca međica u toku porođaja radi proširenja porođajnog kanala. Operacija ima za cilj da spreči povređivanje mekih delova porođajnog kanala i smanji mogućnost povređivanja prednjačećeg dela ploda.
 

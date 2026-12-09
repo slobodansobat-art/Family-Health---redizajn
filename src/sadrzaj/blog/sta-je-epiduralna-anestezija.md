@@ -1,6 +1,6 @@
 ---
 naslov: "Šta je epiduralna anestezija?"
-opis: "Epiduralna anestezija – prednosti i rizici(#epiduralna-anestezija-prednosti-i-rizici)"
+opis: "Epiduralnu anesteziju daje anesteziolog u saradnji sa ginekologom kada počnu ritmične i stalne kontrakcije, odnosno kada je porođaj zaista počeo."
 kategorija: "Trudnoća"
 datum: 2021-12-10
 vremeCitanja: "8 min"
@@ -15,7 +15,7 @@ staraAdresa: "/sta-je-epiduralna-anestezija/"
 ---
 U ovom članku:
 
-[Šta je epidural i kako se primenjuje?](#kako-se-primenjuje)
+[Šta je epidural i kako se primenjuje?](#sta-je-epidural-i-kako-se-primenjuje)
 
 [Vrste epidurala](#vrste-epidurala)
 

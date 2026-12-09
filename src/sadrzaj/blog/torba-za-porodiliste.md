@@ -1,6 +1,6 @@
 ---
 naslov: "Torba za porodilište"
-opis: "Pakovanje torbe za porodilište(#pakovanje-torbe-za-porodiliste)"
+opis: "U daljem tekstu saznajte kada je najbolje spakovati torbu, kao i šta će vam biti najpotrebnije tokom dana u porodilištu."
 kategorija: "Trudnoća"
 datum: 2021-12-07
 vremeCitanja: "6 min"

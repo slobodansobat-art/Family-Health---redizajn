@@ -14,7 +14,7 @@
       "pitanjaNaslov": "Sa kojim pitanjem dolazite?",
       "pitanja": [
         { "tekst": "Koja ciljana terapija može da pomogne?", "link": "/onkogenetika/analize/cancer-precision/", "oznaka": "" },
-        { "tekst": "Tečna biopsija", "link": "/onkogenetika/analize/#cilj-bez", "oznaka": "" },
+        { "tekst": "Tečna biopsija", "link": "/onkogenetika/analize/cancer-detect/", "oznaka": "" },
         { "tekst": "Da li se bolest vratila?", "link": "/onkogenetika/#situacija-3", "oznaka": "" },
         { "tekst": "Da li je rizik nasledan?", "link": "/onkogenetika/#situacija-4", "oznaka": "" },
         { "tekst": "Personalizovana vakcina", "link": "/onkogenetika/cancer-neo/", "oznaka": "Premium" }
@@ -24,7 +24,7 @@
       "sklopljenoNaslov": "Genetika tumora",
       "cipoviMobilni": [
         { "tekst": "Ciljana terapija", "link": "/onkogenetika/analize/cancer-precision/", "premium": false },
-        { "tekst": "Tečna biopsija", "link": "/onkogenetika/analize/#cilj-bez", "premium": false },
+        { "tekst": "Tečna biopsija", "link": "/onkogenetika/analize/cancer-detect/", "premium": false },
         { "tekst": "Personalizovana vakcina", "link": "/onkogenetika/cancer-neo/", "premium": true },
         { "tekst": "Za lekare", "link": "/za-lekare/", "premium": false }
       ]
