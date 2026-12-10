@@ -134,7 +134,9 @@
 .lp-korak--poslednji .lp-korak__ikonica { background: var(--ljubicasta-600); border-color: var(--ljubicasta-600); color: var(--bela); }
 /* Sa JS-om: ikonice su ugašene i "pale se" kad ih linija stigne */
 .lp-koraci--ziv .lp-korak__ikonica { z-index: 2; background: var(--bela); border-color: var(--ljubicasta-300); color: var(--ljubicasta-600); transition: background .35s ease, border-color .35s ease, color .35s ease, box-shadow .35s ease; }
-.lp-koraci--ziv .lp-korak__ikonica.je-upaljena { background: var(--ljubicasta-600); border-color: var(--ljubicasta-600); color: var(--bela); box-shadow: 0 0 0 6px var(--ljubicasta-150); }
+.lp-koraci--ziv .lp-korak__ikonica.je-upaljena { background: var(--ljubicasta-600); border-color: var(--ljubicasta-600); color: var(--bela); }
+/* Poslednja upaljena ikonica (dokle je linija stigla) pulsira */
+.lp-koraci--ziv .lp-korak__ikonica.je-aktivna { animation: lp-puls 2.4s ease-out infinite; }
 .lp-korak__tekst { display: flex; flex-direction: column; gap: 6px; }
 .lp-korak__broj { font-size: 14px; font-weight: 600; color: var(--lp-podnaslov); }
 .lp-korak__naslov { font-size: 23px; line-height: 1.15; color: var(--ljubicasta-800); }
@@ -246,7 +248,7 @@
 .lp-hvala__link { margin-top: 14px; color: var(--ljubicasta-600); font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) {
-  .lp-puls, .lp-hero__mrlja, .lp-hero__foto { animation: none; }
+  .lp-puls, .lp-hero__mrlja, .lp-hero__foto, .lp-koraci--ziv .lp-korak__ikonica.je-aktivna { animation: none; }
   .lp-poziv svg, .lp-koraci--ziv .lp-korak__ikonica, .lp-slajder__tacka { transition: none; }
 }
 

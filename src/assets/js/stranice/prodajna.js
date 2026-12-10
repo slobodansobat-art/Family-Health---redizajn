@@ -18,7 +18,7 @@
   // 2. Proces u 5 koraka: linija se puni dok se skroluje, a ikonica se "pali"
   //    kad je linija stigne. Telefon: linija ide nadole i prati skrol (do 65%
   //    visine ekrana). Desktop: koraci su u redu, linija se puni sleva nadesno
-  //    dok red prolazi kroz donju trećinu ekrana.
+  //    dok red prolazi kroz donju trećinu ekrana. Poslednja upaljena ikonica pulsira.
   var koraci = document.querySelector("[data-lp-koraci]");
   if (koraci) {
     var ikone = Array.prototype.slice.call(koraci.querySelectorAll(".lp-korak__ikonica"));
@@ -42,6 +42,8 @@
         ikone.forEach(function (ik) { ik.classList.toggle("je-upaljena", centar(ik).x - prvi.x <= duzina + 1); });
       }
       koraci.style.setProperty("--lp-popuna", duzina + "px");
+      var upaljene = ikone.filter(function (ik) { return ik.classList.contains("je-upaljena"); });
+      ikone.forEach(function (ik) { ik.classList.toggle("je-aktivna", ik === upaljene[upaljene.length - 1]); });
     };
     var zakazi = function () { if (!zakazano) { zakazano = true; window.requestAnimationFrame(osvezi); } };
     koraci.classList.add("lp-koraci--ziv");
