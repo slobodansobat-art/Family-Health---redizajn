@@ -1,5 +1,8 @@
-{#- PRODAJNA · MATIČNE ĆELIJE · zašto na porođaju: tekst + tri faze (porođaj istaknut)
-    Sadržaj: stranice.cuvanjeMaticnihCelija.prilika · Stil: .lp-prilika -#}
+{#- PRODAJNA · MATIČNE ĆELIJE · zašto na porođaju: tekst + vremenska linija sa tri faze
+    Faza sa "istaknuto" je porođaj (veliki krug u "prozoru"); faze posle nje su izbledele.
+    "oznaka" je mala oznaka iznad tačke (npr. "Vi ste ovde"); prazno = bez oznake.
+    Sadržaj: stranice.cuvanjeMaticnihCelija.prilika · Stil: .lp-prilika, .lp-tok -#}
+{%- from "sekcije/cuvanje-maticnih/ikone.njk" import ikona -%}
 {%- set d = stranice.cuvanjeMaticnihCelija.prilika -%}
 <section class="kontejner lp-prilika" aria-labelledby="lp-prilika-naslov">
   <div class="lp-prilika__tekst">
@@ -7,12 +10,18 @@
     <p class="lp-prilika__podnaslov">{{ d.podnaslov }}</p>
     <p class="lp-prilika__opis">{{ d.tekst }}</p>
   </div>
-  <ol class="lp-faze">
-    {%- for f in d.faze %}
-    <li class="lp-faza{% if f.istaknuto %} lp-faza--istaknuta{% endif %}">
-      <span class="lp-faza__tacka{% if f.istaknuto %} lp-puls{% endif %}" aria-hidden="true"></span>
-      <span class="lp-faza__tekst"><span class="lp-faza__naziv">{{ f.naziv }}</span><span class="lp-faza__opis">{{ f.tekst }}</span></span>
-    </li>
-    {%- endfor %}
-  </ol>
+  <div class="lp-tok">
+    <ol class="lp-faze">
+      {%- for f in d.faze %}
+      <li class="lp-faza{% if f.istaknuto %} lp-faza--istaknuta{% endif %}">
+        <span class="lp-faza__red" aria-hidden="true">
+          {%- if f.oznaka %}<span class="lp-faza__oznaka">{{ f.oznaka }}</span>{% endif -%}
+          <span class="lp-faza__tacka{% if f.istaknuto %} lp-puls{% endif %}">{% if f.istaknuto %}{{ ikona("srce", 32) }}{% endif %}</span>
+        </span>
+        <span class="lp-faza__naziv">{{ f.naziv }}{% if f.oznaka %}<span class="sr-only"> ({{ f.oznaka }})</span>{% endif %}</span>
+        <span class="lp-faza__opis">{{ f.tekst }}</span>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
 </section>

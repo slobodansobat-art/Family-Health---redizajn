@@ -1,11 +1,13 @@
 {#- PRODAJNA · MATIČNE ĆELIJE · proces u 5 koraka (desktop: red, telefon: kolona)
+    Linija se puni i ikonice se "pale" dok se skroluje (js/stranice/prodajna.js).
+    Bez JS-a: isprekidana linija, istaknuta samo poslednja ikonica.
     Sadržaj: stranice.cuvanjeMaticnihCelija.proces · Stil: .lp-proces -#}
 {%- from "sekcije/cuvanje-maticnih/ikone.njk" import ikona, poziv -%}
 {%- set d = stranice.cuvanjeMaticnihCelija.proces -%}
 <section class="kontejner lp-proces" aria-labelledby="lp-proces-naslov">
   <h2 id="lp-proces-naslov" class="naslov-l lp-proces__naslov">{{ d.naslov }}</h2>
   <p class="lp-proces__uvod">{{ d.uvod }}</p>
-  <ol class="lp-koraci">
+  <ol class="lp-koraci" data-lp-koraci>
     {%- for s in d.koraci %}
     <li class="lp-korak{% if loop.last %} lp-korak--poslednji{% endif %}">
       <span class="lp-korak__ikonica">{{ ikona(s.ikona, 30) }}</span>

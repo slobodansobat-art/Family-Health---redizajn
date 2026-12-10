@@ -1806,6 +1806,10 @@ collections:
                     label: Tekst
                     required: false
                     widget: string
+                  - name: oznaka
+                    label: Oznaka
+                    required: false
+                    widget: string
                   - name: istaknuto
                     label: Istaknuto
                     required: false

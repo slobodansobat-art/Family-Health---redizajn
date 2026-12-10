@@ -38,16 +38,19 @@
       {
         "naziv": "Tokom trudnoće",
         "tekst": "Informišete se i dogovarate",
+        "oznaka": "Vi ste ovde",
         "istaknuto": false
       },
       {
         "naziv": "Porođaj",
         "tekst": "Jedini trenutak za prikupljanje",
+        "oznaka": "",
         "istaknuto": true
       },
       {
         "naziv": "Posle porođaja",
         "tekst": "Uzorak više nije moguće prikupiti",
+        "oznaka": "",
         "istaknuto": false
       }
     ]
