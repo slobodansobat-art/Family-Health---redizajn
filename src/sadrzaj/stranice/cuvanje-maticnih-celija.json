@@ -1,0 +1,197 @@
+{
+  "_naziv": "Prodajna stranica: čuvanje matičnih ćelija (kampanje)",
+  "seo": {
+    "naslov": "Čuvanje matičnih ćelija iz krvi pupčanika, 20 godina za 1.380 € | Family Health",
+    "opis": "Sačuvajte matične ćelije iz krvi pupčanika u banci Cells4Life, uz TotiCyte obradu. Posebna ponuda: 20 godina čuvanja za 1.380 € umesto 1.980 €. Zakažite besplatnu konsultaciju."
+  },
+  "zaglavlje": {
+    "pitanje": "Imate pitanje?",
+    "dugme": "Zakažite konsultaciju"
+  },
+  "hero": {
+    "oznaka": "Matične ćelije iz krvi pupčanika",
+    "naslov": "Sačuvajte mogućnost za budućnost svog deteta.",
+    "tekst": "Čuvanje matičnih ćelija iz krvi pupčanika jedinstvena je mogućnost koja postoji samo u trenutku rođenja. Informišite se na vreme o postupku, uslovima čuvanja i mogućnostima primene.",
+    "ponuda": {
+      "oznaka": "Posebna ponuda",
+      "trajanje": "20 godina čuvanja",
+      "cena": "1.380 €",
+      "staraCena": "1.980 €",
+      "usteda": "Ušteda 600 €"
+    },
+    "dugme": "Zakažite besplatnu konsultaciju",
+    "iliPozovite": "ili pozovite",
+    "stavke": [
+      "Prikupljanje u svim porodilištima u Srbiji",
+      "Ne naplaćujemo ako uzorak nije podoban",
+      "Mogućnost plaćanja na rate"
+    ],
+    "slika": "/assets/slike/ai-maticne.webp",
+    "slikaOpis": "Stopala novorođenčeta u šakama roditelja",
+    "znacka": "Samo jednom, na porođaju"
+  },
+  "prilika": {
+    "naslov": "Zašto se uzorak prikuplja na porođaju?",
+    "podnaslov": "Jedna prilika koja se ne ponavlja.",
+    "tekst": "Krv iz pupčanika sadrži hematopoetske matične ćelije koje se koriste u transplantacionoj medicini za lečenje određenih bolesti krvi, imunog sistema i metabolizma. Uzorak se prikuplja nakon rođenja bebe i presecanja pupčane vrpce. Zato je važno da se o ovoj mogućnosti informišete tokom trudnoće, pre porođaja.",
+    "faze": [
+      {
+        "naziv": "Tokom trudnoće",
+        "tekst": "Informišete se i dogovarate",
+        "istaknuto": false
+      },
+      {
+        "naziv": "Porođaj",
+        "tekst": "Jedini trenutak za prikupljanje",
+        "istaknuto": true
+      },
+      {
+        "naziv": "Posle porođaja",
+        "tekst": "Uzorak više nije moguće prikupiti",
+        "istaknuto": false
+      }
+    ]
+  },
+  "proces": {
+    "naslov": "Kako izgleda proces čuvanja",
+    "uvod": "Pet koraka, od prvog razgovora do dugoročnog čuvanja. Vi treba samo da ponesete set u porodilište.",
+    "koraci": [
+      {
+        "ikona": "set",
+        "naslov": "Priprema pre porođaja",
+        "tekst": "Kontaktirate nas, dobijate sve informacije i set za prikupljanje i transport uzorka."
+      },
+      {
+        "ikona": "srce",
+        "naslov": "Prikupljanje na porođaju",
+        "tekst": "Posle rođenja bebe i presecanja pupčane vrpce, zdravstveno osoblje prikuplja krv iz pupčanika. Ne ometa porođaj i nije bolno za mamu i bebu."
+      },
+      {
+        "ikona": "transport",
+        "naslov": "Transport do laboratorije",
+        "tekst": "Uzorak se, prema dogovorenoj proceduri, transportuje do laboratorije."
+      },
+      {
+        "ikona": "laboratorija",
+        "naslov": "Obrada i kontrola kvaliteta",
+        "tekst": "Uzorak prolazi laboratorijsku obradu i provere. Dobijate informacije o rezultatima i podobnosti uzorka za čuvanje."
+      },
+      {
+        "ikona": "hladno",
+        "naslov": "Dugoročno čuvanje na –196 °C",
+        "tekst": "Uzorak koji ispunjava kriterijume priprema se za kriogeno čuvanje na –196 °C."
+      }
+    ],
+    "dugme": "Zakažite besplatnu konsultaciju"
+  },
+  "razlozi": {
+    "naslov": "Zašto Family Health",
+    "uvod": "Četiri konkretna razloga zbog kojih roditelji biraju nas.",
+    "stavke": [
+      {
+        "ikona": "lekar",
+        "naslov": "Iza procesa stoji medicinsko iskustvo",
+        "tekst": "Family Health vodi lekar sa iskustvom u primeni matičnih ćelija. Uvek imate kome da se obratite za stručno objašnjenje procesa, mogućnosti i ograničenja primene.",
+        "lekar": "dr Aleksandar Antović",
+        "napomena": "[potvrditi ime, fotografiju i opis lekara]"
+      },
+      {
+        "ikona": "kap",
+        "naslov": "TotiCyte tehnologija obrade",
+        "tekst": "Obrada uklanja 99,5% crvenih krvnih zrnaca i sačuva i do tri puta više matičnih ćelija nego drugi sistemi obrade. Omogućava obradu i manjih uzoraka, na primer posle odloženog presecanja pupčanika.",
+        "napomena": "[potvrditi: da li je TotiCyte uključen u ponudu od 1.380 €]"
+      },
+      {
+        "ikona": "odeljci",
+        "naslov": "Više odeljaka, više fleksibilnosti",
+        "tekst": "Uzorak se čuva u pet odvojenih delova. Ako zatreba, odmrzava se samo potreban deo, a ostatak ostaje sačuvan za kasnije.",
+        "napomena": "[potvrditi broj odeljaka i uslove korišćenja]"
+      },
+      {
+        "ikona": "banka",
+        "naslov": "Banka Cells4Life, Velika Britanija",
+        "tekst": "Uzorak se čuva u specijalizovanoj banci sa dugogodišnjim iskustvom, uz licencu britanske agencije HTA. Delovi uzorka čuvaju se na dve lokacije.",
+        "napomena": "[dodati: procenat iskorišćenih uzoraka]"
+      }
+    ],
+    "dugme": "Zakažite besplatnu konsultaciju"
+  },
+  "uslovi": {
+    "naslov": "Šta ako uzorak ne ispunjava uslove?",
+    "podnaslov": "Jasni kriterijumi. Jasni uslovi.",
+    "tekst": "Svaki uzorak prolazi kroz obradu i kontrolu kvaliteta. Ako se utvrdi da uzorak ne ispunjava kriterijume za čuvanje, Family Health ne naplaćuje uslugu. Dobijate informaciju o rezultatu obrade.",
+    "napomena": "[potvrditi da formulacija odgovara važećem ugovoru i pravilima naplate]"
+  },
+  "cena": {
+    "naslov": "Velike odluke za budućnost ne moraju da budu finansijski nedostižne.",
+    "tekst": "Ponuda važi za paket od 20 godina čuvanja. Dostupni su i paketi od 25, 30 i 50 godina.",
+    "paket": "20 godina čuvanja matičnih ćelija",
+    "oznaka": "Posebna ponuda",
+    "cena": "1.380 €",
+    "staraCena": "1.980 €",
+    "usteda": "Ušteda 600 €",
+    "rate": "Mogućnost plaćanja na rate*",
+    "ukljuceno": [
+      "Besplatna konsultacija sa lekarom",
+      "Prikupljanje u porodilištu",
+      "Transport do laboratorije",
+      "Obrada i kontrola kvaliteta",
+      "Čuvanje 20 godina na –196 °C",
+      "Sertifikat o sačuvanom uzorku"
+    ],
+    "dugme": "Razgovarajte sa našim timom",
+    "fusnota": "* Uslovi ponude i plaćanja na rate: [potvrditi]. Set za prikupljanje (120 €) i državna taksa za iznošenje uzorka: [potvrditi da li su uključeni u ponudu]."
+  },
+  "pitanja": {
+    "naslov": "Najčešća pitanja",
+    "uvod": "Niste našli odgovor? Pozovite nas.",
+    "stavke": [
+      {
+        "pitanje": "Da li se uzorak može prikupiti i kod carskog reza?",
+        "odgovor": "Da. Prikupljanje je moguće i kod prirodnog porođaja i kod carskog reza."
+      },
+      {
+        "pitanje": "Da li je prikupljanje bolno za mamu ili bebu?",
+        "odgovor": "Ne. Krv se prikuplja iz pupčane vrpce posle njenog presecanja, a ne direktno sa bebe. Postupak ne ometa porođaj. [tekst odobriti sa medicinskim timom]"
+      },
+      {
+        "pitanje": "Gde se uzorak čuva?",
+        "odgovor": "U banci matičnih ćelija Cells4Life u Velikoj Britaniji."
+      },
+      {
+        "pitanje": "Na kojoj temperaturi se uzorak čuva?",
+        "odgovor": "Na –196 °C."
+      },
+      {
+        "pitanje": "Šta ako uzorak ne ispunjava kriterijume?",
+        "odgovor": "Usluga se ne naplaćuje, a vi dobijate informaciju o rezultatu obrade."
+      },
+      {
+        "pitanje": "Koliko dugo traje čuvanje?",
+        "odgovor": "Zavisi od paketa: 20, 25, 30 ili 50 godina. Posebna ponuda na ovoj stranici odnosi se na paket od 20 godina."
+      },
+      {
+        "pitanje": "Da li se uzorak može koristiti za drugog člana porodice?",
+        "odgovor": "U određenim slučajevima može, uz medicinsku procenu i proveru kompatibilnosti."
+      }
+    ]
+  },
+  "forma": {
+    "naslov": "Informišite se na vreme.",
+    "podnaslov": "Odluku donesite mirno i uz prave informacije.",
+    "tekst": "Na besplatnoj konsultaciji saznaćete kako izgleda prikupljanje, obrada i čuvanje, šta je uključeno u paket i koje su mogućnosti i ograničenja primene.",
+    "naslovForme": "Zakažite besplatnu konsultaciju",
+    "polja": {
+      "ime": "Ime i prezime",
+      "telefon": "Telefon",
+      "termin": "Očekivani termin porođaja",
+      "terminNapomena": "neobavezno"
+    },
+    "dugme": "Zakažite besplatnu konsultaciju",
+    "ispodDugmeta": "Javljamo se istog radnog dana. Razgovor je besplatan i ne obavezuje vas."
+  },
+  "mobilniTraka": {
+    "pozovi": "Pozovite",
+    "dugme": "Zakažite konsultaciju"
+  }
+}

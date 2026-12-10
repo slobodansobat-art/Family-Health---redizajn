@@ -1,0 +1,49 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · hero: oznaka, naslov, ponuda, poziv, prednosti, fotografija
+    Sadržaj: stranice.cuvanjeMaticnihCelija.hero · Stil: css/stranice/prodajna.css (.lp-hero) -#}
+{%- from "makroi/osnovni.njk" import slika, kvacica -%}
+{%- from "sekcije/cuvanje-maticnih/ikone.njk" import poziv, cena -%}
+{%- set d = stranice.cuvanjeMaticnihCelija.hero -%}
+{%- set k = podesavanja.kontakt -%}
+<section class="lp-hero" aria-labelledby="lp-hero-naslov">
+  <div class="mc-hero__mehurici mc-hero__mehurici--levo" aria-hidden="true">
+    <span class="mc-mehur mc-mehur--300" style="--x: 6%; --v: 16px; --t: 11s; --k: -2s"></span>
+    <span class="mc-mehur mc-mehur--400" style="--x: 22%; --v: 10px; --t: 9s; --k: -6s"></span>
+    <span class="mc-mehur mc-mehur--100" style="--x: 40%; --v: 22px; --t: 13s; --k: -4s"></span>
+    <span class="mc-mehur mc-mehur--500" style="--x: 58%; --v: 8px; --t: 10s; --k: -8s"></span>
+    <span class="mc-mehur mc-mehur--300" style="--x: 76%; --v: 14px; --t: 12s; --k: -1s"></span>
+  </div>
+  <div class="mc-hero__mehurici mc-hero__mehurici--desno" aria-hidden="true">
+    <span class="mc-mehur mc-mehur--400" style="--x: 8%; --v: 12px; --t: 17s; --k: -3s"></span>
+    <span class="mc-mehur mc-mehur--100" style="--x: 20%; --v: 24px; --t: 21s; --k: -9s"></span>
+    <span class="mc-mehur mc-mehur--500" style="--x: 34%; --v: 9px; --t: 15s; --k: -12s"></span>
+    <span class="mc-mehur mc-mehur--300" style="--x: 50%; --v: 18px; --t: 19s; --k: -1s"></span>
+    <span class="mc-mehur mc-mehur--100" style="--x: 76%; --v: 26px; --t: 22s; --k: -14s"></span>
+    <span class="mc-mehur mc-mehur--500" style="--x: 88%; --v: 10px; --t: 14s; --k: -5s"></span>
+  </div>
+  <div class="kontejner lp-hero__mreza">
+    <div class="lp-hero__tekst">
+      <span class="lp-hero__oznaka">{{ d.oznaka }}</span>
+      <h1 id="lp-hero-naslov" class="naslov-xl lp-hero__naslov">{{ d.naslov }}</h1>
+      <p class="lp-hero__uvod">{{ d.tekst }}</p>
+    </div>
+    <div class="lp-hero__foto-okvir">
+      <div class="lp-hero__mrlja" aria-hidden="true"></div>
+      {{ slika(d.slika, d.slikaOpis, "lp-hero__foto", ucitavanje="eager") }}
+      {%- if d.znacka %}<span class="lp-hero__znacka"><span class="lp-puls" aria-hidden="true"></span>{{ d.znacka }}</span>{% endif %}
+    </div>
+    <div class="lp-hero__ponuda">
+      <p class="lp-hero__ponuda-naslov"><strong>{{ d.ponuda.oznaka }}</strong> · {{ d.ponuda.trajanje }}</p>
+      {{ cena(d.ponuda) }}
+    </div>
+    <div class="lp-hero__akcije">
+      {{ poziv(d.dugme) }}
+      <span class="lp-hero__pozovite">{{ d.iliPozovite }} <a href="tel:{{ k.telefonLink }}">{{ k.telefon }}</a></span>
+    </div>
+    <ul class="lp-hero__prednosti">
+      {%- for p in d.stavke %}
+      <li>{{ kvacica(16) }}<span>{{ p }}</span></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <svg class="mc-hero__talas lp-hero__talas" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 60 H1440 V30 C1200 0 960 52 720 28 C480 4 240 50 0 22 Z"></path></svg>
+</section>

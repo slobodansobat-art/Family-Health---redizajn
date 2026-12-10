@@ -1,0 +1,45 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · Hvala posle prijave (šalje Meta Pixel "Lead", vidi meta-pixel.njk)
+    Sadržaj: stranice.hvalaCuvanje.potvrda · Stil: .lp-hvala -#}
+{%- from "makroi/osnovni.njk" import kvacica, telefonIkonica -%}
+{%- set d = stranice.hvalaCuvanje.potvrda -%}
+{%- set k = podesavanja.kontakt -%}
+<section class="lp-hvala" aria-labelledby="lp-hvala-naslov">
+  <div class="mc-hero__mehurici mc-hero__mehurici--desno" aria-hidden="true">
+    <span class="mc-mehur mc-mehur--400" style="--x: 8%; --v: 12px; --t: 17s; --k: -3s"></span>
+    <span class="mc-mehur mc-mehur--100" style="--x: 30%; --v: 24px; --t: 21s; --k: -9s"></span>
+    <span class="mc-mehur mc-mehur--500" style="--x: 52%; --v: 9px; --t: 15s; --k: -12s"></span>
+    <span class="mc-mehur mc-mehur--300" style="--x: 70%; --v: 18px; --t: 19s; --k: -1s"></span>
+    <span class="mc-mehur mc-mehur--100" style="--x: 88%; --v: 16px; --t: 22s; --k: -6s"></span>
+  </div>
+  <div class="kontejner lp-hvala__vrh">
+    <span class="lp-hvala__ok">{{ kvacica(40) }}</span>
+    <h1 id="lp-hvala-naslov" class="naslov-xl lp-hvala__naslov">{{ d.naslov }}</h1>
+    <p class="lp-hvala__tekst">{{ d.tekst }}</p>
+  </div>
+  <svg class="mc-hero__talas lp-hero__talas" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 60 H1440 V30 C1200 0 960 52 720 28 C480 4 240 50 0 22 Z"></path></svg>
+</section>
+<section class="kontejner lp-hvala__mreza" aria-labelledby="lp-hvala-sledi">
+  <div>
+    <h2 id="lp-hvala-sledi" class="naslov-m">{{ d.sledi.naslov }}</h2>
+    <ol class="lp-hvala__koraci">
+      {%- for s in d.sledi.koraci %}
+      <li><span class="lp-hvala__broj{% if loop.first %} lp-hvala__broj--puno{% endif %}">{{ loop.index }}</span><span><span class="lp-hvala__korak-naslov">{{ s.naslov }}</span><span class="lp-hvala__korak-tekst">{{ s.tekst }}</span></span></li>
+      {%- endfor %}
+    </ol>
+  </div>
+  <div class="lp-hvala__desno">
+    <div class="lp-hvala__pripremite">
+      <h2 class="lp-hvala__pripremite-naslov">{{ d.pripremite.naslov }}</h2>
+      <ul>
+        {%- for s in d.pripremite.stavke %}
+        <li>{{ kvacica(16) }}<span>{{ s }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
+    <div class="lp-hvala__kontakt">
+      <p class="blag">{{ d.nemojteCekati }}</p>
+      <a href="tel:{{ k.telefonLink }}" class="lp-hvala__telefon">{{ telefonIkonica(18) }}{{ k.telefon }}</a>
+      <a href="{{ d.link.link }}" class="lp-hvala__link">{{ d.link.tekst }} →</a>
+    </div>
+  </div>
+</section>

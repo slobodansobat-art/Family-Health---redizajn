@@ -1,0 +1,31 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · završni poziv i forma (#forma)
+    Netlify forma "maticne-celije-prodajna" -> /cuvanje-maticnih-celija/hvala/
+    Polja po brifu marketinga: ime, telefon, termin porođaja (neobavezno), saglasnost.
+    Skriveno polje "izvor" popunjava js/stranice/prodajna.js iz UTM parametara oglasa.
+    Sadržaj: stranice.cuvanjeMaticnihCelija.forma · Stil: .lp-forma -#}
+{%- from "makroi/komponente.njk" import forma, polje, saglasnost, posalji with context -%}
+{%- set d = stranice.cuvanjeMaticnihCelija.forma -%}
+{%- set k = podesavanja.kontakt -%}
+<section id="forma" class="lp-forma povrsina-tamna" aria-labelledby="lp-forma-naslov">
+  <svg class="mc-kontakt__mrlja" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><path d="M310 60c50 40 70 120 40 190s-120 110-190 90S40 260 50 180 120 40 190 30s70-10 120 30z"></path></svg>
+  <div class="kontejner lp-forma__mreza">
+    <div class="lp-forma__levo">
+      <h2 id="lp-forma-naslov" class="lp-forma__naslov">{{ d.naslov }} <span>{{ d.podnaslov }}</span></h2>
+      <p class="lp-forma__tekst">{{ d.tekst }}</p>
+      <p class="lp-forma__telefoni">
+        <a href="tel:{{ k.telefonLink }}">{{ k.telefon }}</a>
+        <a href="tel:{{ k.mobilniLink }}">{{ k.mobilni }}</a>
+      </p>
+    </div>
+    {%- call forma("maticne-celije-prodajna", "forma forma--bela lp-forma__forma", akcija="/cuvanje-maticnih-celija/hvala/") %}
+      <p class="lp-forma__forma-naslov ceo-red">{{ d.naslovForme }}</p>
+      <input type="hidden" name="izvor" value="" data-lp-izvor>
+      {{ polje("lp-ime", "ime", d.polja.ime, autocomplete="name", obavezno=true, klasa="polje--ceo-red") }}
+      {{ polje("lp-tel", "telefon", d.polja.telefon, tip="tel", autocomplete="tel", obavezno=true) }}
+      {{ polje("lp-termin", "termin", d.polja.termin + " (" + d.polja.terminNapomena + ")", tip="date") }}
+      {{ saglasnost("lp-ok") }}
+      {{ posalji(d.dugme) }}
+      <p class="lp-forma__ispod ceo-red">{{ d.ispodDugmeta }}</p>
+    {%- endcall %}
+  </div>
+</section>

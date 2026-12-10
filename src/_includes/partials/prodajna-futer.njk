@@ -1,0 +1,29 @@
+{#- ==========================================================================
+    FUTER PRODAJNE STRANICE (front matter: prodajna: true)
+    Samo kontakt i pravni podaci; jedini link je politika privatnosti.
+    Na telefonu i fiksna traka na dnu ekrana (Pozovite + glavno dugme), ako
+    sadržaj stranice ima "mobilniTraka" { pozovi, dugme }.
+    Podaci: podesavanja.kontakt, podesavanja.pravno · Izgled: css/stranice/prodajna.css
+    ========================================================================== -#}
+{%- from "makroi/osnovni.njk" import telefonIkonica -%}
+{%- set k = podesavanja.kontakt -%}
+{%- set traka = stranice[kljuc | camel].mobilniTraka if kljuc else null -%}
+<footer class="lp-futer povrsina-tamna">
+  <div class="kontejner lp-futer__gore">
+    <span class="lp-futer__logo">{{ podesavanja.sajt.naziv }}</span>
+    <address class="lp-futer__adresa">
+      <span>{{ k.adresa }}, {{ k.mesto }} · {{ k.radnoVreme }}</span>
+      <span><a href="tel:{{ k.telefonLink }}">{{ k.telefon }}</a> · <a href="tel:{{ k.mobilniLink }}">{{ k.mobilni }}</a> · <a href="mailto:{{ k.email }}">{{ k.email }}</a></span>
+    </address>
+  </div>
+  <div class="kontejner lp-futer__dno">
+    <span>© {% godina %} {{ podesavanja.sajt.naziv }} · {{ podesavanja.pravno.futerRed }}</span>
+    <span><a href="/politika-privatnosti/">{{ podesavanja.tekstovi.politikaPrivatnosti }}</a> · {{ podesavanja.pravno.napomena }}</span>
+  </div>
+</footer>
+{%- if traka %}
+<nav class="lp-traka" aria-label="Brzi kontakt">
+  <a href="tel:{{ k.telefonLink }}" class="lp-traka__poziv">{{ telefonIkonica(18) }}{{ traka.pozovi }}</a>
+  <a href="#forma" class="lp-traka__glavno">{{ traka.dugme }}</a>
+</nav>
+{%- endif %}

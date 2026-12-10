@@ -1,0 +1,26 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · cena i aktuelna ponuda
+    Sadržaj: stranice.cuvanjeMaticnihCelija.cena · Stil: .lp-ponuda -#}
+{%- from "makroi/osnovni.njk" import kvacica -%}
+{%- from "sekcije/cuvanje-maticnih/ikone.njk" import poziv, cena -%}
+{%- set d = stranice.cuvanjeMaticnihCelija.cena -%}
+<section id="cena" class="kontejner lp-ponuda" aria-labelledby="lp-ponuda-naslov">
+  <div class="lp-ponuda__tekst">
+    <h2 id="lp-ponuda-naslov" class="naslov-l lp-ponuda__naslov">{{ d.naslov }}</h2>
+    <p class="lp-ponuda__opis">{{ d.tekst }}</p>
+  </div>
+  <div class="lp-ponuda__kartica">
+    <span class="lp-ponuda__oznaka">{{ d.oznaka }}</span>
+    <p class="lp-ponuda__paket">{{ d.paket }}</p>
+    <div class="lp-ponuda__cena">
+      {{ cena(d, "lp-cena--velika") }}
+      <p class="lp-ponuda__rate">{{ d.rate }}</p>
+    </div>
+    <ul class="lp-ponuda__ukljuceno">
+      {%- for s in d.ukljuceno %}
+      <li>{{ kvacica(16) }}<span>{{ s }}</span></li>
+      {%- endfor %}
+    </ul>
+    <div>{{ poziv(d.dugme) }}</div>
+    {%- if d.fusnota %}<p class="lp-napomena">{{ d.fusnota }}</p>{% endif %}
+  </div>
+</section>

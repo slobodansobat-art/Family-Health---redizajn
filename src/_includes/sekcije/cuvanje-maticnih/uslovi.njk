@@ -1,0 +1,15 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · šta ako uzorak ne ispunjava uslove
+    Sadržaj: stranice.cuvanjeMaticnihCelija.uslovi · Stil: .lp-uslovi -#}
+{%- from "sekcije/cuvanje-maticnih/ikone.njk" import ikona -%}
+{%- set d = stranice.cuvanjeMaticnihCelija.uslovi -%}
+<section class="kontejner lp-uslovi-omot" aria-labelledby="lp-uslovi-naslov">
+  <div class="lp-uslovi">
+    <span class="lp-uslovi__ikonica">{{ ikona("stit", 44) }}</span>
+    <div class="lp-uslovi__tekst">
+      <h2 id="lp-uslovi-naslov" class="lp-uslovi__naslov">{{ d.naslov }}</h2>
+      <p class="lp-uslovi__podnaslov">{{ d.podnaslov }}</p>
+      <p>{{ d.tekst }}</p>
+      {%- if d.napomena %}<p class="lp-napomena">{{ d.napomena }}</p>{% endif %}
+    </div>
+  </div>
+</section>

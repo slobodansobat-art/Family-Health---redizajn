@@ -11,6 +11,11 @@
       skripte      dodatni JS fajlovi iz src/assets/js
       seo          { naslov, opis } (ako sadržaj stranice nema svoj "seo")
       bezCanonical true: stranica nema <link rel="canonical"> (404 ga nema uvek)
+      prodajna     true: prodajna stranica za kampanje (bez menija i linkova ka
+                   ostatku sajta): svoje zaglavlje, futer i donja traka
+                   (partials/prodajna-*.njk)
+      metaPixel    "PageView" ili "Lead": šalje Meta Pixel događaj, samo ako je
+                   upisan ID u podesavanja.marketing.metaPixelId
     Klasa "js" na <html> se postavlja odmah (pre CSS-a): CSS po njoj zna da će
     JS sakriti neaktivne panele (koraci, tabovi). Bez JS-a vidi se sve.
     ========================================================================== -#}
@@ -57,17 +62,28 @@
   {%- if page.url == "/" %}
   {% include "partials/schema.njk" %}
   {%- endif %}
+  {%- if metaPixel and podesavanja.marketing and podesavanja.marketing.metaPixelId %}
+  {% include "partials/meta-pixel.njk" %}
+  {%- endif %}
 </head>
 <body class="stranica-{{ telo or kljuc or 'opsta' }}">
+  {%- if prodajna %}
+  {% include "partials/prodajna-zaglavlje.njk" %}
+  {%- else %}
   {% include "partials/zaglavlje.njk" %}
+  {%- endif %}
 
   <main id="sadrzaj" tabindex="-1">
     {{ content | safe }}
   </main>
 
+  {%- if prodajna %}
+  {% include "partials/prodajna-futer.njk" %}
+  {%- else %}
   {% include "partials/futer.njk" %}
   {% include "partials/donja-traka.njk" %}
   {% include "partials/mobilni-meni.njk" %}
+  {%- endif %}
 
   <script src="/assets/js/glavni.js?v={{ izrada.verzija }}" defer></script>
   {%- for skripta in skripte %}

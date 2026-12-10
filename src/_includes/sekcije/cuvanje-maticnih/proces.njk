@@ -1,0 +1,21 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · proces u 5 koraka (desktop: red, telefon: kolona)
+    Sadržaj: stranice.cuvanjeMaticnihCelija.proces · Stil: .lp-proces -#}
+{%- from "sekcije/cuvanje-maticnih/ikone.njk" import ikona, poziv -%}
+{%- set d = stranice.cuvanjeMaticnihCelija.proces -%}
+<section class="kontejner lp-proces" aria-labelledby="lp-proces-naslov">
+  <h2 id="lp-proces-naslov" class="naslov-l lp-proces__naslov">{{ d.naslov }}</h2>
+  <p class="lp-proces__uvod">{{ d.uvod }}</p>
+  <ol class="lp-koraci">
+    {%- for s in d.koraci %}
+    <li class="lp-korak{% if loop.last %} lp-korak--poslednji{% endif %}">
+      <span class="lp-korak__ikonica">{{ ikona(s.ikona, 30) }}</span>
+      <span class="lp-korak__tekst">
+        <span class="lp-korak__broj">Korak {{ loop.index }}</span>
+        <h3 class="lp-korak__naslov">{{ s.naslov }}</h3>
+        <p class="lp-korak__opis">{{ s.tekst }}</p>
+      </span>
+    </li>
+    {%- endfor %}
+  </ol>
+  <div class="lp-centar">{{ poziv(d.dugme) }}</div>
+</section>

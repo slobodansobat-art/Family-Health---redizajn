@@ -1,0 +1,28 @@
+{#- ==========================================================================
+    ZAGLAVLJE PRODAJNE STRANICE (front matter: prodajna: true)
+    Bez menija i bez linkova ka ostatku sajta: logo (nije link), telefon i
+    dugme ka formi. Posetilac iz oglasa ima jedan izbor: da zakaže konsultaciju.
+    Tekstovi: stranice.<kljuc>.zaglavlje { pitanje, dugme } (dugme nije obavezno)
+    Telefon: podesavanja.kontakt   ·   Izgled: css/stranice/prodajna.css (.lp-zaglavlje)
+    ========================================================================== -#}
+{%- from "makroi/osnovni.njk" import telefonIkonica -%}
+{%- set z = (stranice[kljuc | camel].zaglavlje if kljuc else {}) or {} -%}
+{%- set k = podesavanja.kontakt -%}
+<header class="lp-zaglavlje">
+  <a href="#sadrzaj" class="preskoci">{{ podesavanja.tekstovi.preskociNaSadrzaj }}</a>
+  <div class="kontejner lp-zaglavlje__unutra">
+    <span class="logo lp-zaglavlje__logo" role="img" aria-label="{{ podesavanja.sajt.naziv }}">
+      <span class="logo__tekst">Family Health<span class="logo__tm">TM</span></span>
+      <svg class="logo__luk" viewBox="0 0 168 16" aria-hidden="true" focusable="false"><path d="M92 3 Q 120 20 150 3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path></svg>
+    </span>
+    <div class="lp-zaglavlje__desno">
+      <span class="lp-zaglavlje__kontakt">
+        {%- if z.pitanje %}<span class="lp-zaglavlje__pitanje">{{ z.pitanje }}</span>{% endif %}
+        <a href="tel:{{ k.telefonLink }}" class="lp-zaglavlje__telefon">{{ telefonIkonica(16) }}{{ k.telefon }}</a>
+      </span>
+      {%- if z.dugme %}
+      <a href="#forma" class="dugme dugme--malo lp-zaglavlje__dugme">{{ z.dugme }}</a>
+      {%- endif %}
+    </div>
+  </div>
+</header>

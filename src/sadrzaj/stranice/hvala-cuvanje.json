@@ -1,0 +1,41 @@
+{
+  "_naziv": "Hvala (posle prijave sa prodajne stranice za matične ćelije)",
+  "seo": {
+    "naslov": "Hvala, prijava je primljena | Family Health",
+    "opis": "Vaša prijava za besplatnu konsultaciju o čuvanju matičnih ćelija je primljena."
+  },
+  "potvrda": {
+    "naslov": "Hvala, primili smo vašu prijavu.",
+    "tekst": "Naš tim vas zove u toku radnog dana da dogovorimo besplatnu konsultaciju. Razgovor ne obavezuje na ugovor.",
+    "sledi": {
+      "naslov": "Šta sledi",
+      "koraci": [
+        {
+          "naslov": "Pozivamo vas",
+          "tekst": "Javljamo se radnim danima od 8 do 16h, sa broja 011 43 87 752."
+        },
+        {
+          "naslov": "Besplatna konsultacija",
+          "tekst": "Lekar vam objašnjava prikupljanje, obradu i čuvanje i odgovara na sva pitanja."
+        },
+        {
+          "naslov": "Odluka je vaša",
+          "tekst": "Ako se odlučite, set za prikupljanje dobijate pre porođaja."
+        }
+      ]
+    },
+    "pripremite": {
+      "naslov": "Za razgovor pripremite",
+      "stavke": [
+        "Očekivani termin porođaja",
+        "Porodilište u kom planirate porođaj",
+        "Pitanja koja želite da postavite"
+      ]
+    },
+    "nemojteCekati": "Ne želite da čekate? Pozovite nas odmah:",
+    "link": {
+      "tekst": "Više o matičnim ćelijama",
+      "link": "/maticne-celije/"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · najčešća pitanja (harmonika iz makroa faq)
+    Sadržaj: stranice.cuvanjeMaticnihCelija.pitanja · Stil: .lp-pitanja + komponente/faq.css -#}
+{%- from "makroi/komponente.njk" import faq -%}
+{%- set d = stranice.cuvanjeMaticnihCelija.pitanja -%}
+{%- set k = podesavanja.kontakt -%}
+<section class="kontejner lp-pitanja" aria-labelledby="lp-pitanja-naslov">
+  <div class="lp-pitanja__levo">
+    <h2 id="lp-pitanja-naslov" class="naslov-m lp-pitanja__naslov">{{ d.naslov }}</h2>
+    <p class="blag">{{ d.uvod }} <a href="tel:{{ k.telefonLink }}">{{ k.telefon }}</a></p>
+  </div>
+  <div class="lp-pitanja__lista">
+    {{ faq("lp-faq", d.stavke) }}
+  </div>
+</section>

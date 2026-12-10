@@ -1,0 +1,25 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · zašto Family Health: 4 kartice
+    "napomena" je tekst za proveru pre objave ([potvrditi]); prazno = ne prikazuje se.
+    Sadržaj: stranice.cuvanjeMaticnihCelija.razlozi · Stil: .lp-razlozi -#}
+{%- from "sekcije/cuvanje-maticnih/ikone.njk" import ikona, poziv -%}
+{%- set d = stranice.cuvanjeMaticnihCelija.razlozi -%}
+<section class="kontejner lp-razlozi" aria-labelledby="lp-razlozi-naslov">
+  <div class="lp-razlozi__okvir">
+    <h2 id="lp-razlozi-naslov" class="naslov-l lp-razlozi__naslov">{{ d.naslov }}</h2>
+    <p class="lp-razlozi__uvod">{{ d.uvod }}</p>
+    <ul class="lp-razlozi__mreza">
+      {%- for r in d.stavke %}
+      <li class="lp-razlog">
+        <div class="lp-razlog__vrh"><span class="lp-razlog__ikonica">{{ ikona(r.ikona, 26) }}</span><span class="lp-razlog__broj" aria-hidden="true">0{{ loop.index }}</span></div>
+        <h3 class="lp-razlog__naslov">{{ r.naslov }}</h3>
+        <p class="lp-razlog__tekst">{{ r.tekst }}</p>
+        {%- if r.lekar %}
+        <p class="lp-razlog__lekar"><span class="lp-razlog__foto" aria-hidden="true"></span>{{ r.lekar }}</p>
+        {%- endif %}
+        {%- if r.napomena %}<p class="lp-napomena">{{ r.napomena }}</p>{% endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+    <div class="lp-centar">{{ poziv(d.dugme) }}</div>
+  </div>
+</section>

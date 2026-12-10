@@ -1,0 +1,388 @@
+/* ==========================================================================
+   PRODAJNE STRANICE ZA KAMPANJE  (/cuvanje-maticnih-celija/ i njena "Hvala")
+   Šabloni: src/stranice/cuvanje-maticnih-celija.njk, hvala-cuvanje.njk
+   Sekcije: src/_includes/sekcije/cuvanje-maticnih/
+   Zaglavlje i futer: partials/prodajna-zaglavlje.njk, prodajna-futer.njk
+   Mehurići, talas i mrlja se dele sa stranicom Matične ćelije (.mc-*).
+   Mobilni raspored je na kraju fajla (ispod 960px).
+   ========================================================================== */
+
+.lp {
+  --lp-podnaslov: #7A4FA3;               /* "Korak 1" */
+  --lp-napomena: var(--zlatna-700);      /* [potvrditi] tekst za proveru pre objave */
+  --lp-senka: 0 12px 34px rgba(47, 21, 68, .08);
+  --lp-senka-jaka: 0 14px 34px rgba(102, 45, 145, .28);
+}
+.lp h2, .lp h3 { font-family: var(--font-naslov); font-weight: 400; }
+.lp-napomena { font-size: 13px; color: var(--lp-napomena, var(--zlatna-700)); }
+.lp-centar { display: flex; justify-content: center; margin-top: 44px; }
+.lp-poziv { padding: 17px 28px; gap: 10px; }
+.lp-poziv svg { transition: transform .2s ease; }
+.lp-poziv:hover svg { transform: translateX(3px); }
+
+/* Tačka koja "diše" (istaknut trenutak: porođaj) */
+.lp-puls { border-radius: 50%; animation: lp-puls 2.4s ease-out infinite; }
+@keyframes lp-puls {
+  0% { box-shadow: 0 0 0 0 rgba(102, 45, 145, .45); }
+  70% { box-shadow: 0 0 0 16px rgba(102, 45, 145, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(102, 45, 145, 0); }
+}
+
+/* --- ZAGLAVLJE (bez menija) ----------------------------------------------- */
+.lp-zaglavlje { position: relative; z-index: 2; background: var(--ljubicasta-50); }
+.lp-zaglavlje__unutra { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 18px; }
+.lp-zaglavlje__desno { display: flex; align-items: center; gap: 24px; }
+.lp-zaglavlje__kontakt { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.25; }
+.lp-zaglavlje__pitanje { font-size: 13px; color: var(--tekst-blag); }
+.lp-zaglavlje__telefon { display: inline-flex; align-items: center; gap: 8px; color: var(--ljubicasta-800); font-weight: 600; font-size: 18px; text-decoration: none; }
+.lp-zaglavlje__telefon svg { color: var(--ljubicasta-600); }
+.lp-zaglavlje__telefon:hover { color: var(--ljubicasta-600); }
+
+/* --- CENA (deli se: hero i kartica ponude) -------------------------------- */
+.lp-cena { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.lp-cena__nova { font-family: var(--font-naslov); font-size: 48px; line-height: 1; color: var(--ljubicasta-600); }
+.lp-cena__stara { font-size: 18px; color: var(--tekst-blag); }
+.lp-cena__usteda { padding: 4px 12px; border-radius: 999px; background: var(--mint-200); color: var(--mint-900); font-size: 14px; font-weight: 600; }
+.lp-cena--velika .lp-cena__nova { font-size: 64px; }
+
+/* --- HERO ----------------------------------------------------------------- */
+.lp-hero { position: relative; overflow: hidden; background: var(--ljubicasta-50); }
+.lp-hero__mreza {
+  position: relative; padding-top: 44px; padding-bottom: 120px;
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 64px;
+  grid-template-areas: "tekst foto" "ponuda foto" "akcije foto" "prednosti foto";
+  align-items: start;
+}
+.lp-hero__tekst { grid-area: tekst; display: flex; flex-direction: column; gap: 22px; }
+.lp-hero__oznaka { align-self: flex-start; padding: 7px 14px; border-radius: 999px; background: var(--bela); color: var(--ljubicasta-600); font-size: 14px; font-weight: 600; }
+.lp-hero__naslov { font-style: italic; letter-spacing: 0; color: var(--ljubicasta-650); max-width: 620px; font-size: clamp(40px, 5.4vw, 66px); line-height: 1.02; }
+.lp-hero__uvod { font-size: 19px; color: var(--tekst-blag); max-width: 540px; }
+.lp-hero__ponuda {
+  grid-area: ponuda; margin-top: 22px; max-width: 520px;
+  background: var(--bela); border-radius: 26px; padding: 20px 24px; box-shadow: var(--lp-senka);
+  display: flex; flex-direction: column; gap: 8px;
+}
+.lp-hero__ponuda-naslov { font-size: 14px; color: var(--tekst-blag); }
+.lp-hero__ponuda-naslov strong { color: var(--ljubicasta-800); font-weight: 600; }
+.lp-hero__akcije { grid-area: akcije; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 26px; }
+.lp-hero__pozovite { color: var(--tekst-blag); }
+.lp-hero__pozovite a { color: var(--ljubicasta-650); font-weight: 600; }
+.lp-hero__prednosti {
+  grid-area: prednosti; list-style: none; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--ljubicasta-200);
+  display: flex; flex-wrap: wrap; gap: 10px 32px; color: var(--tekst-blag); font-size: 15px;
+}
+.lp-hero__prednosti li { display: flex; gap: 8px; align-items: flex-start; }
+.lp-hero__prednosti svg { color: var(--ljubicasta-600); flex-shrink: 0; margin-top: 4px; }
+.lp-hero__foto-okvir { grid-area: foto; align-self: center; position: relative; display: flex; justify-content: center; }
+.lp-hero__mrlja { position: absolute; width: 440px; height: 420px; top: -14px; background: var(--ljubicasta-150); animation: mc-oblik 14s ease-in-out infinite; }
+.lp-hero__foto {
+  position: relative; width: 400px; max-width: 100%; height: 380px; object-fit: cover;
+  background: var(--ljubicasta-300); animation: mc-oblik 14s ease-in-out -5s infinite;
+}
+.lp-hero__znacka {
+  position: absolute; left: 6px; bottom: 26px; display: inline-flex; align-items: center; gap: 10px;
+  padding: 12px 18px; background: var(--bela); border-radius: 999px; box-shadow: 0 12px 30px rgba(47, 21, 68, .14);
+  font-weight: 600; color: var(--ljubicasta-800); font-size: 15px;
+}
+.lp-hero__znacka .lp-puls { width: 10px; height: 10px; background: var(--ljubicasta-600); }
+.lp-hero__talas { fill: var(--bela); }
+
+/* --- JEDNA PRILIKA (tri faze) ----------------------------------------------- */
+.lp-prilika { display: flex; gap: 72px; align-items: center; padding-top: 72px; padding-bottom: 40px; }
+.lp-prilika__tekst { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.lp-prilika__naslov { font-size: 40px; color: var(--ljubicasta-800); }
+.lp-prilika__podnaslov { font-family: var(--font-naslov); font-style: italic; font-size: 26px; color: var(--ljubicasta-600); }
+.lp-prilika__opis { color: var(--tekst-blag); max-width: 560px; margin-top: 4px; }
+.lp-faze { flex: 1.05 1 0; min-width: 0; list-style: none; display: flex; gap: 12px; align-items: stretch; }
+.lp-faza {
+  flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px;
+  background: var(--bela); border: 1px solid var(--ljubicasta-200); border-radius: 24px; padding: 22px 20px 24px;
+}
+.lp-faza__tacka { width: 14px; height: 14px; border-radius: 50%; background: var(--ljubicasta-300); margin-bottom: 6px; flex-shrink: 0; }
+.lp-faza__tekst { display: flex; flex-direction: column; gap: 6px; }
+.lp-faza__naziv { font-family: var(--font-naslov); font-size: 22px; line-height: 1.1; color: var(--ljubicasta-800); }
+.lp-faza__opis { font-size: 15px; color: var(--tekst-blag); }
+.lp-faza--istaknuta { flex-grow: 1.25; background: var(--ljubicasta-600); border-color: var(--ljubicasta-600); box-shadow: var(--lp-senka-jaka); }
+.lp-faza--istaknuta .lp-faza__tacka { background: var(--bela); }
+.lp-faza--istaknuta .lp-faza__naziv { color: var(--bela); font-size: 26px; }
+.lp-faza--istaknuta .lp-faza__opis { color: var(--mc-na-tamnom); }
+
+/* --- PROCES (5 koraka) ----------------------------------------------------- */
+.lp-proces { padding-top: 60px; padding-bottom: 30px; }
+.lp-proces__naslov { font-style: italic; color: var(--ljubicasta-650); margin-bottom: 10px; }
+.lp-proces__uvod { color: var(--tekst-blag); max-width: 600px; margin-bottom: 44px; }
+.lp-koraci { list-style: none; display: flex; gap: 28px; position: relative; }
+.lp-koraci::before { content: ""; position: absolute; left: 36px; right: 120px; top: 35px; border-top: 2px dashed var(--ljubicasta-300); }
+.lp-korak { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 12px; position: relative; }
+.lp-korak__ikonica {
+  width: 72px; height: 72px; border-radius: 50%; box-sizing: border-box; position: relative; z-index: 1;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bela); border: 2px solid var(--ljubicasta-300); color: var(--ljubicasta-600);
+}
+.lp-korak--poslednji .lp-korak__ikonica { background: var(--ljubicasta-600); border-color: var(--ljubicasta-600); color: var(--bela); }
+.lp-korak__tekst { display: flex; flex-direction: column; gap: 6px; }
+.lp-korak__broj { font-size: 14px; font-weight: 600; color: var(--lp-podnaslov); }
+.lp-korak__naslov { font-size: 23px; line-height: 1.15; color: var(--ljubicasta-800); }
+.lp-korak__opis { font-size: 15px; color: var(--tekst-blag); }
+
+/* --- RAZLOZI (Zašto Family Health) ----------------------------------------- */
+.lp-razlozi { margin-top: 60px; }
+.lp-razlozi__okvir { background: var(--ljubicasta-50); border-radius: 40px; padding: 64px 56px; }
+.lp-razlozi__naslov { color: var(--ljubicasta-800); margin-bottom: 10px; }
+.lp-razlozi__uvod { color: var(--tekst-blag); margin-bottom: 36px; }
+.lp-razlozi__mreza { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.lp-razlog { background: var(--bela); border-radius: var(--zaobljenje); padding: 30px 30px 26px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 10px 30px rgba(47, 21, 68, .06); }
+.lp-razlog__vrh { display: flex; align-items: center; gap: 16px; }
+.lp-razlog__ikonica { width: 52px; height: 52px; border-radius: 16px; background: var(--ljubicasta-50); color: var(--ljubicasta-600); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.lp-razlog__broj { font-family: var(--font-naslov); font-size: 40px; line-height: 1; color: var(--ljubicasta-300); }
+.lp-razlog__naslov { font-size: 26px; line-height: 1.15; color: var(--ljubicasta-800); margin-top: 4px; }
+.lp-razlog__tekst { color: var(--tekst-blag); }
+.lp-razlog__lekar { display: flex; align-items: center; gap: 12px; font-weight: 600; color: var(--ljubicasta-800); }
+.lp-razlog__foto { width: 48px; height: 48px; border-radius: 50%; background: var(--ljubicasta-200); flex-shrink: 0; }
+.lp-razlog .lp-napomena { margin-top: auto; }
+
+/* --- USLOVI (uzorak nije podoban) ----------------------------------------- */
+.lp-uslovi-omot { padding-top: 80px; padding-bottom: 40px; }
+.lp-uslovi { display: flex; gap: 40px; align-items: center; border: 2px solid var(--mint-200); border-radius: 32px; padding: 40px 48px; }
+.lp-uslovi__ikonica { width: 96px; height: 96px; border-radius: 50%; background: var(--mint-200); color: var(--mint-600); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.lp-uslovi__tekst { flex: 1 1 0; min-width: 0; max-width: 820px; }
+.lp-uslovi__naslov { font-size: 34px; line-height: 1.15; color: var(--mint-900); }
+.lp-uslovi__podnaslov { font-family: var(--font-naslov); font-style: italic; font-size: 22px; color: var(--mint-600); margin: 4px 0 12px; }
+.lp-uslovi .lp-napomena { margin-top: 10px; }
+
+/* --- PONUDA (cena) --------------------------------------------------------- */
+.lp-ponuda { display: flex; gap: 64px; align-items: center; padding-top: 60px; padding-bottom: 80px; }
+.lp-ponuda__tekst { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.lp-ponuda__naslov { font-style: italic; color: var(--ljubicasta-650); }
+.lp-ponuda__opis { color: var(--tekst-blag); max-width: 480px; }
+.lp-ponuda__kartica {
+  flex: 1 1 0; min-width: 0; position: relative; display: flex; flex-direction: column; gap: 16px;
+  background: var(--bela); border: 2px solid var(--ljubicasta-600); border-radius: 36px 36px 36px 110px;
+  padding: 36px 40px 44px; box-shadow: 0 18px 50px rgba(47, 21, 68, .10);
+}
+.lp-ponuda__oznaka { position: absolute; top: -16px; left: 36px; padding: 6px 14px; border-radius: 999px; background: var(--ljubicasta-600); color: var(--bela); font-size: 13px; font-weight: 600; }
+.lp-ponuda__paket { font-family: var(--font-naslov); font-size: 26px; color: var(--ljubicasta-800); margin-top: 6px; }
+.lp-ponuda__cena { padding-block: 16px; border-top: 1px solid var(--ljubicasta-200); border-bottom: 1px solid var(--ljubicasta-200); display: flex; flex-direction: column; gap: 8px; }
+.lp-ponuda__rate { font-weight: 600; color: var(--ljubicasta-600); }
+.lp-ponuda__ukljuceno { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; font-size: 15px; }
+.lp-ponuda__ukljuceno li { display: flex; gap: 10px; align-items: flex-start; }
+.lp-ponuda__ukljuceno svg { color: var(--ljubicasta-600); flex-shrink: 0; margin-top: 4px; }
+
+/* --- PITANJA ---------------------------------------------------------------- */
+.lp-pitanja { display: flex; gap: 72px; align-items: flex-start; padding-top: 40px; padding-bottom: 100px; }
+.lp-pitanja__levo { flex: .7 1 0; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.lp-pitanja__naslov { font-size: 40px; color: var(--ljubicasta-800); }
+.lp-pitanja__lista { flex: 1.3 1 0; min-width: 0; }
+
+/* --- FORMA (završni poziv) -------------------------------------------------- */
+.lp-forma { position: relative; overflow: hidden; background: var(--ljubicasta-600); color: var(--bela); }
+.lp-forma .mc-kontakt__mrlja { fill: var(--ljubicasta-550); }
+.lp-forma__mreza { position: relative; display: flex; gap: 72px; align-items: center; padding-block: 88px; }
+.lp-forma__levo { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.lp-forma__naslov { font-style: italic; font-size: 48px; line-height: 1.06; }
+.lp-forma__naslov span { display: block; color: var(--ljubicasta-300); }
+.lp-forma__tekst { color: var(--mc-na-tamnom); max-width: 440px; }
+.lp-forma__telefoni { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; }
+.lp-forma__telefoni a { color: var(--bela); font-size: 22px; text-decoration: none; }
+.lp-forma__telefoni a:hover { text-decoration: underline; }
+.lp-forma__forma { flex: 1 1 0; min-width: 0; padding: 34px; }
+.lp-forma__forma-naslov { font-family: var(--font-naslov); font-size: 28px; color: var(--ljubicasta-800); margin-bottom: 4px; }
+.lp-forma__forma .dugme { min-height: 56px; font-size: 17px; }
+.lp-forma__ispod { text-align: center; font-size: 14px; color: var(--tekst-blag); }
+
+/* --- FUTER I TRAKA ----------------------------------------------------------- */
+.lp-futer { background: var(--ljubicasta-800); color: var(--tekst-na-tamnom); font-size: 14px; }
+.lp-futer a { color: var(--bela); text-decoration: none; }
+.lp-futer a:hover { text-decoration: underline; }
+.lp-futer__gore { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; padding-block: 32px; }
+.lp-futer__logo { font-family: var(--font-logo); font-weight: 500; font-size: 30px; line-height: .8; color: var(--bela); }
+.lp-futer__adresa { font-style: normal; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.lp-futer__dno { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 16px 26px; border-top: 1px solid var(--ljubicasta-700); font-size: 13px; }
+.lp-futer__dno a { color: var(--tekst-na-tamnom); text-decoration: underline; }
+.lp-traka { display: none; }
+
+/* --- HVALA ------------------------------------------------------------------ */
+.lp-hvala { position: relative; overflow: hidden; background: var(--ljubicasta-50); }
+.lp-hvala .mc-hero__mehurici--desno { width: 40%; }
+.lp-hvala__vrh { position: relative; display: flex; flex-direction: column; gap: 18px; padding-top: 48px; padding-bottom: 110px; }
+.lp-hvala__ok { width: 80px; height: 80px; border-radius: 50%; background: var(--mint-200); color: var(--mint-600); display: flex; align-items: center; justify-content: center; }
+.lp-hvala__naslov { font-style: italic; color: var(--ljubicasta-650); max-width: 720px; font-size: clamp(36px, 4.8vw, 58px); }
+.lp-hvala__tekst { font-size: 19px; color: var(--tekst-blag); max-width: 600px; }
+.lp-hvala__mreza { display: flex; gap: 64px; align-items: flex-start; padding-top: 56px; padding-bottom: 90px; }
+.lp-hvala__mreza > :first-child { flex: 1.3 1 0; min-width: 0; }
+.lp-hvala__mreza h2.naslov-m { color: var(--ljubicasta-800); margin-bottom: 22px; }
+.lp-hvala__koraci { list-style: none; display: flex; flex-direction: column; gap: 20px; }
+.lp-hvala__koraci li { display: flex; gap: 14px; align-items: flex-start; }
+.lp-hvala__koraci li > span:last-child { display: flex; flex-direction: column; gap: 2px; }
+.lp-hvala__broj { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--ljubicasta-600); color: var(--ljubicasta-600); display: flex; align-items: center; justify-content: center; font-weight: 600; flex-shrink: 0; box-sizing: border-box; }
+.lp-hvala__broj--puno { background: var(--ljubicasta-600); color: var(--bela); }
+.lp-hvala__korak-naslov { font-family: var(--font-naslov); font-size: 22px; line-height: 1.2; color: var(--ljubicasta-800); }
+.lp-hvala__korak-tekst { font-size: 15px; color: var(--tekst-blag); }
+.lp-hvala__desno { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.lp-hvala__pripremite { background: var(--ljubicasta-50); border-radius: var(--zaobljenje); padding: 28px 30px; }
+.lp .lp-hvala__pripremite-naslov { font-family: var(--font-tekst); font-size: 17px; font-weight: 600; color: var(--ljubicasta-800); margin-bottom: 12px; }
+.lp-hvala__pripremite ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.lp-hvala__pripremite li { display: flex; gap: 8px; }
+.lp-hvala__pripremite svg { color: var(--ljubicasta-600); flex-shrink: 0; margin-top: 4px; }
+.lp-hvala__kontakt { display: flex; flex-direction: column; gap: 6px; padding-inline: 6px; }
+.lp-hvala__telefon { display: inline-flex; align-items: center; gap: 8px; color: var(--ljubicasta-800); font-weight: 600; font-size: 20px; text-decoration: none; }
+.lp-hvala__telefon svg { color: var(--ljubicasta-600); }
+.lp-hvala__link { margin-top: 14px; color: var(--ljubicasta-600); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-puls, .lp-hero__mrlja, .lp-hero__foto { animation: none; }
+  .lp-poziv svg { transition: none; }
+}
+
+/* ==========================================================================
+   TELEFON I MANJI TABLET (ispod 960px)
+   ========================================================================== */
+@media (max-width: 959px) {
+  body.stranica-prodajna:has(.lp-traka) { padding-bottom: 78px; }
+
+  .lp-zaglavlje__unutra { padding-block: 14px; }
+  .lp-zaglavlje .logo__tekst { font-size: 30px; }
+  .lp-zaglavlje .logo__luk { width: 126px; height: 12px; }
+  .lp-zaglavlje__pitanje, .lp-zaglavlje__dugme { display: none; }
+  .lp-zaglavlje__telefon {
+    height: 44px; padding: 0 16px; border-radius: 999px; background: var(--bela); border: 1px solid var(--ljubicasta-100);
+    font-size: 15px; box-sizing: border-box;
+  }
+
+  .lp-cena__nova { font-size: 40px; }
+  .lp-cena__stara { font-size: 16px; }
+  .lp-cena--velika .lp-cena__nova { font-size: 52px; }
+  .lp-poziv { display: flex; width: 100%; padding: 16px; }
+  .lp-centar { margin-top: 26px; }
+
+  .lp-hero__mreza {
+    padding-top: 18px; padding-bottom: 34px; grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "tekst" "foto" "ponuda" "akcije" "prednosti";
+  }
+  .lp-hero__tekst { gap: 12px; }
+  .lp-hero__oznaka { font-size: 13px; padding: 6px 12px; }
+  .lp-hero__naslov { font-size: 40px; line-height: 1.04; }
+  .lp-hero__uvod { font-size: 15px; }
+  .lp-hero__foto-okvir { margin-top: 20px; }
+  .lp-hero__mrlja { display: none; }
+  .lp-hero__foto { width: 260px; height: 220px; }
+  .lp-hero__znacka { left: 0; bottom: 8px; padding: 9px 14px; font-size: 13px; gap: 8px; }
+  .lp-hero__znacka .lp-puls { width: 8px; height: 8px; }
+  .lp-hero__ponuda { margin-top: 18px; max-width: none; border-radius: 22px; padding: 16px 18px; gap: 6px; }
+  .lp-hero__ponuda-naslov { font-size: 13px; }
+  .lp-hero__akcije { margin-top: 16px; }
+  .lp-hero__pozovite { display: none; }
+  .lp-hero__prednosti { margin-top: 18px; padding-top: 14px; flex-direction: column; gap: 6px; font-size: 14px; }
+  .lp-hero__talas { display: none; }
+
+  .lp-prilika { display: block; padding-top: 36px; padding-bottom: 0; }
+  .lp-prilika__tekst { gap: 8px; }
+  .lp-prilika__naslov { font-size: 30px; }
+  .lp-prilika__podnaslov { font-size: 21px; }
+  .lp-prilika__opis { font-size: 15px; margin-top: 2px; }
+  .lp-faze { flex-direction: column; gap: 10px; margin-top: 18px; }
+  .lp-faza { flex-direction: row; align-items: center; gap: 14px; border-radius: 20px; padding: 14px 18px; }
+  .lp-faza__tacka { width: 12px; height: 12px; margin: 0; }
+  .lp-faza__tekst { gap: 0; }
+  .lp-faza__naziv { font-size: 19px; line-height: 1.15; }
+  .lp-faza__opis { font-size: 14px; }
+  .lp-faza--istaknuta { padding: 16px 18px; }
+  .lp-faza--istaknuta .lp-faza__naziv { font-size: 22px; }
+
+  .lp-proces { padding-top: 40px; padding-bottom: 0; }
+  .lp-proces__naslov { font-size: 32px; margin-bottom: 8px; }
+  .lp-proces__uvod { font-size: 15px; margin-bottom: 22px; }
+  .lp-koraci { flex-direction: column; gap: 0; }
+  .lp-koraci::before { display: none; }
+  .lp-korak { flex-direction: row; gap: 16px; padding-bottom: 22px; }
+  .lp-korak:not(:last-child)::after { content: ""; position: absolute; left: 25px; top: 54px; bottom: -6px; border-left: 2px dashed var(--ljubicasta-300); }
+  .lp-korak--poslednji { padding-bottom: 0; }
+  .lp-korak__ikonica { width: 52px; height: 52px; flex-shrink: 0; }
+  .lp-korak__ikonica svg { width: 24px; height: 24px; }
+  .lp-korak__tekst { gap: 4px; }
+  .lp-korak__broj { font-size: 13px; }
+  .lp-korak__naslov { font-size: 21px; }
+
+  .lp-razlozi { margin-top: 40px; padding-inline: 0; }
+  .lp-razlozi__okvir { border-radius: 0; padding: 34px 16px 30px; }
+  .lp-razlozi__naslov { font-size: 32px; margin-bottom: 6px; }
+  .lp-razlozi__uvod { font-size: 15px; margin-bottom: 18px; }
+  .lp-razlozi__mreza { grid-template-columns: 1fr; gap: 12px; }
+  .lp-razlog { border-radius: 22px; padding: 22px 20px; gap: 10px; box-shadow: none; }
+  .lp-razlog__ikonica { width: 44px; height: 44px; border-radius: 14px; }
+  .lp-razlog__ikonica svg { width: 22px; height: 22px; }
+  .lp-razlog__broj { font-size: 30px; }
+  .lp-razlog__naslov { font-size: 22px; margin-top: 0; }
+  .lp-razlog__tekst { font-size: 15px; }
+  .lp-razlog__lekar { font-size: 15px; gap: 10px; }
+  .lp-razlog__foto { width: 40px; height: 40px; }
+
+  .lp-uslovi-omot { padding-top: 30px; padding-bottom: 0; }
+  .lp-uslovi { display: block; border-radius: 24px; padding: 22px 18px; }
+  .lp-uslovi__ikonica { width: 56px; height: 56px; }
+  .lp-uslovi__ikonica svg { width: 28px; height: 28px; }
+  .lp-uslovi__naslov { font-size: 26px; margin-top: 14px; }
+  .lp-uslovi__podnaslov { font-size: 19px; margin: 4px 0 10px; }
+  .lp-uslovi__tekst { font-size: 15px; }
+  .lp-uslovi .lp-napomena { margin-top: 8px; }
+
+  .lp-ponuda { display: block; padding-top: 40px; padding-bottom: 0; }
+  .lp-ponuda__naslov { font-size: 31px; line-height: 1.1; }
+  .lp-ponuda__opis { font-size: 15px; }
+  .lp-ponuda__tekst { gap: 10px; }
+  .lp-ponuda__kartica { margin-top: 26px; border-radius: 28px 28px 28px 70px; padding: 28px 20px 26px; gap: 12px; box-shadow: 0 14px 36px rgba(47, 21, 68, .10); }
+  .lp-ponuda__oznaka { top: -14px; left: 22px; padding: 5px 12px; font-size: 12.5px; }
+  .lp-ponuda__paket { font-size: 22px; margin-top: 0; }
+  .lp-ponuda__cena { padding-block: 12px; gap: 6px; }
+  .lp-ponuda__rate { font-size: 15px; }
+  .lp-ponuda__ukljuceno { grid-template-columns: 1fr; gap: 6px; }
+  .lp-ponuda__ukljuceno li { gap: 8px; }
+
+  .lp-pitanja { display: block; padding-top: 40px; padding-bottom: 40px; }
+  .lp-pitanja__levo { gap: 6px; margin-bottom: 14px; }
+  .lp-pitanja__levo p { font-size: 15px; }
+  .lp-pitanja__naslov { font-size: 30px; }
+
+  .lp-forma .mc-kontakt__mrlja { display: none; }
+  .lp-forma__mreza { display: block; padding-block: 32px 34px; }
+  .lp-forma__levo { gap: 10px; }
+  .lp-forma__naslov { font-size: 32px; line-height: 1.1; }
+  .lp-forma__naslov span { display: inline; }
+  .lp-forma__tekst { font-size: 15px; max-width: none; }
+  .lp-forma__telefoni { flex-direction: row; flex-wrap: wrap; gap: 4px 18px; margin-top: 0; }
+  .lp-forma__telefoni a { font-size: 19px; }
+  .lp-forma__forma { margin-top: 18px; padding: 22px 18px; border-radius: 24px; }
+  .lp-forma__forma-naslov { font-size: 23px; margin-bottom: 0; }
+  .lp-forma__ispod { font-size: 13px; }
+
+  .lp-futer { font-size: 13.5px; }
+  .lp-futer__gore { flex-direction: column; align-items: flex-start; gap: 10px; padding-block: 28px 14px; }
+  .lp-futer__logo { font-size: 28px; }
+  .lp-futer__adresa { align-items: flex-start; }
+  .lp-futer__dno { flex-direction: column; gap: 6px; padding-block: 12px 24px; font-size: 12.5px; }
+
+  .lp-traka {
+    display: flex; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: var(--bela); padding: 10px 12px calc(12px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 24px rgba(47, 21, 68, .10);
+  }
+  .lp-traka a { height: 50px; display: flex; align-items: center; justify-content: center; border-radius: 999px; text-decoration: none; font-size: 15px; }
+  .lp-traka__poziv { flex: 1; gap: 6px; background: var(--ljubicasta-50); color: var(--ljubicasta-800); font-weight: 500; }
+  .lp-traka__glavno { flex: 2; background: var(--ljubicasta-600); color: var(--bela); font-weight: 600; }
+
+  .lp-hvala .mc-hero__mehurici--desno { width: 100%; }
+  .lp-hvala__vrh { padding-top: 24px; padding-bottom: 30px; gap: 14px; }
+  .lp-hvala__ok { width: 64px; height: 64px; }
+  .lp-hvala__ok svg { width: 32px; height: 32px; }
+  .lp-hvala__naslov { font-size: 36px; line-height: 1.08; }
+  .lp-hvala__tekst { font-size: 16px; }
+  .lp-hvala__mreza { display: block; padding-top: 28px; padding-bottom: 36px; }
+  .lp-hvala__mreza h2.naslov-m { font-size: 26px; margin-bottom: 16px; }
+  .lp-hvala__koraci { gap: 16px; }
+  .lp-hvala__korak-naslov { font-size: 20px; }
+  .lp-hvala__desno { margin-top: 26px; gap: 24px; }
+  .lp-hvala__pripremite { border-radius: 22px; padding: 20px 18px; }
+  .lp-hvala__pripremite-naslov { font-size: 16px; margin-bottom: 10px; }
+  .lp-hvala__pripremite ul { gap: 6px; font-size: 15px; }
+  .lp-hvala__kontakt { padding-inline: 0; }
+  .lp-hvala__link { margin-top: 10px; }
+}

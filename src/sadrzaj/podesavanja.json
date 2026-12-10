@@ -54,6 +54,9 @@
     "oznakaGornjiMeni": "Brzi linkovi",
     "oznakaFuter": "Futer"
   },
+  "marketing": {
+    "metaPixelId": ""
+  },
   "cms": {
     "repo": "slobodansobat-art/Family-Health---redizajn",
     "grana": "main"

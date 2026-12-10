@@ -249,6 +249,16 @@ collections:
                 label: Naziv menija u futeru (za čitače ekrana)
                 required: false
                 widget: string
+          - name: marketing
+            label: Marketing
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: metaPixelId
+                label: Meta pixel id
+                required: false
+                widget: string
           - name: cms
             label: Cms
             widget: hidden
@@ -1665,6 +1675,412 @@ collections:
                     label: Dugme
                     required: false
                     widget: string
+      - name: cuvanje-maticnih-celija
+        label: "Prodajna stranica: čuvanje matičnih ćelija (kampanje)"
+        file: src/sadrzaj/stranice/cuvanje-maticnih-celija.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            required: false
+            widget: hidden
+          - name: seo
+            label: SEO (pretraživači)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: opis
+                label: Opis
+                required: false
+                widget: text
+          - name: hero
+            label: Uvodni deo (hero)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: oznaka
+                label: Oznaka
+                required: false
+                widget: string
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: ponuda
+                label: Ponuda
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: oznaka
+                    label: Oznaka
+                    required: false
+                    widget: string
+                  - name: trajanje
+                    label: Trajanje
+                    required: false
+                    widget: string
+                  - name: cena
+                    label: Cena
+                    required: false
+                    widget: string
+                  - name: staraCena
+                    label: Stara Cena
+                    required: false
+                    widget: string
+                  - name: usteda
+                    label: Usteda
+                    required: false
+                    widget: string
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: string
+              - name: iliPozovite
+                label: Ili pozovite
+                required: false
+                widget: string
+              - name: stavke
+                label: Stavke
+                required: false
+                widget: list
+                label_singular: stavku
+                field:
+                  name: stavka
+                  label: Stavka
+                  widget: string
+              - name: slika
+                label: Slika
+                required: false
+                widget: image
+                choose_url: false
+                hint: Fotografija (JPG, PNG ili WebP). Dok je prazno, prikazuje se obojeno polje sa opisom.
+              - name: slikaOpis
+                label: Opis slike (za slepe i Google)
+                required: false
+                widget: string
+              - name: znacka
+                label: Znacka
+                required: false
+                widget: string
+          - name: prilika
+            label: Prilika
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: podnaslov
+                label: Podnaslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: faze
+                label: Faze
+                required: false
+                widget: list
+                label_singular: stavku
+                collapsed: true
+                summary: "{{fields.naziv}}"
+                fields:
+                  - name: naziv
+                    label: Naziv
+                    required: false
+                    widget: string
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: istaknuto
+                    label: Istaknuto
+                    required: false
+                    widget: boolean
+          - name: proces
+            label: Proces
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: uvod
+                label: Uvod
+                required: false
+                widget: text
+              - name: koraci
+                label: Koraci
+                required: false
+                widget: list
+                label_singular: stavku
+                collapsed: true
+                summary: "{{fields.ikona}}"
+                fields:
+                  - name: ikona
+                    label: Ikona
+                    required: false
+                    widget: string
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: text
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: string
+          - name: razlozi
+            label: Razlozi
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: uvod
+                label: Uvod
+                required: false
+                widget: string
+              - name: stavke
+                label: Stavke
+                required: false
+                widget: list
+                label_singular: stavku
+                collapsed: true
+                summary: "{{fields.ikona}}"
+                fields:
+                  - name: ikona
+                    label: Ikona
+                    required: false
+                    widget: string
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: text
+                  - name: lekar
+                    label: Lekar
+                    required: false
+                    widget: string
+                  - name: napomena
+                    label: Napomena
+                    required: false
+                    widget: string
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: string
+          - name: uslovi
+            label: Uslovi
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: podnaslov
+                label: Podnaslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: napomena
+                label: Napomena
+                required: false
+                widget: string
+          - name: cena
+            label: Cena
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: string
+              - name: paket
+                label: Paket
+                required: false
+                widget: string
+              - name: oznaka
+                label: Oznaka
+                required: false
+                widget: string
+              - name: cena
+                label: Cena
+                required: false
+                widget: string
+              - name: staraCena
+                label: Stara Cena
+                required: false
+                widget: string
+              - name: usteda
+                label: Usteda
+                required: false
+                widget: string
+              - name: rate
+                label: Rate
+                required: false
+                widget: string
+              - name: ukljuceno
+                label: Ukljuceno
+                required: false
+                widget: list
+                label_singular: stavku
+                field:
+                  name: stavka
+                  label: Stavka
+                  widget: string
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: string
+              - name: fusnota
+                label: Fusnota
+                required: false
+                widget: text
+          - name: pitanja
+            label: Pitanja
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: uvod
+                label: Uvod
+                required: false
+                widget: string
+              - name: stavke
+                label: Stavke
+                required: false
+                widget: list
+                label_singular: stavku
+                collapsed: true
+                summary: "{{fields.pitanje}}"
+                fields:
+                  - name: pitanje
+                    label: Pitanje
+                    required: false
+                    widget: string
+                  - name: odgovor
+                    label: Odgovor
+                    required: false
+                    widget: text
+          - name: forma
+            label: Forma
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: podnaslov
+                label: Podnaslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: naslovForme
+                label: Naslov forme
+                required: false
+                widget: string
+              - name: polja
+                label: Polja
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: ime
+                    label: Ime
+                    required: false
+                    widget: string
+                  - name: telefon
+                    label: Telefon
+                    required: false
+                    widget: string
+                  - name: termin
+                    label: Termin
+                    required: false
+                    widget: string
+                  - name: terminNapomena
+                    label: Termin Napomena
+                    required: false
+                    widget: string
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: string
+              - name: ispodDugmeta
+                label: Ispod dugmeta
+                required: false
+                widget: string
+          - name: zaglavlje
+            label: Zaglavlje
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: pitanje
+                label: Pitanje
+                required: false
+                widget: string
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: string
+          - name: mobilniTraka
+            label: Mobilni traka
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: pozovi
+                label: Pozovi
+                required: false
+                widget: string
+              - name: dugme
+                label: Dugme
+                required: false
+                widget: string
       - name: genetika
         label: Ostale genetske analize
         file: src/sadrzaj/stranice/genetika.json
@@ -2595,6 +3011,105 @@ collections:
                 label: Posalji
                 required: false
                 widget: string
+      - name: hvala-cuvanje
+        label: Hvala (posle prijave sa prodajne stranice za matične ćelije)
+        file: src/sadrzaj/stranice/hvala-cuvanje.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            required: false
+            widget: hidden
+          - name: seo
+            label: SEO (pretraživači)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: opis
+                label: Opis
+                required: false
+                widget: string
+          - name: potvrda
+            label: Potvrda
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: sledi
+                label: Sledi
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: koraci
+                    label: Koraci
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    collapsed: true
+                    summary: "{{fields.naslov}}"
+                    fields:
+                      - name: naslov
+                        label: Naslov
+                        required: false
+                        widget: string
+                      - name: tekst
+                        label: Tekst
+                        required: false
+                        widget: string
+              - name: pripremite
+                label: Pripremite
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: stavke
+                    label: Stavke
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+              - name: nemojteCekati
+                label: Nemojte cekati
+                required: false
+                widget: string
+              - name: link
+                label: Link
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
       - name: hvala-skola
         label: Hvala (posle prijave za školu Zdravo mama)
         file: src/sadrzaj/stranice/hvala-skola.json
