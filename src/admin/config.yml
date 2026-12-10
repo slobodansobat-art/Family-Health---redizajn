@@ -6267,6 +6267,20 @@ collections:
                   name: stavka
                   label: Stavka
                   widget: string
+              - name: vise
+                label: Više
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
               - name: kartica
                 label: Kartica
                 required: false

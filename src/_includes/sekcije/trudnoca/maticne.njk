@@ -1,4 +1,5 @@
-{#- TRUDNOĆA · matične ćelije ukratko (sidro #maticne), kartica sa cenom i ratama
+{#- TRUDNOĆA · matične ćelije ukratko (sidro #maticne), kartica sa cenom i ratama,
+    i link "vise" na stranicu Matične ćelije
     Sadržaj: stranice.trudnoca.maticne   ·   Stil: css/stranice/trudnoca.css
     Rata = cena / broj rata (računa se pri izradi, filter evra).
     Cena uz prenatalni test = cena − popust (polja kartica.popust i popustTekst).
@@ -21,6 +22,10 @@
         <ul class="trudnoca-maticne__lista{% if d.uvodMobilni %} samo-desktop{% endif %}">
           {%- for s in d.stavke %}<li>{{ s }}</li>{% endfor %}
         </ul>
+        {#- Jasan prelaz na stranicu Matične ćelije (paketi, poređenje, česta pitanja) #}
+        {%- if d.vise.link %}
+        <a href="{{ d.vise.link }}" class="trudnoca-maticne__vise">{{ d.vise.tekst }}<span aria-hidden="true">→</span></a>
+        {%- endif %}
       </div>
       <div class="trudnoca-maticne__kartica">
         <h3 class="trudnoca-maticne__kartica-naslov">{{ k.naslov }}</h3>
