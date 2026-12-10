@@ -1,5 +1,6 @@
 {#- PRODAJNA · MATIČNE ĆELIJE · zašto Family Health: 4 kartice
-    Desktop: mreža 2 × 2. Telefon: slajder (prevlačenje + tačke i strelice iz js/stranice/prodajna.js;
+    Bez rednih brojeva: redosled pokazuje ulazak kartica jedna za drugom (desktop),
+    a na telefonu tačke slajdera. Desktop: mreža 2 × 2. Telefon: slajder (prevlačenje + tačke i strelice iz js/stranice/prodajna.js;
     bez JS-a kontrole su skrivene, a kartice se i dalje prevlače).
     "napomena" je tekst za proveru pre objave ([potvrditi]); prazno = ne prikazuje se.
     Sadržaj: stranice.cuvanjeMaticnihCelija.razlozi · Stil: .lp-razlozi -#}
@@ -11,9 +12,8 @@
     <p class="lp-razlozi__uvod">{{ d.uvod }}</p>
     <ul class="lp-razlozi__mreza" data-lp-slajder>
       {%- for r in d.stavke %}
-      <li class="lp-razlog">
-        <div class="lp-razlog__vrh"><span class="lp-razlog__ikonica">{{ ikona(r.ikona, 26) }}</span><span class="lp-razlog__broj" aria-hidden="true">0{{ loop.index }}</span></div>
-        <h3 class="lp-razlog__naslov">{{ r.naslov }}</h3>
+      <li class="lp-razlog" style="--i: {{ loop.index0 }}">
+        <div class="lp-razlog__vrh"><span class="lp-razlog__ikonica">{{ ikona(r.ikona, 28) }}</span><h3 class="lp-razlog__naslov">{{ r.naslov }}</h3></div>
         <p class="lp-razlog__tekst">{{ r.tekst }}</p>
         {%- if r.lekar %}
         <p class="lp-razlog__lekar"><span class="lp-razlog__foto" aria-hidden="true"></span>{{ r.lekar }}</p>

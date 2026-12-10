@@ -82,4 +82,17 @@
     kontrole.hidden = false;
     obelezi();
   }
+
+  // 4. Razlozi na desktopu: kartice ulaze jedna za drugom kad sekcija dođe na
+  //    ekran (umesto rednih brojeva). Na telefonu je slajder, pa se ne radi.
+  var mreza = document.querySelector("[data-lp-slajder]");
+  if (mreza && !smanjenoKretanje && "IntersectionObserver" in window && window.matchMedia("(min-width: 960px)").matches) {
+    mreza.classList.add("lp-otkrij");
+    var posmatrac = new IntersectionObserver(function (unosi) {
+      unosi.forEach(function (u) {
+        if (u.isIntersecting) { mreza.classList.add("je-vidljivo"); posmatrac.disconnect(); }
+      });
+    }, { threshold: 0.2 });
+    posmatrac.observe(mreza);
+  }
 })();
