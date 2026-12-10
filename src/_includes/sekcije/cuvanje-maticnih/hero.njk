@@ -32,7 +32,8 @@
       {%- if d.znacka %}<span class="lp-hero__znacka"><span class="lp-puls" aria-hidden="true"></span>{{ d.znacka }}</span>{% endif %}
     </div>
     <div class="lp-hero__ponuda">
-      <p class="lp-hero__ponuda-naslov"><strong>{{ d.ponuda.oznaka }}</strong> · {{ d.ponuda.trajanje }}</p>
+      {%- set ak = stranice.cuvanjeMaticnihCelija.akcija %}
+      <p class="lp-hero__ponuda-naslov">{% if ak and ak.ukljuceno and ak.naziv %}<span class="lp-oznaka-akcije">{{ ak.naziv }}</span>{% else %}<strong>{{ d.ponuda.oznaka }}</strong> ·{% endif %} {{ d.ponuda.trajanje }}</p>
       {{ cena(d.ponuda) }}
     </div>
     <div class="lp-hero__akcije">

@@ -4,6 +4,13 @@
     "naslov": "Čuvanje matičnih ćelija iz krvi pupčanika, 20 godina za 1.380 € | Family Health",
     "opis": "Sačuvajte matične ćelije iz krvi pupčanika u banci Cells4Life, uz TotiCyte obradu. Posebna ponuda: 20 godina čuvanja za 1.380 € umesto 1.980 €. Zakažite besplatnu konsultaciju."
   },
+  "akcija": {
+    "ukljuceno": true,
+    "naziv": "Novogodišnja akcija",
+    "tekst": "20 godina čuvanja za 1.380 € umesto 1.980 €",
+    "vaziDo": "2027-01-31",
+    "dugme": "Zakažite konsultaciju"
+  },
   "zaglavlje": {
     "pitanje": "Imate pitanje?",
     "dugme": "Zakažite konsultaciju"

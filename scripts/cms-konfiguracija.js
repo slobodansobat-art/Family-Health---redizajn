@@ -78,6 +78,10 @@ const POSEBNO = {
   "podesavanja/tekstovi/oznakaGornjiMeni": { label: "Naziv gornjeg menija (za čitače ekrana)" },
   "podesavanja/tekstovi/oznakaFuter": { label: "Naziv menija u futeru (za čitače ekrana)" },
   "podesavanja/cms": { widget: "hidden" },
+  "stranice/cuvanje-maticnih-celija/akcija": { label: "Akcija (traka na vrhu i naziv ponude)" },
+  "stranice/cuvanje-maticnih-celija/akcija/ukljuceno": { label: "Prikaži akciju", hint: "Isključeno: nema trake na vrhu, a ponuda se zove kao u polju Uvodni deo → Ponuda → Oznaka." },
+  "stranice/cuvanje-maticnih-celija/akcija/naziv": { hint: "Npr. Novogodišnja akcija, Januarska akcija. Prikazuje se u traci, u heroju i na kartici sa cenom." },
+  "stranice/cuvanje-maticnih-celija/akcija/vaziDo": { label: "Važi do", hint: "Poslednji dan akcije. Traka sama računa koliko je dana ostalo. Prazno = bez datuma." },
 };
 
 function oznaka(kljuc) {

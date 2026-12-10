@@ -8,8 +8,9 @@
 {%- from "makroi/osnovni.njk" import telefonIkonica -%}
 {%- set z = (stranice[kljuc | camel].zaglavlje if kljuc else {}) or {} -%}
 {%- set k = podesavanja.kontakt -%}
+<a href="#sadrzaj" class="preskoci">{{ podesavanja.tekstovi.preskociNaSadrzaj }}</a>
+{% include "partials/prodajna-akcija.njk" %}
 <header class="lp-zaglavlje">
-  <a href="#sadrzaj" class="preskoci">{{ podesavanja.tekstovi.preskociNaSadrzaj }}</a>
   <div class="kontejner lp-zaglavlje__unutra">
     <span class="logo lp-zaglavlje__logo" role="img" aria-label="{{ podesavanja.sajt.naziv }}">
       <span class="logo__tekst">Family Health<span class="logo__tm">TM</span></span>

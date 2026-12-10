@@ -9,7 +9,8 @@
     <p class="lp-ponuda__opis">{{ d.tekst }}</p>
   </div>
   <div class="lp-ponuda__kartica">
-    <span class="lp-ponuda__oznaka">{{ d.oznaka }}</span>
+    {%- set ak = stranice.cuvanjeMaticnihCelija.akcija %}
+    <span class="lp-ponuda__oznaka">{{ ak.naziv if (ak and ak.ukljuceno and ak.naziv) else d.oznaka }}</span>
     <p class="lp-ponuda__paket">{{ d.paket }}</p>
     <div class="lp-ponuda__cena">
       {{ cena(d, "lp-cena--velika") }}

@@ -28,6 +28,19 @@
   100% { box-shadow: 0 0 0 0 rgba(102, 45, 145, 0); }
 }
 
+/* --- TRAKA SA AKCIJOM (partials/prodajna-akcija.njk) ------------------------ */
+.lp-akcija { background: var(--ljubicasta-800); color: var(--tekst-na-tamnom); font-size: 14px; }
+.lp-akcija__unutra { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 16px; padding-block: 10px; text-align: center; }
+.lp-akcija__naziv {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px;
+  background: var(--zlatna-500); color: var(--neo-900); font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase;
+}
+.lp-akcija__tekst { color: var(--bela); font-weight: 500; }
+.lp-akcija__rok { color: var(--tekst-na-tamnom); }
+.lp-akcija__link { color: var(--zlatna-500); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.lp-akcija__link:hover { color: var(--bela); }
+.lp-oznaka-akcije { display: inline-block; padding: 3px 10px; margin-right: 4px; border-radius: 999px; background: var(--ljubicasta-600); color: var(--bela); font-weight: 600; font-size: 13px; }
+
 /* --- ZAGLAVLJE (bez menija) ----------------------------------------------- */
 .lp-zaglavlje { position: relative; z-index: 2; background: var(--ljubicasta-50); }
 .lp-zaglavlje__unutra { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 18px; }
@@ -268,6 +281,11 @@
 @media (max-width: 959px) {
   body.stranica-prodajna:has(.lp-traka) { padding-bottom: 78px; }
 
+  .lp-akcija { font-size: 13px; }
+  .lp-akcija__unutra { gap: 4px 10px; padding-block: 9px; }
+  .lp-akcija__naziv { font-size: 11px; padding: 3px 10px; }
+  .lp-akcija__tekst { flex-basis: 100%; }
+  .lp-akcija__link { display: none; }
   .lp-zaglavlje__unutra { padding-block: 14px; }
   .lp-zaglavlje .logo__tekst { font-size: 30px; }
   .lp-zaglavlje .logo__luk { width: 126px; height: 12px; }

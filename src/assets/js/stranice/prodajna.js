@@ -95,4 +95,16 @@
     }, { threshold: 0.2 });
     posmatrac.observe(mreza);
   }
+
+  // 5. Traka sa akcijom: koliko je dana ostalo do isteka (rok iz CMS-a, "gggg-mm-dd").
+  //    Posle isteka se ne dopisuje ništa; akciju isključuje urednik u CMS-u.
+  var rok = document.querySelector("[data-lp-rok]");
+  if (rok) {
+    var d = rok.getAttribute("data-lp-rok").split("-").map(Number);
+    var kraj = new Date(d[0], d[1] - 1, d[2], 23, 59, 59);
+    var danas = new Date();
+    var dana = Math.floor((new Date(kraj.getFullYear(), kraj.getMonth(), kraj.getDate()) - new Date(danas.getFullYear(), danas.getMonth(), danas.getDate())) / 86400000);
+    if (dana === 0) rok.textContent += " · ističe danas";
+    else if (dana > 0) rok.textContent += " · još " + dana + (dana % 10 === 1 && dana % 100 !== 11 ? " dan" : " dana");
+  }
 })();

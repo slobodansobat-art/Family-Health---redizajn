@@ -1,0 +1,23 @@
+{#- ==========================================================================
+    TRAKA SA AKCIJOM (prodajne stranice, iznad zaglavlja)
+    Menja se za svaku kampanju u CMS-u: stranice.<kljuc>.akcija
+      { ukljuceno, naziv, tekst, vaziDo ("gggg-mm-dd"), dugme }
+    Rok se ispisuje kao "važi do 31. januara 2027."; js/stranice/prodajna.js
+    dopisuje koliko je dana ostalo (u pregledaču, sa današnjim datumom).
+    Izgled: css/stranice/prodajna.css (.lp-akcija)
+    ========================================================================== -#}
+{%- set a = stranice[kljuc | camel].akcija if kljuc else null -%}
+{%- if a and a.ukljuceno and a.naziv -%}
+{%- set meseci = ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "avgusta", "septembra", "oktobra", "novembra", "decembra"] -%}
+<div class="lp-akcija povrsina-tamna" role="region" aria-label="{{ a.naziv }}">
+  <div class="kontejner lp-akcija__unutra">
+    <span class="lp-akcija__naziv"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"></path></svg>{{ a.naziv }}</span>
+    {%- if a.tekst %}<span class="lp-akcija__tekst">{{ a.tekst }}</span>{% endif %}
+    {%- if a.vaziDo %}
+    {%- set dt = a.vaziDo.split("-") %}
+    <span class="lp-akcija__rok" data-lp-rok="{{ a.vaziDo }}">važi do {{ dt[2] | int }}. {{ meseci[(dt[1] | int) - 1] }} {{ dt[0] }}.</span>
+    {%- endif %}
+    {%- if a.dugme %}<a href="#forma" class="lp-akcija__link">{{ a.dugme }} <span aria-hidden="true">→</span></a>{% endif %}
+  </div>
+</div>
+{%- endif -%}
