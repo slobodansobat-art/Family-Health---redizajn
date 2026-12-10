@@ -1,12 +1,17 @@
-{#- PRODAJNA · MATIČNE ĆELIJE · proces u 5 koraka (desktop: red, telefon: kolona)
+{#- PRODAJNA · MATIČNE ĆELIJE · proces u 5 koraka, uspravno
+    Desktop: naslov, uvod i dugme levo (ostaju na ekranu dok se skroluje), koraci desno.
+    Telefon: sve u jednoj koloni, dugme posle koraka.
     Linija se puni i ikonice se "pale" dok se skroluje (js/stranice/prodajna.js).
     Bez JS-a: isprekidana linija, istaknuta samo poslednja ikonica.
     Sadržaj: stranice.cuvanjeMaticnihCelija.proces · Stil: .lp-proces -#}
 {%- from "sekcije/cuvanje-maticnih/ikone.njk" import ikona, poziv -%}
 {%- set d = stranice.cuvanjeMaticnihCelija.proces -%}
 <section class="kontejner lp-proces" aria-labelledby="lp-proces-naslov">
-  <h2 id="lp-proces-naslov" class="naslov-l lp-proces__naslov">{{ d.naslov }}</h2>
-  <p class="lp-proces__uvod">{{ d.uvod }}</p>
+  <div class="lp-proces__levo">
+    <h2 id="lp-proces-naslov" class="naslov-l lp-proces__naslov">{{ d.naslov }}</h2>
+    <p class="lp-proces__uvod">{{ d.uvod }}</p>
+    <div class="lp-centar lp-proces__poziv">{{ poziv(d.dugme) }}</div>
+  </div>
   <ol class="lp-koraci" data-lp-koraci>
     {%- for s in d.koraci %}
     <li class="lp-korak{% if loop.last %} lp-korak--poslednji{% endif %}">
@@ -19,5 +24,4 @@
     </li>
     {%- endfor %}
   </ol>
-  <div class="lp-centar">{{ poziv(d.dugme) }}</div>
 </section>

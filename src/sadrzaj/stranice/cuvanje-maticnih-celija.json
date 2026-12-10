@@ -81,8 +81,8 @@
       },
       {
         "ikona": "hladno",
-        "naslov": "Dugoročno čuvanje na –196 °C",
-        "tekst": "Uzorak koji ispunjava kriterijume priprema se za kriogeno čuvanje na –196 °C."
+        "naslov": "Dugoročno čuvanje na –196 °C",
+        "tekst": "Uzorak koji ispunjava kriterijume priprema se za kriogeno čuvanje na –196 °C."
       }
     ],
     "dugme": "Zakažite besplatnu konsultaciju"
@@ -139,7 +139,7 @@
       "Prikupljanje u porodilištu",
       "Transport do laboratorije",
       "Obrada i kontrola kvaliteta",
-      "Čuvanje 20 godina na –196 °C",
+      "Čuvanje 20 godina na –196 °C",
       "Sertifikat o sačuvanom uzorku"
     ],
     "dugme": "Razgovarajte sa našim timom",
@@ -163,7 +163,7 @@
       },
       {
         "pitanje": "Na kojoj temperaturi se uzorak čuva?",
-        "odgovor": "Na –196 °C."
+        "odgovor": "Na –196 °C."
       },
       {
         "pitanje": "Šta ako uzorak ne ispunjava kriterijume?",

@@ -118,29 +118,37 @@
 .lp-faza--istaknuta ~ .lp-faza .lp-faza__tacka { border: 0; background: var(--linija); }
 
 /* --- PROCES (5 koraka) ----------------------------------------------------- */
-.lp-proces { padding-top: 60px; padding-bottom: 30px; }
-.lp-proces__naslov { font-style: italic; color: var(--ljubicasta-650); margin-bottom: 10px; }
-.lp-proces__uvod { color: var(--tekst-blag); max-width: 600px; margin-bottom: 44px; }
-.lp-koraci { list-style: none; display: flex; gap: 28px; position: relative; }
-.lp-koraci::before { content: ""; position: absolute; left: 36px; right: calc((100% - 112px) / 5 - 36px); top: 35px; border-top: 2px dashed var(--ljubicasta-300); }
+.lp-proces {
+  padding-top: 72px; padding-bottom: 30px;
+  display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); column-gap: 72px; align-items: start;
+}
+.lp-proces__levo { position: sticky; top: 40px; }
+.lp-proces__naslov { font-style: italic; color: var(--ljubicasta-650); margin-bottom: 14px; }
+.lp-proces__uvod { color: var(--tekst-blag); max-width: 440px; }
+.lp-proces__poziv { justify-content: flex-start; margin-top: 32px; }
+/* Koraci jedan ispod drugog; isprekidana linija spaja ikonice (deo po deo, ispod svake) */
+.lp-koraci { list-style: none; display: flex; flex-direction: column; position: relative; }
+.lp-korak { display: flex; gap: 24px; position: relative; padding-bottom: 34px; }
+.lp-korak:not(:last-child)::after { content: ""; position: absolute; left: 31px; top: 68px; bottom: 4px; border-left: 2px dashed var(--ljubicasta-300); }
+.lp-korak--poslednji { padding-bottom: 0; }
 /* Linija koja se puni dok se skroluje (js/stranice/prodajna.js); bez JS-a se ne vidi */
-.lp-koraci--ziv::after { content: ""; position: absolute; z-index: 1; left: 36px; top: 35px; width: var(--lp-popuna, 0px); height: 2px; border-radius: 2px; background: var(--ljubicasta-600); }
-.lp-korak { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 12px; position: relative; }
+.lp-koraci--ziv::after { content: ""; position: absolute; z-index: 1; left: 31px; top: 32px; width: 2px; height: var(--lp-popuna, 0px); border-radius: 2px; background: var(--ljubicasta-600); }
 .lp-korak__ikonica {
-  width: 72px; height: 72px; border-radius: 50%; box-sizing: border-box; position: relative; z-index: 1;
+  width: 64px; height: 64px; border-radius: 50%; box-sizing: border-box; position: relative; z-index: 1; flex-shrink: 0;
   display: flex; align-items: center; justify-content: center;
   background: var(--bela); border: 2px solid var(--ljubicasta-300); color: var(--ljubicasta-600);
 }
+.lp-korak__ikonica svg { width: 28px; height: 28px; }
 .lp-korak--poslednji .lp-korak__ikonica { background: var(--ljubicasta-600); border-color: var(--ljubicasta-600); color: var(--bela); }
 /* Sa JS-om: ikonice su ugašene i "pale se" kad ih linija stigne */
 .lp-koraci--ziv .lp-korak__ikonica { z-index: 2; background: var(--bela); border-color: var(--ljubicasta-300); color: var(--ljubicasta-600); transition: background .35s ease, border-color .35s ease, color .35s ease, box-shadow .35s ease; }
 .lp-koraci--ziv .lp-korak__ikonica.je-upaljena { background: var(--ljubicasta-600); border-color: var(--ljubicasta-600); color: var(--bela); }
 /* Poslednja upaljena ikonica (dokle je linija stigla) pulsira */
 .lp-koraci--ziv .lp-korak__ikonica.je-aktivna { animation: lp-puls 2.4s ease-out infinite; }
-.lp-korak__tekst { display: flex; flex-direction: column; gap: 6px; }
+.lp-korak__tekst { display: flex; flex-direction: column; gap: 6px; padding-top: 4px; max-width: 560px; }
 .lp-korak__broj { font-size: 14px; font-weight: 600; color: var(--lp-podnaslov); }
-.lp-korak__naslov { font-size: 23px; line-height: 1.15; color: var(--ljubicasta-800); }
-.lp-korak__opis { font-size: 15px; color: var(--tekst-blag); }
+.lp-korak__naslov { font-size: 25px; line-height: 1.15; color: var(--ljubicasta-800); }
+.lp-korak__opis { color: var(--tekst-blag); }
 
 /* --- RAZLOZI (Zašto Family Health) ----------------------------------------- */
 .lp-razlozi { margin-top: 60px; }
@@ -306,19 +314,20 @@
   .lp-faza__opis { font-size: 13px; }
   .lp-faza--istaknuta .lp-faza__naziv { font-size: 20px; }
 
-  .lp-proces { padding-top: 40px; padding-bottom: 0; }
+  .lp-proces { display: flex; flex-direction: column; padding-top: 40px; padding-bottom: 0; }
+  .lp-proces__levo { display: contents; }
   .lp-proces__naslov { font-size: 32px; margin-bottom: 8px; }
-  .lp-proces__uvod { font-size: 15px; margin-bottom: 22px; }
-  .lp-koraci { flex-direction: column; gap: 0; }
-  .lp-koraci::before { display: none; }
-  .lp-korak { flex-direction: row; gap: 16px; padding-bottom: 22px; }
-  .lp-korak:not(:last-child)::after { content: ""; position: absolute; left: 25px; top: 54px; bottom: -6px; border-left: 2px dashed var(--ljubicasta-300); }
+  .lp-proces__uvod { font-size: 15px; margin-bottom: 22px; max-width: none; }
+  .lp-proces__poziv { order: 1; justify-content: center; margin-top: 26px; }
+  .lp-korak { gap: 16px; padding-bottom: 22px; }
+  .lp-korak:not(:last-child)::after { left: 25px; top: 54px; bottom: -6px; }
   .lp-koraci--ziv::after { left: 25px; top: 26px; width: 2px; height: var(--lp-popuna, 0px); }
   .lp-korak--poslednji { padding-bottom: 0; }
   .lp-korak__ikonica { width: 52px; height: 52px; flex-shrink: 0; }
   .lp-korak__ikonica svg { width: 24px; height: 24px; }
-  .lp-korak__tekst { gap: 4px; }
+  .lp-korak__tekst { gap: 4px; padding-top: 0; }
   .lp-korak__broj { font-size: 13px; }
+  .lp-korak__opis { font-size: 15px; }
   .lp-korak__naslov { font-size: 21px; }
 
   .lp-razlozi { margin-top: 40px; padding-inline: 0; }
