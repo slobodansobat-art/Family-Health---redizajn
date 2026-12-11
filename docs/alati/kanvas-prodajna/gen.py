@@ -880,10 +880,10 @@ def tema(html, naslov, ime, nagib):
     return html.replace('    return v;', tema_js(nagib))
 open(os.path.join(out, 'PredlogNovaGodina.dc.html'), 'w').write(tema(desktop(), 'Predlog, novogodišnja tema', 'Kapica', -35))
 open(os.path.join(out, 'MobilePredlogNovaGodina.dc.html'), 'w').write(tema(mobile(), 'Predlog, novogodišnja tema', 'Kapica', -35))
-# Uskršnja tema: ista stranica, drugi ukrasi (uskrs.py)
+# Uskršnja tema "Pisanica": isti raspored, sopstveni ukrasi i boje (uskrs.py)
 g = globals()
 for k, v in USKRS(g).items():
     g[k] = v
-open(os.path.join(out, 'PredlogUskrs.dc.html'), 'w').write(tema(desktop(), 'Predlog, uskršnja tema', 'Jaje', -18))
-open(os.path.join(out, 'MobilePredlogUskrs.dc.html'), 'w').write(tema(mobile(), 'Predlog, uskršnja tema', 'Jaje', -18))
+open(os.path.join(out, 'PredlogUskrs.dc.html'), 'w').write(POSLE(tema(desktop(), 'Predlog, uskršnja tema', 'Pisanica', -14), False))
+open(os.path.join(out, 'MobilePredlogUskrs.dc.html'), 'w').write(POSLE(tema(mobile(), 'Predlog, uskršnja tema', 'Pisanica', -14), True))
 print('ok')

@@ -1,14 +1,16 @@
-# Predlog: uskršnja tema (prodajna stranica za matične ćelije)
+# Predlog: uskršnja tema „Pisanica” (prodajna stranica za matične ćelije)
 
-Isti raspored kao novogodišnja tema (`../novogodisnja-tema/`), drugi ukrasi. Za kasniju fazu, nije na sajtu.
+Za kasniju fazu, nije na sajtu. Raspored i tekstovi isti kao na prodajnoj stranici; tema menja samo ukrase i boje.
 
-- Na logu: crveno uskršnje jaje sa tankom šarom, na mestu kapice (nagib i položaj podesivi na kanvasu).
-- Heroj i forma: latice koje polako padaju (roze, bele, bledožute, lila) umesto pahulja.
-- Grančica vrbe sa macama i malom crvenom mašnom (Vrbica) na ponudi, ceni i formi.
-- Bledozeleni okviri na karticama umesto zlatnih.
-- „Zašto Family Health”: grančica sa sitnim obojenim jajima koja se njišu (umesto lampica).
+- Ideja: srpska pisanica. Jaje je znak početka života (veza sa rođenjem); narodni motivi sa oslikanih jaja
+  (vučji zubi, osmokraka zvezda, rombovi, tačkice, talas).
+- Paleta: narodna crvena, oker i krem uz ljubičastu sajta, koja ostaje glavna.
+- Krem pozadine zaglavlja, heroja i dela „Zašto Family Health” umesto bledoljubičaste.
+- Logo: mala oslikana pisanica (nagib i položaj podesivi na kanvasu). Traži saglasnost direktora.
+- Traka: crvena oznaka sa osmokrakom zvezdom i friz „vučji zubi” ispod trake; isti friz na vrhu forme.
+- Heroj: jedva vidljiva osmokraka zvezda koja se polako okreće iza fotografije, tri pisanice pored nje.
+- Kartice ponude, cene i forme: oker okviri i par pisanica na uglu; „Zašto Family Health”: tri pisanice na ivici.
 - Traka: „Uskršnja akcija”, važi do 9. maja 2027. (pravoslavni Uskrs 2. maja). Datum je primer.
-- Onkologija bez teme; uz „smanjeno kretanje” nema animacija. Jaje na logu traži saglasnost direktora.
+- Onkologija bez teme; uz „smanjeno kretanje” zvezde se ne okreću.
 
-Ekrani: `PredlogUskrs.dc.html`, `MobilePredlogUskrs.dc.html` (kanvas, stranica „Novogodišnja tema”).
-Pravi ih `docs/alati/kanvas-prodajna/gen.py` uz `uskrs.py`.
+Ekrani: `PredlogUskrs.dc.html`, `MobilePredlogUskrs.dc.html`. Pravi ih `docs/alati/kanvas-prodajna/gen.py` uz `uskrs.py`.

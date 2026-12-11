@@ -1,104 +1,164 @@
-"""Uskršnja tema za kanvas prodajne stranice (isti raspored kao novogodišnja, drugi ukrasi).
-USKRS(g) vraća zamene za globalne vrednosti iz gen.py.
+"""Uskršnja tema "Pisanica" za kanvas prodajne stranice.
+Raspored i tekstovi ostaju isti; tema menja samo ukrase i boje.
 
-  kapica na logu      -> crveno jaje sa tankom šarom (isti klizači za nagib i položaj)
-  pahulje u heroju    -> latice koje polako padaju (roze, bele, bledožute, lila)
-  imela na karticama  -> grančica vrbe sa macama (Vrbica)
-  zlatni okviri       -> bledozeleni (prolećni) okviri
-  lampice u razlozima -> grančica sa sitnim obojenim jajima koja se blago njišu
-  ikonica u traci     -> cvet
+Ideja: srpska pisanica. Jaje je znak početka života (veza sa rođenjem), a narodni
+ornamenti sa oslikanih jaja (vučji zubi, osmokraka zvezda, romb, tačkice, talas)
+daju toplinu bez kiča. Paleta: narodna crvena, oker, krem; ljubičasta sajta ostaje glavna.
+
+  logo            -> mala oslikana pisanica na slovu "F" (klizači: Tweaks -> Pisanica)
+  traka akcije    -> crvena oznaka sa osmokrakom zvezdom + tanak friz "vučji zubi" ispod trake
+  heroj           -> topla krem pozadina, velika osmokraka zvezda (jedva vidljiva, polako se okreće)
+                     iza fotografije i tri pisanice pored nje
+  kartice         -> oker okviri, par pisanica na uglu ponude, cene i forme
+  zašto FH        -> krem pozadina i tri pisanice u nizu na gornjoj ivici
+  forma           -> friz na gornjoj ivici i zlatna zvezda u pozadini
+USKRS(g) vraća zamene za globalne vrednosti iz gen.py; POSLE(html, mob) dorađuje boje i dodaje frizove.
 """
-import datetime, math
+import datetime, itertools, re
 
-CRVENA = '#B23A48'
-SARA = '#F3E3B8'
-JAJA = ['#B23A48', '#F2B8C6', '#A9CDB4', '#F1D98B', '#C5B5D9']
+CRVENA = '#A8323A'
+CRVENA_T = '#8A2830'
+OKER = '#C8963E'
+KREM = '#FAF3E8'
+KREM_T = '#F2E4CC'
+BELA = '#FFFFFF'
+
+EGG = 'M20 1 C30 1 38 17 38 31 C38 43 30 51 20 51 C10 51 2 43 2 31 C2 17 10 1 20 1'
+_br = itertools.count(1)
 
 
-class Vece:
-    """Grančica vrbe je tanja od imele, pa je crtamo za trećinu veću na istom mestu."""
-    def __init__(self, s): self.s = s
-    def format(self, t, r, w): return self.s.format(t=round(t * 1.35), r=r, w=round(w * 1.35))
+def _zig(y0, y1, korak, x0=0, x1=40):
+    pts, x, gore = [f'{x0} {y1}'], x0, True
+    while x <= x1:
+        pts.append(f'{x:.1f} {y0 if gore else y1}')
+        x += korak / 2
+        gore = not gore
+    pts.append(f'{x1} {y1}')
+    return 'M' + ' L'.join(pts) + ' Z'
+
+
+def pisanica(w, var='a', nagib=0, stil=''):
+    """Oslikano jaje (viewBox 40x52). var: a = crveno, b = krem, c = oker."""
+    gid = f'pis{next(_br)}'
+    tacke = lambda y, boja, r=.9, od=6, do=35, k=4.8: ''.join(f'<circle cx="{x:.1f}" cy="{y}" r="{r}" fill="{boja}"></circle>' for x in [od + i * k for i in range(int((do - od) / k) + 1)])
+    zvezda = lambda cx, cy, r, boja: (f'<g transform="translate({cx} {cy})"><rect x="{-r*.7:.2f}" y="{-r*.7:.2f}" width="{r*1.4:.2f}" height="{r*1.4:.2f}" fill="{boja}"></rect>'
+                                      f'<rect x="{-r*.7:.2f}" y="{-r*.7:.2f}" width="{r*1.4:.2f}" height="{r*1.4:.2f}" fill="{boja}" transform="rotate(45)"></rect><circle r="{r*.32:.2f}" fill="{BELA}"></circle></g>')
+    if var == 'a':
+        telo = (f'<path d="{EGG}Z" fill="{CRVENA}"></path>'
+                + tacke(15, KREM)
+                + f'<rect x="0" y="21.5" width="40" height="10" fill="{KREM}"></rect>'
+                + f'<path d="{_zig(23.5, 31.5, 5)}" fill="{CRVENA}"></path>'
+                + f'<path d="M0 21.5 H40 M0 31.5 H40" stroke="{OKER}" stroke-width="1.1"></path>'
+                + f'<path d="M0 40 Q5 36.5 10 40 T20 40 T30 40 T40 40" fill="none" stroke="{OKER}" stroke-width="1.4"></path>'
+                + zvezda(20, 8, 2.6, KREM))
+    elif var == 'b':
+        telo = (f'<path d="{EGG}Z" fill="{KREM}"></path>'
+                + f'<path d="M0 12 L4 9 L8 12 L12 9 L16 12 L20 9 L24 12 L28 9 L32 12 L36 9 L40 12" fill="none" stroke="{CRVENA}" stroke-width="1.3"></path>'
+                + f'<rect x="0" y="19.5" width="40" height="13" fill="{CRVENA}"></rect>'
+                + zvezda(20, 26, 4.4, OKER) + zvezda(8.5, 26, 2.6, KREM) + zvezda(31.5, 26, 2.6, KREM)
+                + tacke(41, CRVENA, 1.1, 8, 33, 5))
+    else:
+        romb = ''.join(f'<path d="M{x} 21 L{x+4.6} 26 L{x} 31 L{x-4.6} 26 Z" fill="{CRVENA}"></path><circle cx="{x}" cy="26" r="1.1" fill="{KREM}"></circle>' for x in (2, 11, 20, 29, 38))
+        telo = (f'<path d="{EGG}Z" fill="{OKER}"></path>'
+                + tacke(11, KREM, .85, 12, 29, 4.2)
+                + f'<path d="M0 18.5 H40 M0 33.5 H40" stroke="{CRVENA_T}" stroke-width="1.2"></path>'
+                + romb
+                + f'<path d="{_zig(39, 44, 6)}" fill="{CRVENA_T}"></path>')
+    sjaj = '<path d="M11 10 Q13 5.5 17.5 3.8" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"></path>'
+    obris = f'<path d="{EGG}Z" fill="none" stroke="#000000" stroke-opacity=".08" stroke-width="1"></path>'
+    return (f'<svg viewBox="0 0 40 52" width="{w}" height="{round(w * 1.3)}" aria-hidden="true" style="display: block; overflow: visible; transform: rotate({nagib}deg);{stil}">'
+            f'<defs><clipPath id="{gid}"><path d="{EGG}Z"></path></clipPath></defs><g clip-path="url(#{gid})">{telo}</g>{sjaj}{obris}</svg>')
+
+
+def rozeta(size, boja, prozirnost=1.0, okret=False):
+    """Osmokraka zvezda sa cvetom u sredini (narodni motiv), za pozadinu."""
+    latice = ''.join(f'<path d="M0 -6 C7 -14 7 -24 0 -32 C-7 -24 -7 -14 0 -6 Z" transform="rotate({k*45})"></path>' for k in range(8))
+    tackice = ''.join(f'<circle cx="0" cy="-41" r="1.8" transform="rotate({k*22.5})"></circle>' for k in range(16))
+    return (f'<svg viewBox="-50 -50 100 100" width="{size}" height="{size}" aria-hidden="true" class="{"fh-roz" if okret else ""}" style="display: block; opacity: {prozirnost};">'
+            f'<g fill="none" stroke="{boja}" stroke-width="1.4"><rect x="-33" y="-33" width="66" height="66"></rect><rect x="-33" y="-33" width="66" height="66" transform="rotate(45)"></rect>'
+            f'<circle r="46" stroke-dasharray="1.5 4"></circle></g><g fill="{boja}" fill-opacity=".55">{latice}</g><g fill="{boja}">{tackice}<circle r="4.5"></circle></g></svg>')
+
+
+def friz(h, boja_zub, boja_tacka, pozadina='transparent', gid=None):
+    """Tanak friz "vučji zubi" preko cele širine (SVG pattern)."""
+    gid = gid or f'friz{next(_br)}'
+    return (f'<svg width="100%" height="{h}" aria-hidden="true" style="display: block; background: {pozadina};">'
+            f'<defs><pattern id="{gid}" width="{h*1.4:.1f}" height="{h}" patternUnits="userSpaceOnUse">'
+            f'<path d="M0 {h} L{h*.7:.1f} {h*.25:.1f} L{h*1.4:.1f} {h} Z" fill="{boja_zub}"></path>'
+            f'<circle cx="0" cy="{h*.3:.1f}" r="{h*.11:.1f}" fill="{boja_tacka}"></circle></pattern></defs>'
+            f'<rect width="100%" height="{h}" fill="url(#{gid})"></rect></svg>')
 
 
 def USKRS(g):
-    e = g['e']
+    def logo_jaje():
+        # isto mesto kao kapica; jaje je uže i više, pa je malo pomereno
+        return ('<span aria-hidden="true" style="position: absolute; left: {l}px; top: {t}px; width: {w}px; transform: {{{{kapaT}}}}; transform-origin: 50% 80%;">'
+                + pisanica(24, 'a').replace('width="24" height="31"', 'width="100%" height="auto"').replace('{', '{{').replace('}', '}}')
+                + '</span>')
 
-    jaje = ('<svg viewBox="0 0 40 34" aria-hidden="true" style="position: absolute; left: {l}px; top: {t}px; width: {w}px; height: auto; transform: {{{{kapaT}}}}; transform-origin: 50% 70%; overflow: visible;">'
-            f'<path d="M20 3 C27.5 3 32 13.5 32 20.5 C32 27.5 26.8 32 20 32 C13.2 32 8 27.5 8 20.5 C8 13.5 12.5 3 20 3 Z" fill="{CRVENA}"></path>'
-            f'<path d="M8.7 17.6 Q11.4 15.2 14.1 17.6 T19.5 17.6 T24.9 17.6 T31.3 17.6" fill="none" stroke="{SARA}" stroke-width="1.5" stroke-linecap="round"></path>'
-            f'<path d="M8.4 23.2 H31.6" fill="none" stroke="{SARA}" stroke-width="1" stroke-opacity=".8"></path>'
-            f'<circle cx="14.5" cy="27.4" r="1" fill="{SARA}"></circle><circle cx="20" cy="28.2" r="1" fill="{SARA}"></circle><circle cx="25.5" cy="27.4" r="1" fill="{SARA}"></circle>'
-            f'<circle cx="17" cy="11" r=".9" fill="{SARA}"></circle><circle cx="23" cy="11" r=".9" fill="{SARA}"></circle>'
-            '<path d="M14.2 9.4 Q15.8 6.3 18.6 5.4" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"></path></svg>')
+    class Logo:
+        def format(self, l, t, w):
+            return logo_jaje().format(l=l + 6, t=t - 2, w=round(w * .66))
 
-    def cvet(size, color, sw=2):
-        latice = ''.join(f'<ellipse cx="12" cy="6.6" rx="3.3" ry="4.6" transform="rotate({k * 72} 12 12)"></ellipse>' for k in range(5))
-        return (f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="{color}" aria-hidden="true">{latice}'
-                '<circle cx="12" cy="12" r="2.6" fill="#FFFFFF" fill-opacity=".55"></circle></svg>')
+    def ikonica(size, color, sw=2):
+        # osmokraka zvezda za oznaku u traci (bela, na crvenoj oznaci)
+        return (f'<svg width="{size}" height="{size}" viewBox="-12 -12 24 24" fill="currentColor" aria-hidden="true">'
+                '<rect x="-7" y="-7" width="14" height="14"></rect><rect x="-7" y="-7" width="14" height="14" transform="rotate(45)"></rect>'
+                f'<circle r="3" fill="{CRVENA}"></circle></svg>')
 
-    def latica(size, color):
-        return (f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" aria-hidden="true">'
-                f'<path d="M12 2 C17.5 6.5 18 14 12 22 C6 14 6.5 6.5 12 2 Z" fill="{color}"></path>'
-                '<path d="M12 5 V18" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1" stroke-linecap="round"></path></svg>')
+    def ukras(kljuc):
+        if kljuc == 'hero-d':
+            return (f'<div style="position: absolute; right: 2%; top: 12%;">{rozeta(620, CRVENA, .07, True)}</div>'
+                    '<div style="position: absolute; left: 87.5%; top: 70%; display: flex; align-items: flex-end;">'
+                    + pisanica(40, 'b', -14) + pisanica(54, 'a', 6, ' margin-left: -8px;') + pisanica(36, 'c', 16, ' margin-left: -6px;') + '</div>')
+        if kljuc == 'hero-m':
+            # telefon: samo zvezda iza fotografije (par pisanica je već na kartici sa ponudom odmah ispod)
+            return f'<div style="position: absolute; right: -90px; top: 31%;">{rozeta(360, CRVENA, .07, True)}</div>'
+        # forma (isti ukras na desktopu i telefonu): zlatna zvezda u donjem levom uglu
+        return f'<div style="position: absolute; left: -190px; bottom: -210px;">{rozeta(440, "#E9C98A", .35, True)}</div>'
 
-    def latice(items):
-        """Latice koje polako padaju (zamena za pahulje)."""
-        return ''.join(f'<span class="fh-pah" style="left: {l}%; animation-duration: {d}s; animation-delay: -{dl}s;">{latica(s, c)}</span>' for l, s, c, d, dl, sw in items)
+    class Ugao:
+        """Par pisanica na gornjem desnom uglu kartice (umesto grančice)."""
+        def format(self, t, r, w):
+            v = round(w * .5)
+            return (f'<span aria-hidden="true" style="position: absolute; top: {t - 6}px; right: {r}px; display: flex; align-items: flex-end;">'
+                    + pisanica(v, 'c', -12) + pisanica(round(v * 1.2), 'a', 8, ' margin-left: -4px;') + '</span>')
 
-    boje = {'#C5B5D9': '#F2B8C6', '#FFFFFF': '#FFFFFF', '#DCCDEB': '#F1D98B', '#A27BC9': '#C5B5D9'}
-    prevedi = lambda lista: [(l, round(s * 1.3), boje.get(c, c), d, dl, sw) for l, s, c, d, dl, sw in lista]
-    forma = [(l, round(s * 1.3), ('#F2B8C6' if c == '#DCCDEB' else c), d, dl, sw) for l, s, c, d, dl, sw in g['SNEG_F']]
-
-    macica = lambda x, y, ugao, k=1.0: (f'<g transform="rotate({ugao} {x} {y})"><ellipse cx="{x}" cy="{y}" rx="{4.4 * k:.1f}" ry="{2.7 * k:.1f}" fill="#EEEAE4" stroke="#CFC6BB" stroke-width=".8"></ellipse>'
-                                         f'<ellipse cx="{x - 3.6 * k:.1f}" cy="{y}" rx="{1.3 * k:.1f}" ry="{1.6 * k:.1f}" fill="#8B6A4E"></ellipse></g>')
-    vrbica = ('<svg viewBox="0 0 60 40" aria-hidden="true" style="position: absolute; top: {t}px; right: {r}px; width: {w}px; height: auto; transform: rotate(8deg); overflow: visible;">'
-              '<path d="M5 36 C18 29 34 20 57 4" fill="none" stroke="#7A5A3F" stroke-width="2.4" stroke-linecap="round"></path>'
-              '<path d="M30 21.5 C33 14 38 10.5 45 8.5" fill="none" stroke="#7A5A3F" stroke-width="1.8" stroke-linecap="round"></path>'
-              + macica(17, 28.5, -30, 1.45) + macica(29, 21, -34, 1.45) + macica(42, 12.5, -38, 1.35) + macica(53, 6, -42, 1.15) + macica(41, 7.5, -16, 1.15)
-              # mala crvena mašna na dnu grančice
-              + f'<path d="M8 34 C3 29 1 35 6.5 36.5 Z" fill="{CRVENA}"></path><path d="M8 34 C12 28.5 15 33.5 9.5 36.5 Z" fill="{CRVENA}"></path>'
-              + '<path d="M7.6 35.4 L4.5 41" stroke="#B23A48" stroke-width="1.6" stroke-linecap="round"></path><path d="M8.6 35.6 L10.5 41.5" stroke="#9A2E3B" stroke-width="1.6" stroke-linecap="round"></path>'
-              + '<circle cx="8.2" cy="35.2" r="1.7" fill="#9A2E3B"></circle>'
-              + '</svg>')
-
-    def jaja_na_grani(W, n, dub, gid, r=1.0):
-        """Tanka grančica vrbe sa sitnim obojenim jajima koja se blago njišu (zamena za lampice)."""
-        def t2(t):
-            x0, y0, x1, y1, x2, y2, x3, y3 = 0, 4, W * .3, dub, W * .65, dub * .2, W, dub * .55
-            x = (1-t)**3*x0 + 3*(1-t)**2*t*x1 + 3*(1-t)*t**2*x2 + t**3*x3
-            y = (1-t)**3*y0 + 3*(1-t)**2*t*y1 + 3*(1-t)*t**2*y2 + t**3*y3
-            return x, y
-        d = f'M0 4 C{W*.3:.1f} {dub:.1f} {W*.65:.1f} {dub*.2:.1f} {W} {dub*.55:.1f}'
-        out = [f'<path d="{d}" fill="none" stroke="#8B6A4E" stroke-width="{1.4 * r:.1f}" stroke-linecap="round"></path>']
-        broj = max(3, round(n * .7))
-        for i in range(broj):
-            x, y = t2((i + .5) / broj)
-            # maca na grani između jaja
-            mx, my = t2((i + 1) / broj) if i < broj - 1 else t2(.02)
-            out.append(f'<ellipse cx="{mx:.1f}" cy="{my - 2.4 * r:.1f}" rx="{3.2 * r:.1f}" ry="{2 * r:.1f}" transform="rotate(-25 {mx:.1f} {my - 2.4 * r:.1f})" fill="#EEEAE4" stroke="#CFC6BB" stroke-width=".7"></ellipse>')
-            duz = (10 + (i % 2) * 9) * r
-            bo = JAJA[i % len(JAJA)]
-            rx, ry = 5.2 * r, 6.8 * r
-            cy = y + duz + ry
-            out.append(f'<g class="fh-ljulj" style="transform-origin: {x:.1f}px {y:.1f}px; animation-delay: -{(i * .9) % 3.6:.1f}s;">'
-                       f'<path d="M{x:.1f} {y:.1f} V{y + duz:.1f}" stroke="#B69550" stroke-width=".9"></path>'
-                       f'<ellipse cx="{x:.1f}" cy="{cy:.1f}" rx="{rx:.1f}" ry="{ry:.1f}" fill="{bo}"></ellipse>'
-                       f'<path d="M{x - rx + .6:.1f} {cy:.1f} Q{x - rx / 2:.1f} {cy - 1.8 * r:.1f} {x:.1f} {cy:.1f} T{x + rx - .6:.1f} {cy:.1f}" fill="none" stroke="#FFFFFF" stroke-opacity=".75" stroke-width="{1 * r:.1f}"></path>'
-                       f'<circle cx="{x - rx * .35:.1f}" cy="{cy - ry * .45:.1f}" r="{1.1 * r:.1f}" fill="#FFFFFF" fill-opacity=".45"></circle></g>')
-        return f'<svg viewBox="0 0 {W} {dub + 40 * r:.0f}" width="{W}" height="{dub + 40 * r:.0f}" aria-hidden="true" style="display: block; overflow: visible;">' + ''.join(out) + '</svg>'
+    def u_nizu(W, n, dub, gid, r=1.0):
+        """Tri pisanice u nizu na gornjoj ivici okvira (umesto lampica)."""
+        return ('<div style="display: flex; align-items: flex-end; gap: 4px; transform: translateY(-58%);">'
+                + pisanica(round(38 * r), 'c', -10) + pisanica(round(48 * r), 'a', 0) + pisanica(round(36 * r), 'b', 12) + '</div>')
 
     AK = dict(g['AK'], naziv='Uskršnja akcija', vaziDo='2027-05-09')
-    css = (g['CSS'] + '\n@keyframes fh-ljulj{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}'
-           '\n.fh-ljulj{animation:fh-ljulj 3.6s ease-in-out infinite}'
-           '\n@media (prefers-reduced-motion: reduce){.fh-ljulj{animation:none}}')
+    css = (g['CSS'] + '\n@keyframes fh-roz{to{transform:rotate(360deg)}}'
+           '\n.fh-roz{animation:fh-roz 240s linear infinite;transform-origin:50% 50%}'
+           '\n@media (prefers-reduced-motion: reduce){.fh-roz{animation:none}}')
     return {
-        'KAPA': jaje, 'pahulja': cvet, 'sneg': latice,
-        'SNEG_D': prevedi(g['SNEG_D']), 'SNEG_M': prevedi(g['SNEG_M']), 'SNEG_F': forma,
-        'GRANCICA': Vece(vrbica), 'ZLATO': '#9CC5A8', 'ZLATO_SVETLO': '#D3E7D9',
-        'lampice': jaja_na_grani, 'CSS': css,
+        'KAPA': Logo(), 'pahulja': ikonica, 'sneg': ukras,
+        'SNEG_D': 'hero-d', 'SNEG_M': 'hero-m', 'SNEG_F': 'forma',
+        'GRANCICA': Ugao(), 'ZLATO': OKER, 'ZLATO_SVETLO': '#EAD9B8',
+        'lampice': u_nizu, 'CSS': css,
         'AK': AK, 'AKON': True, 'OZN_PONUDE': AK['naziv'],
         'TEMA_D': 'PredlogUskrs',
         # traka broji dane kao da se stranica gleda tokom kampanje (pravoslavni Uskrs 2027: 2. maj)
         'TEMA_DANAS': datetime.date(2027, 4, 19),
+        'POSLE': posle,
     }
+
+
+def posle(html, mob):
+    # boje: topla krem umesto bledoljubičaste pozadine (zaglavlje, heroj, "Zašto", sitne pločice)
+    html = html.replace('background: #F5F1FA', f'background: {KREM}')
+    html = html.replace('background: #DCCDEB; overflow: hidden', f'background: {KREM_T}; overflow: hidden')
+    html = html.replace('background: #ECE3F5', 'background: #F3E6D0')   # mrlja oko fotografije
+    # oznaka u traci: narodna crvena sa belim slovima
+    html = html.replace('background: #D8B878; color: #140B1C;', f'background: {CRVENA}; color: #FFFFFF;')
+    # friz "vučji zubi" odmah ispod trake sa akcijom
+    m = re.search(r'(<div role="region" aria-label="Uskršnja akcija".*?</div></div>)', html)
+    assert m
+    html = html[:m.end()] + friz(8, OKER, CRVENA, '#2F1544').replace('display: block;', 'display: block; flex-shrink: 0;') + html[m.end():]
+    # friz na gornjoj ivici forme (pre svega ostalog u sekciji)
+    m = re.search(r'<section id="forma"[^>]*>', html)
+    assert m
+    html = html[:m.end()] + '<div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; z-index: 1;">' + friz(10, OKER, '#F4E6C8') + '</div>' + html[m.end():]
+    return html
