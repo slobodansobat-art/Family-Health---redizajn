@@ -29,8 +29,9 @@ a{color:#662D91}a:hover{color:#4E2170}
 .fh-faq-a{display:grid;transition:grid-template-rows .35s ease}
 @keyframes lp-ulaz{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .lp-ulaz{animation:lp-ulaz .7s cubic-bezier(.2,.7,.3,1) both}
+.fh-kartica{transition:box-shadow .25s ease,transform .25s ease}.fh-kartica:hover{box-shadow:0 12px 34px rgba(47,21,68,.08);transform:translateY(-3px)}
 .fh-cta{transition:transform .2s ease,background .2s ease}.fh-cta:hover{transform:translateY(-2px);background:#4E2170 !important}
-@media (prefers-reduced-motion: reduce){.fh-blob,.fh-bub2,.fh-puls,.lp-ulaz,.fh-pah,.fh-lamp{animation:none}.fh-bub2,.fh-pah{display:none}.fh-faq-a,.fh-cta{transition:none}.fh-cta:hover{transform:none}}"""
+@media (prefers-reduced-motion: reduce){.fh-blob,.fh-bub2,.fh-puls,.lp-ulaz,.fh-pah,.fh-lamp{animation:none}.fh-bub2,.fh-pah{display:none}.fh-faq-a,.fh-cta,.fh-kartica{transition:none}.fh-kartica:hover{transform:none}.fh-cta:hover{transform:none}}"""
 
 IK = {
   'set': '<rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5h8v2"></path><path d="M12 11v5"></path><path d="M9.5 13.5h5"></path>',
@@ -216,9 +217,86 @@ def logo(size=40, w=168):
         return (f'<span aria-label="Family Health" role="img" style="position: relative; display: flex; flex-direction: column; color: #4B5363; flex-shrink: 0;">'
                 f'<span style="font-family: \'Teko\', sans-serif; font-weight: 500; font-size: {size}px; line-height: 0.8; letter-spacing: -0.3px;">Family Health<span style="font-size: {int(size*.28)}px; vertical-align: top; margin-left: 2px;">TM</span></span>'
                 f'<svg width="{w}" height="{int(w/10.5)}" viewBox="0 0 168 16" aria-hidden="true" style="margin-top: 1px;"><path d="M92 3 Q 120 20 150 3" fill="none" stroke="#662D91" stroke-width="3.5" stroke-linecap="round"></path></svg>{kapa}</span>')
-    return (f'<span aria-label="Family Health" role="img" style="display: flex; flex-direction: column; color: #4B5363; flex-shrink: 0;">'
+    cilj = 'Main.dc.html' if size == 40 else 'Mobile.dc.html'
+    return (f'<a href="{cilj}" aria-label="Family Health – početna" style="display: flex; flex-direction: column; color: #4B5363; flex-shrink: 0; text-decoration: none;">'
             f'<span style="font-family: \'Teko\', sans-serif; font-weight: 500; font-size: {size}px; line-height: 0.8; letter-spacing: -0.3px;">Family Health<span style="font-size: {int(size*.28)}px; vertical-align: top; margin-left: 2px;">TM</span></span>'
-            f'<svg width="{w}" height="{int(w/10.5)}" viewBox="0 0 168 16" aria-hidden="true" style="margin-top: 1px;"><path d="M92 3 Q 120 20 150 3" fill="none" stroke="#662D91" stroke-width="3.5" stroke-linecap="round"></path></svg></span>')
+            f'<svg width="{w}" height="{int(w/10.5)}" viewBox="0 0 168 16" aria-hidden="true" style="margin-top: 1px;"><path d="M92 3 Q 120 20 150 3" fill="none" stroke="#662D91" stroke-width="3.5" stroke-linecap="round"></path></svg></a>')
+
+import re
+def md_linkovi(s, mob):
+    cilj = 'MobileBlogClanak.dc.html' if mob else 'BlogClanak.dc.html'
+    return re.sub(r'\[([^\]]+)\]\((/blog/[^)]+)\)', lambda m: f'<a href="{cilj}" style="font-weight: 600;">{m.group(1)}</a>', e(s))
+
+PRI = D.get('prica')
+CIT = D.get('citajte')
+BLOG = '/home/claude/familyhealth-sajt/src/sadrzaj/blog/'
+def clanak(slug):
+    fm = open(BLOG + slug + '.md').read().split('---')[1]
+    g = lambda k: (re.search(r'^' + k + r':\s*"?(.*?)"?\s*$', fm, re.M) or [None, ''])[1]
+    return {'naslov': g('naslov'), 'kategorija': g('kategorija'), 'vreme': g('vremeCitanja'), 'slika': 'assets/blog-' + slug[:40].rstrip('-') + '.webp'}
+STRELICA = lambda s=18: f'<svg width="{s}" height="{s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg>'
+
+def prica(mob):
+    if not PRI: return ''
+    cilj = 'MobileBlogClanak.dc.html' if mob else 'BlogClanak.dc.html'
+    citat = f'''<figure style="margin: {'4px' if mob else '6px'} 0 0; padding-left: {'14px' if mob else '20px'}; border-left: 3px solid #C5B5D9;"><blockquote style="margin: 0;"><p style="margin: 0; {SERIF} font-style: italic; font-size: {'19px' if mob else '22px'}; line-height: 1.35; color: #4E2170;">„{e(PRI['citat'])}“</p></blockquote><figcaption style="margin-top: 6px; font-size: {'13px' if mob else '14px'}; color: #4B5363;">{e(PRI['autor'])}</figcaption></figure>'''
+    link = f'<a href="{cilj}" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; font-weight: 600; color: #662D91; text-decoration: none;">{e(PRI["link"]["tekst"])}{STRELICA()}</a>'
+    oznaka = f'<span style="font-size: {"11.5px" if mob else "13px"}; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #7A4FA3;{" max-width: 180px;" if mob else ""}">{e(PRI["oznaka"])}</span>'
+    god = f'<span aria-hidden="true" style="{SERIF} font-style: italic; font-size: {"64px" if mob else "168px"}; line-height: .9; color: #DCCDEB; letter-spacing: {"-2px" if mob else "-4px"};">{e(PRI["godina"])}</span>'
+    if mob:
+        return f'''
+  <section aria-labelledby="mlp-prica" style="padding: 30px 16px 0;">
+    <div style="border-top: 1px solid #E6E0EE; border-bottom: 1px solid #E6E0EE; padding: 28px 0; display: flex; flex-direction: column; gap: 10px;">
+      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px;">{oznaka}{god}</div>
+      <h2 id="mlp-prica" style="margin: 0; {SERIF} font-weight: 400; font-size: 24px; line-height: 1.15; color: #2F1544;">{e(PRI['naslov'])}</h2>
+      <p style="margin: 0; font-size: 15px; color: #4B5363;">{e(PRI['tekst'])}</p>
+      {citat}
+      {link}
+    </div>
+  </section>
+'''
+    return f'''
+  <!-- 2a. Priča: prva transplantacija (link ka blogu) -->
+  <section aria-labelledby="lp-prica" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 8px;">
+    <div style="display: flex; gap: 72px; align-items: center; border-top: 1px solid #E6E0EE; border-bottom: 1px solid #E6E0EE; padding: 56px 0;">
+      <div style="flex: .8 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px;">{oznaka}{god}</div>
+      <div style="flex: 1.2 1 0; min-width: 0; display: flex; flex-direction: column; gap: 14px; max-width: 640px;">
+        <h2 id="lp-prica" style="margin: 0; {SERIF} font-weight: 400; font-size: 32px; line-height: 1.15; color: #2F1544;">{e(PRI['naslov'])}</h2>
+        <p style="margin: 0; color: #4B5363;">{e(PRI['tekst'])}</p>
+        {citat}
+        {link}
+      </div>
+    </div>
+  </section>
+'''
+
+def citajte(mob):
+    if not CIT: return ''
+    cilj = 'MobileBlogClanak.dc.html' if mob else 'BlogClanak.dc.html'
+    kartice = []
+    for s in CIT['stavke']:
+        c = clanak(s['clanak'])
+        meta = e(c['kategorija']) + (' · ' + e(c['vreme']) if c['vreme'] else '')
+        if mob:
+            kartice.append(f'''<li><a href="{cilj}" style="display: flex; overflow: hidden; border: 1px solid #E6E0EE; border-radius: 18px; background: #FFFFFF; text-decoration: none;"><span style="flex: 0 0 104px; background: #F5F1FA;"><img src="{c['slika']}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover;"></span><span style="display: flex; flex-direction: column; gap: 4px; padding: 14px 16px;"><span style="font-size: 12px; font-weight: 600; color: #7A4FA3;">{meta}</span><span style="{SERIF} font-size: 18px; line-height: 1.2; color: #2F1544;">{e(c['naslov'])}</span><span style="display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: #662D91;">{e(CIT['dalje'])}{STRELICA(16)}</span></span></a></li>''')
+        else:
+            kartice.append(f'''<li><a href="{cilj}" class="fh-kartica" style="display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid #E6E0EE; border-radius: 24px; background: #FFFFFF; text-decoration: none;"><span style="display: block; aspect-ratio: 16 / 10; background: #F5F1FA;"><img src="{c['slika']}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover;"></span><span style="display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; flex: 1;"><span style="font-size: 13px; font-weight: 600; color: #7A4FA3;">{meta}</span><span style="{SERIF} font-size: 22px; line-height: 1.2; color: #2F1544; flex: 1;">{e(c['naslov'])}</span><span style="display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 15px; font-weight: 600; color: #662D91;">{e(CIT['dalje'])}{STRELICA(16)}</span></span></a></li>''')
+    if mob:
+        return f'''
+  <section aria-labelledby="mlp-citajte" style="padding: 0 16px 40px;">
+    <h2 id="mlp-citajte" style="margin: 0; {SERIF} font-weight: 400; font-size: 28px; line-height: 1.1; color: #2F1544;">{e(CIT['naslov'])}</h2>
+    <p style="margin: 6px 0 16px; font-size: 15px; color: #4B5363;">{e(CIT['uvod'])}</p>
+    <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px;">{''.join(kartice)}</ul>
+  </section>
+'''
+    return f'''
+  <!-- 7a. Pročitajte više: članci sa bloga -->
+  <section aria-labelledby="lp-citajte" style="max-width: 1240px; margin: 0 auto; padding: 0 24px 96px;">
+    <h2 id="lp-citajte" style="margin: 0; {SERIF} font-weight: 400; font-size: 36px; line-height: 1.1; color: #2F1544;">{e(CIT['naslov'])}</h2>
+    <p style="margin: 6px 0 28px; color: #4B5363;">{e(CIT['uvod'])}</p>
+    <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">{''.join(kartice)}</ul>
+  </section>
+'''
 
 def faq_items(mob):
     out = []
@@ -227,7 +305,7 @@ def faq_items(mob):
         pad = '16px 0' if mob else '20px 0'
         out.append(f'''        <div style="border-top: 1px solid #E6E0EE;">
           <h3 style="margin: 0;"><button type="button" onClick="{{{{f{i}.toggle}}}}" aria-expanded="{{{{f{i}.expanded}}}}" style="width: 100%; background: transparent; border: 0; padding: {pad}; display: flex; justify-content: space-between; align-items: center; gap: 16px; text-align: left; cursor: pointer; font: inherit; font-size: {fs}; font-weight: 500; color: #2F1544;"><span>{e(s['pitanje'])}</span><span aria-hidden="true" style="flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: #F5F1FA; color: #662D91; display: flex; align-items: center; justify-content: center; font-size: 20px; transform: rotate({{{{f{i}.rot}}}}); transition: transform .3s ease;">+</span></button></h3>
-          <div class="fh-faq-a" style="grid-template-rows: {{{{f{i}.rows}}}};"><div style="overflow: hidden;"><p style="margin: 0 0 {'18' if mob else '22'}px; color: #4B5363;">{e(s['odgovor'])}</p></div></div>
+          <div class="fh-faq-a" style="grid-template-rows: {{{{f{i}.rows}}}};"><div style="overflow: hidden;"><p style="margin: 0 0 {'18' if mob else '22'}px; color: #4B5363;">{md_linkovi(s['odgovor'], mob)}</p></div></div>
         </div>''')
     return '\n'.join(out)
 
@@ -421,7 +499,7 @@ def desktop():
     </div>
     {vremenska_linija(False)}
   </section>
-
+{prica(False)}
   <!-- 3. Proces u 5 koraka: uspravno, naslov levo -->
   <section aria-labelledby="lp-proces" style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 30px; display: flex; gap: 72px; align-items: flex-start;">
     <div style="flex: .85 1 0; min-width: 0; position: sticky; top: 40px;">
@@ -490,7 +568,7 @@ def desktop():
 {faq_items(False)}
     </div>
   </section>
-
+{citajte(False)}
   <!-- 8. Završni poziv i forma -->
   <section id="forma" aria-labelledby="lp-forma" style="background: #662D91; color: #FFFFFF; position: relative; overflow: hidden;">
     <svg viewBox="0 0 400 400" aria-hidden="true" style="position: absolute; right: -120px; bottom: -160px; width: 520px; height: 520px;"><path d="M310 60c50 40 70 120 40 190s-120 110-190 90S40 260 50 180 120 40 190 30s70-10 120 30z" fill="#743AA0"></path></svg>{('<div aria-hidden="true" style="position: absolute; left: 0; top: 0; bottom: 0; width: 45%; overflow: hidden; opacity: .55;">' + sneg(SNEG_F) + '</div>') if TEMA else ''}
@@ -592,7 +670,7 @@ def mobile():
     <p style="margin: 10px 0 0; font-size: 15px; color: #4B5363;">{e(PR['tekst'])}</p>
     {vremenska_linija(True)}
   </section>
-
+{prica(True)}
   <section aria-labelledby="mlp-proces" style="padding: 40px 16px 0;">
     <h2 id="mlp-proces" style="margin: 0; {SERIF} font-style: italic; font-weight: 400; font-size: 32px; line-height: 1.1; color: #4E2170;">{e(P['naslov'])}</h2>
     <p style="margin: 8px 0 22px; font-size: 15px; color: #4B5363;">{e(P['uvod'])}</p>
@@ -646,7 +724,7 @@ def mobile():
 {faq_items(True)}
     </div>
   </section>
-
+{citajte(True)}
   <section id="forma" aria-labelledby="mlp-forma" style="background: #662D91; color: #FFFFFF; padding: 32px 16px 34px; position: relative; overflow: hidden;">{('<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; opacity: .45;">' + sneg(SNEG_F) + '</div>') if TEMA else ''}
     <h2 id="mlp-forma" style="margin: 0; {SERIF} font-weight: 400; font-style: italic; font-size: 32px; line-height: 1.1;">{e(F['naslov'])} <span style="color: #DCCDEB;">{e(F['podnaslov'])}</span></h2>
     <p style="margin: 10px 0 0; color: #EBDDF5; font-size: 15px;">{e(F['tekst'])}</p>
