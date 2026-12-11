@@ -67,7 +67,7 @@ def akcija_traka(mob):
     if AK.get('vaziDo'):
         y, m, d = map(int, AK['vaziDo'].split('-'))
         meseci = ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "avgusta", "septembra", "oktobra", "novembra", "decembra"]
-        dana = (datetime.date(y, m, d) - datetime.date.today()).days
+        dana = (datetime.date(y, m, d) - (TEMA_DANAS or datetime.date.today())).days
         dod = '' if dana < 0 else (' · ističe danas' if dana == 0 else f' · još {dana} ' + ('dan' if dana % 10 == 1 and dana % 100 != 11 else 'dana'))
         rok = f'<span style="color: #DCD0E8;">važi do {d}. {meseci[m - 1]} {y}.{dod}</span>'
     zvezda = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"></path></svg>'
@@ -147,7 +147,9 @@ def korak_anim(kljuc, ose, duz):
     css.append(f'@media (prefers-reduced-motion: reduce){{.lpk-fill-{kljuc}' + ''.join(f',.lpk-up-{kljuc}{i}' for i in range(len(p))) + '{animation:none}}')
     return '\n'.join(css), total
 
-TEMA = False   # True = predlog novogodišnje teme (posebni ekrani na kanvasu)
+TEMA = False   # True = predlog praznične teme (posebni ekrani na kanvasu)
+TEMA_D = 'PredlogNovaGodina'
+TEMA_DANAS = None   # datum od kog traka broji dane (None = danas)
 KL, KT, KW = -19, -21, 34   # položaj koji je Slobodan namestio na kanvasu (mobilni: -10, -14)
 
 KAPA = ('<svg viewBox="0 0 40 34" aria-hidden="true" style="position: absolute; left: {l}px; top: {t}px; width: {w}px; height: auto; transform: {{{{kapaT}}}}; transform-origin: 50% 70%; overflow: visible;">'
@@ -214,9 +216,13 @@ def logo(size=40, w=168):
     if TEMA:
         k = size / 40
         kapa = KAPA.format(l=(KL if size == 40 else -15), t=(KT if size == 40 else -17), w=round(KW * k))
-        return (f'<span aria-label="Family Health" role="img" style="position: relative; display: flex; flex-direction: column; color: #4B5363; flex-shrink: 0;">'
-                f'<span style="font-family: \'Teko\', sans-serif; font-weight: 500; font-size: {size}px; line-height: 0.8; letter-spacing: -0.3px;">Family Health<span style="font-size: {int(size*.28)}px; vertical-align: top; margin-left: 2px;">TM</span></span>'
-                f'<svg width="{w}" height="{int(w/10.5)}" viewBox="0 0 168 16" aria-hidden="true" style="margin-top: 1px;"><path d="M92 3 Q 120 20 150 3" fill="none" stroke="#662D91" stroke-width="3.5" stroke-linecap="round"></path></svg>{kapa}</span>')
+        cilj = 'Main.dc.html' if size == 40 else 'Mobile.dc.html'
+        luk = f'<svg width="{w}" height="{int(w/10.5)}" viewBox="0 0 168 16" aria-hidden="true" style="margin-top: 1px;"><path d="M92 3 Q 120 20 150 3" fill="none" stroke="#662D91" stroke-width="3.5" stroke-linecap="round"></path></svg>'
+        tm = f'<span style="font-size: {int(size*.28)}px; vertical-align: top; margin-left: 2px;">TM</span>'
+        a = f'<a href="{cilj}" aria-label="Family Health – početna" style="position: relative; display: flex; flex-direction: column; color: #4B5363; flex-shrink: 0; text-decoration: none;">'
+        if size == 40:
+            return (a + f'<span style="font-family: \'Teko\', sans-serif; font-weight: 500; font-size: {size}px; line-height: 0.8; letter-spacing: -0.3px; position: relative">Family Health{tm}{kapa}</span>{luk}</a>')
+        return (a + f'<span style="font-family: \'Teko\', sans-serif; font-weight: 500; font-size: {size}px; line-height: 0.8; letter-spacing: -0.3px;">Family Health{tm}</span>{luk}{kapa}</a>')
     cilj = 'Main.dc.html' if size == 40 else 'Mobile.dc.html'
     return (f'<a href="{cilj}" aria-label="Family Health – početna" style="display: flex; flex-direction: column; color: #4B5363; flex-shrink: 0; text-decoration: none;">'
             f'<span style="font-family: \'Teko\', sans-serif; font-weight: 500; font-size: {size}px; line-height: 0.8; letter-spacing: -0.3px;">Family Health<span style="font-size: {int(size*.28)}px; vertical-align: top; margin-left: 2px;">TM</span></span>'
@@ -413,7 +419,7 @@ def price_block(big, mob=False):
 
 # --------------------------------------------------------------------- DESKTOP
 def desktop():
-    hD = vis.get('PredlogNovaGodina.dc.html' if TEMA else 'CuvanjeMaticnih.dc.html', 6200)
+    hD = vis.get((TEMA_D + '.dc.html') if TEMA else 'CuvanjeMaticnih.dc.html', 6200)
     AD = korak_anim('d', 'y', 'height')
     stavke = ''.join(f'<li style="display: flex; gap: 8px; align-items: flex-start;">{CHECK()}<span>{e(s)}</span></li>' for s in H['stavke'])
     faze = []
@@ -615,7 +621,7 @@ def desktop():
 
 # ---------------------------------------------------------------------- MOBILE
 def mobile():
-    hM = vis.get('MobilePredlogNovaGodina.dc.html' if TEMA else 'MobileCuvanjeMaticnih.dc.html', 7800)
+    hM = vis.get(('Mobile' + TEMA_D + '.dc.html') if TEMA else 'MobileCuvanjeMaticnih.dc.html', 7800)
     AM = korak_anim('m', 'y', 'height')
     stavke = ''.join(f'<li style="display: flex; gap: 8px;">{CHECK("#662D91", 16)}<span>{e(s)}</span></li>' for s in H['stavke'])
     faze = []
@@ -858,17 +864,26 @@ open(os.path.join(out, 'HvalaCuvanje.dc.html'), 'w').write(hvala(False))
 open(os.path.join(out, 'MobileHvalaCuvanje.dc.html'), 'w').write(hvala(True))
 open(os.path.join(out, 'CuvanjeMaticnih.dc.html'), 'w').write(desktop())
 open(os.path.join(out, 'MobileCuvanjeMaticnih.dc.html'), 'w').write(mobile())
+from uskrs import USKRS
 TEMA = True
-KAPA_PROPS = ('"kapaNagib":{"editor":"range","default":-35,"min":-45,"max":45,"step":1,"unit":"°","section":"Kapica"},'
-              '"kapaX":{"editor":"range","default":0,"min":-40,"max":40,"step":1,"unit":"px","section":"Kapica"},'
-              '"kapaY":{"editor":"range","default":0,"min":-30,"max":30,"step":1,"unit":"px","section":"Kapica"},')
-KAPA_JS = ("    const kn = this.props.kapaNagib ?? -35, kx = this.props.kapaX ?? 0, ky = this.props.kapaY ?? 0;\n"
-           "    v.kapaT = 'translate(' + kx + 'px, ' + ky + 'px) scaleX(-1) rotate(' + (-kn) + 'deg)';\n    return v;")
-def tema(html):
-    html = html.replace('<title>', '<title>Predlog, novogodišnja tema · ', 1)
+def tema_props(ime, nagib):
+    return ('"kapaNagib":{"editor":"range","default":%d,"min":-45,"max":45,"step":1,"unit":"°","section":"%s"},' % (nagib, ime) +
+            '"kapaX":{"editor":"range","default":0,"min":-40,"max":40,"step":1,"unit":"px","section":"%s"},' % ime +
+            '"kapaY":{"editor":"range","default":0,"min":-30,"max":30,"step":1,"unit":"px","section":"%s"},' % ime)
+def tema_js(nagib):
+    return ("    const kn = this.props.kapaNagib ?? %d, kx = this.props.kapaX ?? 0, ky = this.props.kapaY ?? 0;\n" % nagib +
+            "    v.kapaT = 'translate(' + kx + 'px, ' + ky + 'px) scaleX(-1) rotate(' + (-kn) + 'deg)';\n    return v;")
+def tema(html, naslov, ime, nagib):
+    html = html.replace('<title>', '<title>' + naslov + ' · ', 1)
     assert html.count("data-props='{\"$preview\"") == 1 and html.count('    return v;') == 1
-    html = html.replace("data-props='{\"$preview\"", "data-props='{" + KAPA_PROPS + "\"$preview\"")
-    return html.replace('    return v;', KAPA_JS)
-open(os.path.join(out, 'PredlogNovaGodina.dc.html'), 'w').write(tema(desktop()))
-open(os.path.join(out, 'MobilePredlogNovaGodina.dc.html'), 'w').write(tema(mobile()))
+    html = html.replace("data-props='{\"$preview\"", "data-props='{" + tema_props(ime, nagib) + "\"$preview\"")
+    return html.replace('    return v;', tema_js(nagib))
+open(os.path.join(out, 'PredlogNovaGodina.dc.html'), 'w').write(tema(desktop(), 'Predlog, novogodišnja tema', 'Kapica', -35))
+open(os.path.join(out, 'MobilePredlogNovaGodina.dc.html'), 'w').write(tema(mobile(), 'Predlog, novogodišnja tema', 'Kapica', -35))
+# Uskršnja tema: ista stranica, drugi ukrasi (uskrs.py)
+g = globals()
+for k, v in USKRS(g).items():
+    g[k] = v
+open(os.path.join(out, 'PredlogUskrs.dc.html'), 'w').write(tema(desktop(), 'Predlog, uskršnja tema', 'Jaje', -18))
+open(os.path.join(out, 'MobilePredlogUskrs.dc.html'), 'w').write(tema(mobile(), 'Predlog, uskršnja tema', 'Jaje', -18))
 print('ok')
