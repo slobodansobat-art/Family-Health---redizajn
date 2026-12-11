@@ -89,6 +89,52 @@ def friz(h, boja_zub, boja_tacka, pozadina='transparent', gid=None):
             f'<rect width="100%" height="{h}" fill="url(#{gid})"></rect></svg>')
 
 
+ZEKA = '#F4ECE0'      # krzno (toplo belo)
+ZEKA_T = '#E6D9C4'    # dalje uvo i senka
+ZEKA_O = '#CDB896'    # tanak obris, da se vidi na krem pozadini
+ROZE = '#E8A6B0'
+
+
+def zeka_sedi(w, nagib=0, stil=''):
+    """Zeka sedi bočno, okrenut ulevo; crvena mašnica oko vrata i oker zvezdica na butini (narodni detalj)."""
+    o = f'stroke="{ZEKA_O}" stroke-width="1"'
+    return (f'<svg viewBox="0 0 60 64" width="{w}" height="{round(w * 64 / 60)}" aria-hidden="true" style="display: block; overflow: visible; transform: rotate({nagib}deg);{stil}">'
+            f'<ellipse cx="28" cy="10" rx="3.8" ry="11.5" transform="rotate(14 28 10)" fill="{ZEKA_T}" {o}></ellipse>'
+            f'<path d="M14 61 C4 61 3 47 10 37 C16 29 31 27 41 33 C51 39 55 51 51 59 C49 62.5 41 62.5 37 61 Z" fill="{ZEKA}" {o}></path>'
+            f'<ellipse cx="38" cy="50" rx="10" ry="9" fill="{ZEKA_T}" fill-opacity=".55"></ellipse>'
+            f'<circle cx="52" cy="50" r="5.2" fill="#FFFFFF" {o}></circle>'
+            f'<ellipse cx="20" cy="9" rx="4.2" ry="12.5" transform="rotate(-10 20 9)" fill="{ZEKA}" {o}></ellipse>'
+            f'<ellipse cx="20" cy="10" rx="1.9" ry="9" transform="rotate(-10 20 10)" fill="{ROZE}" fill-opacity=".7"></ellipse>'
+            f'<ellipse cx="17" cy="26" rx="11.5" ry="10.2" fill="{ZEKA}" {o}></ellipse>'
+            f'<circle cx="12.6" cy="23.6" r="1.4" fill="#3B2A2A"></circle><circle cx="12.2" cy="23.1" r=".45" fill="#FFFFFF"></circle>'
+            f'<ellipse cx="6.2" cy="27.6" rx="1.4" ry="1.1" fill="{ROZE}"></ellipse>'
+            f'<path d="M7 29.5 Q9 31 11 29.8" fill="none" stroke="{ZEKA_O}" stroke-width=".8" stroke-linecap="round"></path>'
+            f'<ellipse cx="16" cy="59.5" rx="5.5" ry="3" fill="{ZEKA}" {o}></ellipse>'
+            f'<path d="M11 34.5 Q18 37.5 25 34.5" fill="none" stroke="{CRVENA}" stroke-width="2.2" stroke-linecap="round"></path>'
+            f'<path d="M24 35 l4 -3 l.6 4.6 Z M24 35 l4.4 2.4 l-3.4 2.6 Z" fill="{CRVENA}"></path>'
+            f'<g transform="translate(37 47)"><rect x="-3" y="-3" width="6" height="6" fill="{OKER}"></rect><rect x="-3" y="-3" width="6" height="6" fill="{OKER}" transform="rotate(45)"></rect><circle r="1.2" fill="{ZEKA}"></circle></g>'
+            '</svg>')
+
+
+def zeka_viri(w):
+    """Zeka viri preko ivice: glava, uši i šapice na ivici (donja ivica crteža = ivica okvira)."""
+    o = f'stroke="{ZEKA_O}" stroke-width="1"'
+    return (f'<svg viewBox="0 0 60 58" width="{w}" height="{round(w * 58 / 60)}" aria-hidden="true" style="display: block; overflow: visible;">'
+            f'<ellipse cx="22" cy="15" rx="5" ry="15" transform="rotate(-12 22 15)" fill="{ZEKA}" {o}></ellipse>'
+            f'<ellipse cx="22" cy="16" rx="2.3" ry="11" transform="rotate(-12 22 16)" fill="{ROZE}" fill-opacity=".7"></ellipse>'
+            f'<ellipse cx="39" cy="15" rx="5" ry="15" transform="rotate(16 39 15)" fill="{ZEKA}" {o}></ellipse>'
+            f'<ellipse cx="39" cy="16" rx="2.3" ry="11" transform="rotate(16 39 16)" fill="{ROZE}" fill-opacity=".7"></ellipse>'
+            f'<ellipse cx="30.5" cy="40" rx="16.5" ry="14.5" fill="{ZEKA}" {o}></ellipse>'
+            f'<circle cx="24.5" cy="37.5" r="1.7" fill="#3B2A2A"></circle><circle cx="36.5" cy="37.5" r="1.7" fill="#3B2A2A"></circle>'
+            f'<circle cx="24" cy="36.9" r=".5" fill="#FFFFFF"></circle><circle cx="36" cy="36.9" r=".5" fill="#FFFFFF"></circle>'
+            f'<path d="M28.6 42.6 L32.4 42.6 L30.5 44.6 Z" fill="{ROZE}"></path>'
+            f'<path d="M30.5 44.6 V46.2 M30.5 46.2 Q28.6 47.6 27.2 46.6 M30.5 46.2 Q32.4 47.6 33.8 46.6" fill="none" stroke="{ZEKA_O}" stroke-width=".8" stroke-linecap="round"></path>'
+            f'<circle cx="20.5" cy="43.5" r="2.6" fill="{ROZE}" fill-opacity=".35"></circle><circle cx="40.5" cy="43.5" r="2.6" fill="{ROZE}" fill-opacity=".35"></circle>'
+            f'<ellipse cx="19" cy="55" rx="6.5" ry="3.6" fill="{ZEKA}" {o}></ellipse><ellipse cx="42" cy="55" rx="6.5" ry="3.6" fill="{ZEKA}" {o}></ellipse>'
+            f'<path d="M16.5 54.5 v2 M19 54 v2.4 M21.5 54.5 v2 M39.5 54.5 v2 M42 54 v2.4 M44.5 54.5 v2" stroke="{ZEKA_O}" stroke-width=".7" stroke-linecap="round"></path>'
+            '</svg>')
+
+
 def USKRS(g):
     def logo_trava(k):
         """Vlati trave levo i desno od loga; u desnom busenu je uglavljena pisanica.
@@ -126,8 +172,8 @@ def USKRS(g):
     def ukras(kljuc):
         if kljuc == 'hero-d':
             return (f'<div style="position: absolute; right: 2%; top: 12%;">{rozeta(620, CRVENA, .07, True)}</div>'
-                    '<div style="position: absolute; left: 87.5%; top: 70%; display: flex; align-items: flex-end;">'
-                    + pisanica(40, 'b', -14) + pisanica(54, 'a', 6, ' margin-left: -8px;') + pisanica(36, 'c', 16, ' margin-left: -6px;') + '</div>')
+                    '<div style="position: absolute; left: 86%; top: 69%; display: flex; align-items: flex-end;">'
+                    + zeka_sedi(74) + pisanica(40, 'b', 10, ' margin-left: -14px;') + '</div>')
         if kljuc == 'hero-m':
             # telefon: samo zvezda iza fotografije (par pisanica je već na kartici sa ponudom odmah ispod)
             return f'<div style="position: absolute; right: -90px; top: 31%;">{rozeta(360, CRVENA, .07, True)}</div>'
@@ -135,16 +181,22 @@ def USKRS(g):
         return f'<div style="position: absolute; left: -190px; bottom: -210px;">{rozeta(440, "#E9C98A", .35, True)}</div>'
 
     class Ugao:
-        """Par pisanica na gornjem desnom uglu kartice (umesto grančice)."""
+        """Gornji desni ugao kartice: par pisanica na ponudi i ceni, zeka na formi (treći poziv na stranici)."""
+        n = 0
         def format(self, t, r, w):
+            Ugao.n += 1
+            if Ugao.n % 3 == 0:
+                zw = round(w * .9)
+                return (f'<span aria-hidden="true" style="position: absolute; top: {-round(zw * 64 / 60) + 5}px; right: {r + 4}px;">'
+                        + zeka_sedi(zw) + '</span>')
             v = round(w * .5)
             return (f'<span aria-hidden="true" style="position: absolute; top: {t - 6}px; right: {r}px; display: flex; align-items: flex-end;">'
                     + pisanica(v, 'c', -12) + pisanica(round(v * 1.2), 'a', 8, ' margin-left: -4px;') + '</span>')
 
     def u_nizu(W, n, dub, gid, r=1.0):
-        """Tri pisanice u nizu na gornjoj ivici okvira (umesto lampica)."""
-        return ('<div style="display: flex; align-items: flex-end; gap: 4px; transform: translateY(-58%);">'
-                + pisanica(round(38 * r), 'c', -10) + pisanica(round(48 * r), 'a', 0) + pisanica(round(36 * r), 'b', 12) + '</div>')
+        """Zeka viri preko gornje ivice okvira, pored njega jedna pisanica (umesto lampica)."""
+        return ('<div style="display: flex; align-items: flex-end; gap: 6px; transform: translateY(calc(-100% + 5px));">'
+                + zeka_viri(round(66 * r)) + pisanica(round(34 * r), 'c', 12, ' margin-bottom: -4px;') + '</div>')
 
     AK = dict(g['AK'], naziv='Uskršnja akcija', vaziDo='2027-05-09')
     css = (g['CSS'] + '\n@keyframes fh-roz{to{transform:rotate(360deg)}}'

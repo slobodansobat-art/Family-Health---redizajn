@@ -8,8 +8,9 @@ Za kasniju fazu, nije na sajtu. Raspored i tekstovi isti kao na prodajnoj strani
 - Krem pozadine zaglavlja, heroja i dela „Zašto Family Health” umesto bledoljubičaste.
 - Logo: vlati trave levo i desno od loga, u desnom busenu uglavljena mala pisanica (nagib i položaj podesivi). Traži saglasnost direktora.
 - Traka: crvena oznaka sa osmokrakom zvezdom i friz „vučji zubi” ispod trake; isti friz na vrhu forme.
-- Heroj: jedva vidljiva osmokraka zvezda koja se polako okreće iza fotografije, tri pisanice pored nje.
-- Kartice ponude, cene i forme: oker okviri i par pisanica na uglu; „Zašto Family Health”: tri pisanice na ivici.
+- Heroj: jedva vidljiva osmokraka zvezda koja se polako okreće iza fotografije; pored fotografije sedi uskršnji zeka sa pisanicom.
+- Kartice ponude i cene: oker okviri i par pisanica na uglu; na kartici forme sedi zeka. „Zašto Family Health”: zeka viri preko ivice, pored njega pisanica.
+- Zeka je u istom stilu kao pisanice: toplo belo krzno, crvena mašnica, oker zvezdica.
 - Traka: „Uskršnja akcija”, važi do 9. maja 2027. (pravoslavni Uskrs 2. maja). Datum je primer.
 - Onkologija bez teme; uz „smanjeno kretanje” zvezde se ne okreću.
 
