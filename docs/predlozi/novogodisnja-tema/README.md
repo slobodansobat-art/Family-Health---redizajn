@@ -14,7 +14,8 @@ Kopije ta dva ekrana, onakve kakve su odobrene na kanvasu, su u ovom folderu.
   - zaglavlje je u temi 12 px više (desktop `padding-top: 30px`, mobilni `24px`) da kapica ne udara u traku sa akcijom
 - **Pahulje umesto mehurića** u heroju (bele i bledoljubičaste, polako padaju) i nekoliko jedva vidljivih u sekciji sa formom.
 - **Tanki zlatni okviri** (#D8B878, svetliji #E9D7AE na karticama razloga): ponuda u heroju, kartice razloga, kartica sa cenom, forma.
-- **Grančice imele** (listovi #1F7A6E/#17463F, bobice #B23A48) na ponudi u heroju, kartici sa cenom i formi.
+- **Grančice imele** (listovi #1F7A6E/#17463F, bobice #B23A48) na ponudi u heroju i kartici sa cenom.
+- **Poklončići** (ljubičasti sa zlatnom trakom, crveni sa tačkicama, krem sa crvenom trakom) pored fotografije u heroju i na uglu kartice sa formom.
 - **Tople lampice** na tankoj zlatnoj žici u gornjem desnom uglu sekcije „Zašto Family Health”, blago trepere.
 - U traci sa akcijom pahulja umesto zvezdice.
 - Odbačeno: zelena girlanda sa kuglicama („previše kič”).

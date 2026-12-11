@@ -878,6 +878,9 @@ def tema(html, naslov, ime, nagib):
     assert html.count("data-props='{\"$preview\"") == 1 and html.count('    return v;') == 1
     html = html.replace("data-props='{\"$preview\"", "data-props='{" + tema_props(ime, nagib) + "\"$preview\"")
     return html.replace('    return v;', tema_js(nagib))
+# Novogodišnja tema: poklončići (novagodina.py)
+from novagodina import NG
+globals().update(NG(globals()))
 open(os.path.join(out, 'PredlogNovaGodina.dc.html'), 'w').write(tema(desktop(), 'Predlog, novogodišnja tema', 'Kapica', -35))
 open(os.path.join(out, 'MobilePredlogNovaGodina.dc.html'), 'w').write(tema(mobile(), 'Predlog, novogodišnja tema', 'Kapica', -35))
 # Uskršnja tema "Pisanica": isti raspored, sopstveni ukrasi i boje (uskrs.py)
