@@ -2052,36 +2052,6 @@ collections:
                 label: Fusnota
                 required: false
                 widget: text
-          - name: pitanja
-            label: Pitanja
-            required: false
-            widget: object
-            collapsed: true
-            fields:
-              - name: naslov
-                label: Naslov
-                required: false
-                widget: string
-              - name: uvod
-                label: Uvod
-                required: false
-                widget: string
-              - name: stavke
-                label: Stavke
-                required: false
-                widget: list
-                label_singular: stavku
-                collapsed: true
-                summary: "{{fields.pitanje}}"
-                fields:
-                  - name: pitanje
-                    label: Pitanje
-                    required: false
-                    widget: string
-                  - name: odgovor
-                    label: Odgovor
-                    required: false
-                    widget: text
           - name: citajte
             label: Pročitajte više (članci sa bloga)
             required: false
@@ -2113,6 +2083,36 @@ collections:
                     required: false
                     widget: text
                     hint: Deo adrese posle /blog/, npr. toticyte-i-cuvanje-maticnih-celija. Naslov, kategorija i slika se uzimaju iz članka.
+          - name: pitanja
+            label: Pitanja
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: uvod
+                label: Uvod
+                required: false
+                widget: string
+              - name: stavke
+                label: Stavke
+                required: false
+                widget: list
+                label_singular: stavku
+                collapsed: true
+                summary: "{{fields.pitanje}}"
+                fields:
+                  - name: pitanje
+                    label: Pitanje
+                    required: false
+                    widget: string
+                  - name: odgovor
+                    label: Odgovor
+                    required: false
+                    widget: text
           - name: forma
             label: Forma
             required: false

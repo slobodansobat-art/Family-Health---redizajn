@@ -283,15 +283,15 @@ def citajte(mob):
             kartice.append(f'''<li><a href="{cilj}" class="fh-kartica" style="display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid #E6E0EE; border-radius: 24px; background: #FFFFFF; text-decoration: none;"><span style="display: block; aspect-ratio: 16 / 10; background: #F5F1FA;"><img src="{c['slika']}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover;"></span><span style="display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; flex: 1;"><span style="font-size: 13px; font-weight: 600; color: #7A4FA3;">{meta}</span><span style="{SERIF} font-size: 22px; line-height: 1.2; color: #2F1544; flex: 1;">{e(c['naslov'])}</span><span style="display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 15px; font-weight: 600; color: #662D91;">{e(CIT['dalje'])}{STRELICA(16)}</span></span></a></li>''')
     if mob:
         return f'''
-  <section aria-labelledby="mlp-citajte" style="padding: 0 16px 40px;">
+  <section aria-labelledby="mlp-citajte" style="padding: 40px 16px 0;">
     <h2 id="mlp-citajte" style="margin: 0; {SERIF} font-weight: 400; font-size: 28px; line-height: 1.1; color: #2F1544;">{e(CIT['naslov'])}</h2>
     <p style="margin: 6px 0 16px; font-size: 15px; color: #4B5363;">{e(CIT['uvod'])}</p>
     <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px;">{''.join(kartice)}</ul>
   </section>
 '''
     return f'''
-  <!-- 7a. Pročitajte više: članci sa bloga -->
-  <section aria-labelledby="lp-citajte" style="max-width: 1240px; margin: 0 auto; padding: 0 24px 96px;">
+  <!-- 6a. Pročitajte više: članci sa bloga -->
+  <section aria-labelledby="lp-citajte" style="max-width: 1240px; margin: 0 auto; padding: 0 24px 40px;">
     <h2 id="lp-citajte" style="margin: 0; {SERIF} font-weight: 400; font-size: 36px; line-height: 1.1; color: #2F1544;">{e(CIT['naslov'])}</h2>
     <p style="margin: 6px 0 28px; color: #4B5363;">{e(CIT['uvod'])}</p>
     <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px;">{''.join(kartice)}</ul>
@@ -558,6 +558,7 @@ def desktop():
     </div>
   </section>
 
+{citajte(False)}
   <!-- 7. Najčešća pitanja -->
   <section aria-labelledby="lp-faq" style="max-width: 1240px; margin: 0 auto; padding: 40px 24px 100px; display: flex; gap: 72px; align-items: flex-start;">
     <div style="flex: 0.7 1 0; min-width: 0;">
@@ -568,7 +569,7 @@ def desktop():
 {faq_items(False)}
     </div>
   </section>
-{citajte(False)}
+
   <!-- 8. Završni poziv i forma -->
   <section id="forma" aria-labelledby="lp-forma" style="background: #662D91; color: #FFFFFF; position: relative; overflow: hidden;">
     <svg viewBox="0 0 400 400" aria-hidden="true" style="position: absolute; right: -120px; bottom: -160px; width: 520px; height: 520px;"><path d="M310 60c50 40 70 120 40 190s-120 110-190 90S40 260 50 180 120 40 190 30s70-10 120 30z" fill="#743AA0"></path></svg>{('<div aria-hidden="true" style="position: absolute; left: 0; top: 0; bottom: 0; width: 45%; overflow: hidden; opacity: .55;">' + sneg(SNEG_F) + '</div>') if TEMA else ''}
@@ -717,6 +718,7 @@ def mobile():
     </div>
   </section>
 
+{citajte(True)}
   <section aria-labelledby="mlp-faq" style="padding: 40px 16px 40px;">
     <h2 id="mlp-faq" style="margin: 0 0 6px; {SERIF} font-weight: 400; font-size: 30px; line-height: 1.1; color: #2F1544;">{e(Q['naslov'])}</h2>
     <p style="margin: 0 0 14px; font-size: 15px; color: #4B5363;">{e(Q['uvod'])} <a href="tel:{K['telefonLink']}">{e(K['telefon'])}</a></p>
@@ -724,7 +726,7 @@ def mobile():
 {faq_items(True)}
     </div>
   </section>
-{citajte(True)}
+
   <section id="forma" aria-labelledby="mlp-forma" style="background: #662D91; color: #FFFFFF; padding: 32px 16px 34px; position: relative; overflow: hidden;">{('<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; opacity: .45;">' + sneg(SNEG_F) + '</div>') if TEMA else ''}
     <h2 id="mlp-forma" style="margin: 0; {SERIF} font-weight: 400; font-style: italic; font-size: 32px; line-height: 1.1;">{e(F['naslov'])} <span style="color: #DCCDEB;">{e(F['podnaslov'])}</span></h2>
     <p style="margin: 10px 0 0; color: #EBDDF5; font-size: 15px;">{e(F['tekst'])}</p>

@@ -238,7 +238,7 @@
 .lp-pitanja__lista { flex: 1.3 1 0; min-width: 0; }
 
 /* --- PROČITAJTE VIŠE (kartice članaka sa bloga) ---------------------------- */
-.lp-citajte { padding-top: 0; padding-bottom: 96px; }
+.lp-citajte { padding-top: 0; padding-bottom: 40px; }
 .lp-citajte__vrh { margin-bottom: 28px; }
 .lp-citajte__naslov { font-size: 36px; color: var(--ljubicasta-800); }
 .lp-citajte__uvod { color: var(--tekst-blag); margin-top: 6px; }
@@ -460,7 +460,7 @@
   .lp-pitanja__levo p { font-size: 15px; }
   .lp-pitanja__naslov { font-size: 30px; }
 
-  .lp-citajte { padding-bottom: 40px; }
+  .lp-citajte { padding-top: 40px; padding-bottom: 0; }
   .lp-citajte__vrh { margin-bottom: 16px; }
   .lp-citajte__naslov { font-size: 28px; }
   .lp-citajte__uvod { font-size: 15px; }

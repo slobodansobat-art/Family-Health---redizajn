@@ -164,6 +164,22 @@
     "dugme": "Razgovarajte sa našim timom",
     "fusnota": "* Uslovi ponude i plaćanja na rate: [potvrditi]. Set za prikupljanje (120 €) i državna taksa za iznošenje uzorka: [potvrditi da li su uključeni u ponudu]."
   },
+  "citajte": {
+    "naslov": "Pročitajte više",
+    "uvod": "Tekstovi sa našeg bloga koji pomažu da odluku donesete mirno.",
+    "dalje": "Pročitajte",
+    "stavke": [
+      {
+        "clanak": "kako-sam-spasila-zivot-svom-bratu-prica-prvog-donora-maticnih-celija-cija-transplantacija-je-promenila-istoriju-medicine"
+      },
+      {
+        "clanak": "toticyte-i-cuvanje-maticnih-celija"
+      },
+      {
+        "clanak": "odlaganje-presecanja-pupcanika"
+      }
+    ]
+  },
   "pitanja": {
     "naslov": "Najčešća pitanja",
     "uvod": "Niste našli odgovor? Pozovite nas.",
@@ -199,22 +215,6 @@
       {
         "pitanje": "Da li se uzorak može koristiti za drugog člana porodice?",
         "odgovor": "U određenim slučajevima može, uz medicinsku procenu i proveru kompatibilnosti."
-      }
-    ]
-  },
-  "citajte": {
-    "naslov": "Pročitajte više",
-    "uvod": "Tekstovi sa našeg bloga koji pomažu da odluku donesete mirno.",
-    "dalje": "Pročitajte",
-    "stavke": [
-      {
-        "clanak": "kako-sam-spasila-zivot-svom-bratu-prica-prvog-donora-maticnih-celija-cija-transplantacija-je-promenila-istoriju-medicine"
-      },
-      {
-        "clanak": "toticyte-i-cuvanje-maticnih-celija"
-      },
-      {
-        "clanak": "odlaganje-presecanja-pupcanika"
       }
     ]
   },
