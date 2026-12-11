@@ -6,7 +6,7 @@ Za kasniju fazu, nije na sajtu. Raspored i tekstovi isti kao na prodajnoj strani
   (vučji zubi, osmokraka zvezda, rombovi, tačkice, talas).
 - Paleta: narodna crvena, oker i krem uz ljubičastu sajta, koja ostaje glavna.
 - Krem pozadine zaglavlja, heroja i dela „Zašto Family Health” umesto bledoljubičaste.
-- Logo: mala oslikana pisanica (nagib i položaj podesivi na kanvasu). Traži saglasnost direktora.
+- Logo: vlati trave levo i desno od loga, u desnom busenu uglavljena mala pisanica (nagib i položaj podesivi). Traži saglasnost direktora.
 - Traka: crvena oznaka sa osmokrakom zvezdom i friz „vučji zubi” ispod trake; isti friz na vrhu forme.
 - Heroj: jedva vidljiva osmokraka zvezda koja se polako okreće iza fotografije, tri pisanice pored nje.
 - Kartice ponude, cene i forme: oker okviri i par pisanica na uglu; „Zašto Family Health”: tri pisanice na ivici.

@@ -90,15 +90,32 @@ def friz(h, boja_zub, boja_tacka, pozadina='transparent', gid=None):
 
 
 def USKRS(g):
-    def logo_jaje():
-        # isto mesto kao kapica; jaje je uže i više, pa je malo pomereno
-        return ('<span aria-hidden="true" style="position: absolute; left: {l}px; top: {t}px; width: {w}px; transform: {{{{kapaT}}}}; transform-origin: 50% 80%;">'
-                + pisanica(24, 'a').replace('width="24" height="31"', 'width="100%" height="auto"').replace('{', '{{').replace('}', '}}')
-                + '</span>')
+    def logo_trava(k):
+        """Vlati trave levo i desno od loga; u desnom busenu je uglavljena pisanica.
+        k = 1 na desktopu, 0,75 na telefonu. Pisanica i dalje sluša klizače (Tweaks -> Pisanica)."""
+        def busen(blades, sirina, visina):
+            out = []
+            for x, h, nag, deb, boja in blades:
+                y0 = visina
+                out.append(f'<path d="M{x - deb:.1f} {y0} Q{x - deb * .3 + nag * .4:.1f} {y0 - h * .55:.1f} {x + nag:.1f} {y0 - h:.1f} '
+                           f'Q{x + deb * .5 + nag * .35:.1f} {y0 - h * .5:.1f} {x + deb:.1f} {y0} Z" fill="{boja}"></path>')
+            return (f'<svg viewBox="0 0 {sirina} {visina}" width="{round(sirina * k)}" height="{round(visina * k)}" aria-hidden="true" style="display: block; overflow: visible;">'
+                    + ''.join(out) + '</svg>')
+        T1, T2, T3 = '#5E8C43', '#7FA65A', '#A6C47C'
+        levo = busen([(6, 15, -5, 2.2, T2), (11, 22, -7, 2.4, T1), (15, 17, 1, 2.2, T3), (19, 25, 4, 2.4, T1), (24, 16, 7, 2.2, T2), (28, 11, 6, 2, T3)], 32, 26)
+        iza = busen([(4, 16, -4, 2.2, T1), (9, 22, -3, 2.4, T2), (27, 24, 4, 2.4, T1), (32, 17, 6, 2.2, T3), (36, 12, 7, 2, T2)], 40, 26)
+        ispred = busen([(6, 11, 3, 2.2, T3), (12, 15, -2, 2.4, T2), (17, 12, 3, 2.2, T1), (22, 16, -1, 2.4, T3), (27, 13, 5, 2.4, T2), (32, 9, -3, 2, T1)], 40, 26)
+        jaje = pisanica(round(19 * k), 'a')
+        vrh = round(8 * k)
+        return (f'<span aria-hidden="true" style="position: absolute; left: {-27 if k == 1 else -15}px; top: {vrh}px; pointer-events: none;">{levo}</span>'
+                f'<span aria-hidden="true" style="position: absolute; left: calc(100% - {round(5 * k)}px); top: {vrh}px; width: {round(40 * k)}px; height: {round(26 * k)}px; pointer-events: none;">'
+                f'<span style="position: absolute; left: 0; top: 0;">{iza}</span>'
+                f'<span style="position: absolute; left: {round(11 * k)}px; top: {round(-1 * k)}px; transform: {{{{kapaT}}}}; transform-origin: 50% 90%;">{jaje}</span>'
+                f'<span style="position: absolute; left: 0; top: 0;">{ispred}</span></span>')
 
     class Logo:
         def format(self, l, t, w):
-            return logo_jaje().format(l=l + 6, t=t - 2, w=round(w * .66))
+            return logo_trava(1.0 if w >= 30 else .75)
 
     def ikonica(size, color, sw=2):
         # osmokraka zvezda za oznaku u traci (bela, na crvenoj oznaci)
