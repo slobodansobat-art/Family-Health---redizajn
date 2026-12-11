@@ -893,6 +893,6 @@ open(os.path.join(out, 'MobilePredlogUskrs.dc.html'), 'w').write(POSLE(tema(mobi
 from osmimart import OSMI
 for k, v in OSMI(g).items():
     g[k] = v
-open(os.path.join(out, 'PredlogOsmiMart.dc.html'), 'w').write(POSLE(tema(desktop(), 'Predlog, tema za 8. mart', 'Lala', 0), False))
-open(os.path.join(out, 'MobilePredlogOsmiMart.dc.html'), 'w').write(POSLE(tema(mobile(), 'Predlog, tema za 8. mart', 'Lala', 0), True))
+open(os.path.join(out, 'PredlogOsmiMart.dc.html'), 'w').write(POSLE(tema(desktop(), 'Predlog, tema za 8. mart', 'Ruža', 0), False))
+open(os.path.join(out, 'MobilePredlogOsmiMart.dc.html'), 'w').write(POSLE(tema(mobile(), 'Predlog, tema za 8. mart', 'Ruža', 0), True))
 print('ok')
