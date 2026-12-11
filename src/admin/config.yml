@@ -1846,6 +1846,51 @@ collections:
                     label: Istaknuto
                     required: false
                     widget: boolean
+          - name: prica
+            label: Priča (prva transplantacija, link ka blogu)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: oznaka
+                label: Oznaka
+                required: false
+                widget: string
+              - name: godina
+                label: Godina
+                required: false
+                widget: string
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: citat
+                label: Citat
+                required: false
+                widget: text
+              - name: autor
+                label: Autor
+                required: false
+                widget: string
+              - name: link
+                label: Link
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: text
+                hint: Članak se otvara u novoj kartici, da posetilac ne izgubi prodajnu stranicu.
           - name: proces
             label: Proces
             required: false
@@ -2037,6 +2082,37 @@ collections:
                     label: Odgovor
                     required: false
                     widget: text
+          - name: citajte
+            label: Pročitajte više (članci sa bloga)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: uvod
+                label: Uvod
+                required: false
+                widget: string
+              - name: dalje
+                label: Tekst linka na kartici
+                required: false
+                widget: string
+              - name: stavke
+                label: Članci
+                required: false
+                widget: list
+                label_singular: stavku
+                collapsed: true
+                summary: "{{fields.clanak}}"
+                fields:
+                  - name: clanak
+                    label: Adresa članka
+                    required: false
+                    widget: text
+                    hint: Deo adrese posle /blog/, npr. toticyte-i-cuvanje-maticnih-celija. Naslov, kategorija i slika se uzimaju iz članka.
           - name: forma
             label: Forma
             required: false

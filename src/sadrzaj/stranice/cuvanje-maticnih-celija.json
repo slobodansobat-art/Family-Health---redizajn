@@ -62,6 +62,18 @@
       }
     ]
   },
+  "prica": {
+    "oznaka": "Priča koja je promenila medicinu",
+    "godina": "1988.",
+    "naslov": "Prva transplantacija matičnih ćelija iz pupčanika spasila je život jednom dečaku.",
+    "tekst": "Metju Ferou je kao dečak bolovao od teške bolesti krvi. U Parizu, oktobra 1988. godine, lečen je matičnim ćelijama iz pupčane vrpce svoje mlađe sestre Doroti, sačuvanim na njenom rođenju. Bila je to prva takva transplantacija u istoriji, a Metju je danas odrastao čovek sa svojom porodicom.",
+    "citat": "To što sam donor matičnih ćelija iz pupčane vrpce mom bratu, sastavni je deo mog identiteta.",
+    "autor": "Doroti, sestra i prvi donor matičnih ćelija iz pupčanika",
+    "link": {
+      "tekst": "Pročitajte celu priču",
+      "link": "/blog/kako-sam-spasila-zivot-svom-bratu-prica-prvog-donora-maticnih-celija-cija-transplantacija-je-promenila-istoriju-medicine/"
+    }
+  },
   "proces": {
     "naslov": "Kako izgleda proces čuvanja",
     "uvod": "Pet koraka, od prvog razgovora do dugoročnog čuvanja. Vi treba samo da ponesete set u porodilište.",
@@ -161,6 +173,10 @@
         "odgovor": "Da. Prikupljanje je moguće i kod prirodnog porođaja i kod carskog reza."
       },
       {
+        "pitanje": "Da li je prikupljanje moguće uz odloženo presecanje pupčanika?",
+        "odgovor": "Da, ali odloženo presecanje smanjuje količinu krvi koja ostaje za uzorak. TotiCyte obrada omogućava obradu i manjih uzoraka, a o tome se dogovarate sa lekarom pre porođaja. [potvrditi sa medicinskim timom] [Više o odloženom presecanju](/blog/odlaganje-presecanja-pupcanika/)"
+      },
+      {
         "pitanje": "Da li je prikupljanje bolno za mamu ili bebu?",
         "odgovor": "Ne. Krv se prikuplja iz pupčane vrpce posle njenog presecanja, a ne direktno sa bebe. Postupak ne ometa porođaj. [tekst odobriti sa medicinskim timom]"
       },
@@ -183,6 +199,22 @@
       {
         "pitanje": "Da li se uzorak može koristiti za drugog člana porodice?",
         "odgovor": "U određenim slučajevima može, uz medicinsku procenu i proveru kompatibilnosti."
+      }
+    ]
+  },
+  "citajte": {
+    "naslov": "Pročitajte više",
+    "uvod": "Tekstovi sa našeg bloga koji pomažu da odluku donesete mirno.",
+    "dalje": "Pročitajte",
+    "stavke": [
+      {
+        "clanak": "kako-sam-spasila-zivot-svom-bratu-prica-prvog-donora-maticnih-celija-cija-transplantacija-je-promenila-istoriju-medicine"
+      },
+      {
+        "clanak": "toticyte-i-cuvanje-maticnih-celija"
+      },
+      {
+        "clanak": "odlaganje-presecanja-pupcanika"
       }
     ]
   },

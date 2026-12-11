@@ -1,0 +1,33 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · "Pročitajte više": kartice članaka sa bloga
+    U CMS-u se bira članak po adresi (slug, npr. "toticyte-i-cuvanje-maticnih-celija");
+    naslov, kategorija i slika se uzimaju iz samog članka. Članak koji ne postoji se preskače.
+    Linkovi se otvaraju u novoj kartici. Sadržaj: stranice.cuvanjeMaticnihCelija.citajte · Stil: .lp-citajte -#}
+{%- set d = stranice.cuvanjeMaticnihCelija.citajte -%}
+{%- set clanci = [] -%}
+{%- for s in (d.stavke if d else []) -%}
+  {%- for c in collections.blog -%}
+    {%- if c.url and c.fileSlug == s.clanak %}{% set _x = clanci.push(c) %}{% endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- if clanci.length %}
+<section class="kontejner lp-citajte" aria-labelledby="lp-citajte-naslov">
+  <div class="lp-citajte__vrh">
+    <h2 id="lp-citajte-naslov" class="lp-citajte__naslov">{{ d.naslov }}</h2>
+    {%- if d.uvod %}<p class="lp-citajte__uvod">{{ d.uvod }}</p>{% endif %}
+  </div>
+  <ul class="lp-citajte__lista">
+    {%- for c in clanci %}
+    <li>
+      <a href="{{ c.url }}" class="lp-clanak" target="_blank" rel="noopener">
+        <span class="lp-clanak__foto">{% if c.data.slika %}<img src="{{ c.data.slika }}" alt="" loading="lazy" decoding="async">{% endif %}</span>
+        <span class="lp-clanak__telo">
+          <span class="lp-clanak__kategorija">{{ c.data.kategorija }}{% if c.data.vremeCitanja %} · {{ c.data.vremeCitanja }}{% endif %}</span>
+          <span class="lp-clanak__naslov">{{ c.data.naslov }}</span>
+          <span class="lp-clanak__dalje">{{ d.dalje }}<span class="sr-only"> (otvara se u novoj kartici)</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></span>
+        </span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}

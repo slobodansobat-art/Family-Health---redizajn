@@ -82,6 +82,12 @@ const POSEBNO = {
   "stranice/cuvanje-maticnih-celija/akcija/ukljuceno": { label: "Prikaži akciju", hint: "Isključeno: nema trake na vrhu, a ponuda se zove kao u polju Uvodni deo → Ponuda → Oznaka." },
   "stranice/cuvanje-maticnih-celija/akcija/naziv": { hint: "Npr. Novogodišnja akcija, Januarska akcija. Prikazuje se u traci, u heroju i na kartici sa cenom." },
   "stranice/cuvanje-maticnih-celija/akcija/vaziDo": { label: "Važi do", hint: "Poslednji dan akcije. Traka sama računa koliko je dana ostalo. Prazno = bez datuma." },
+  "stranice/cuvanje-maticnih-celija/prica": { label: "Priča (prva transplantacija, link ka blogu)" },
+  "stranice/cuvanje-maticnih-celija/prica/link": { hint: "Članak se otvara u novoj kartici, da posetilac ne izgubi prodajnu stranicu." },
+  "stranice/cuvanje-maticnih-celija/citajte": { label: "Pročitajte više (članci sa bloga)" },
+  "stranice/cuvanje-maticnih-celija/citajte/dalje": { label: "Tekst linka na kartici" },
+  "stranice/cuvanje-maticnih-celija/citajte/stavke": { label: "Članci" },
+  "stranice/cuvanje-maticnih-celija/citajte/stavke/clanak": { label: "Adresa članka", hint: "Deo adrese posle /blog/, npr. toticyte-i-cuvanje-maticnih-celija. Naslov, kategorija i slika se uzimaju iz članka." },
 };
 
 function oznaka(kljuc) {

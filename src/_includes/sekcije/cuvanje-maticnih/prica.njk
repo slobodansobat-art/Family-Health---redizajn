@@ -1,0 +1,27 @@
+{#- PRODAJNA · MATIČNE ĆELIJE · priča o prvoj transplantaciji (1988) + link ka članku na blogu
+    Tekst je kratak sažetak članka; ceo članak se otvara u novoj kartici, da posetilac iz oglasa ne izgubi stranicu.
+    Sadržaj: stranice.cuvanjeMaticnihCelija.prica · Stil: .lp-prica -#}
+{%- set d = stranice.cuvanjeMaticnihCelija.prica -%}
+{%- if d %}
+<section class="kontejner lp-prica-omot" aria-labelledby="lp-prica-naslov">
+  <div class="lp-prica">
+    <div class="lp-prica__levo">
+      <span class="lp-prica__oznaka">{{ d.oznaka }}</span>
+      <span class="lp-prica__godina" aria-hidden="true">{{ d.godina }}</span>
+    </div>
+    <div class="lp-prica__desno">
+      <h2 id="lp-prica-naslov" class="lp-prica__naslov">{{ d.naslov }}</h2>
+      <p class="lp-prica__tekst">{{ d.tekst }}</p>
+      {%- if d.citat %}
+      <figure class="lp-prica__citat">
+        <blockquote><p>„{{ d.citat }}“</p></blockquote>
+        <figcaption>{{ d.autor }}</figcaption>
+      </figure>
+      {%- endif %}
+      {%- if d.link and d.link.link %}
+      <a href="{{ d.link.link }}" class="lp-prica__link" target="_blank" rel="noopener">{{ d.link.tekst }}<span class="sr-only"> (otvara se u novoj kartici)</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg></a>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+{%- endif %}

@@ -1,8 +1,9 @@
 ---
 # Prodajna stranica za kampanje (Meta oglasi): čuvanje matičnih ćelija.
-# Brif: marketing (Ana). Samostalna stranica: bez menija i linkova ka ostatku
-# sajta, skrivena od pretraživača i nije u mapi sajta. Postojeća stranica
-# /maticne-celije/ ostaje kao opširna, edukativna.
+# Brif: marketing (Ana). Samostalna stranica: bez menija; logo vodi na početnu,
+# a priča i kartice članaka na blog (nova kartica). Skrivena od pretraživača
+# i nije u mapi sajta. Postojeća stranica /maticne-celije/ ostaje kao opširna,
+# edukativna.
 # Sadržaj: src/sadrzaj/stranice/cuvanje-maticnih-celija.json
 # Sekcije: sekcije/cuvanje-maticnih/ · Stil: css/stranice/prodajna.css
 # Forma "maticne-celije-prodajna" vodi na /cuvanje-maticnih-celija/hvala/
@@ -18,10 +19,12 @@ skripte: ["stranice/prodajna.js"]
 <div class="mc lp">
 {% include "sekcije/cuvanje-maticnih/hero.njk" %}
 {% include "sekcije/cuvanje-maticnih/prilika.njk" %}
+{% include "sekcije/cuvanje-maticnih/prica.njk" %}
 {% include "sekcije/cuvanje-maticnih/proces.njk" %}
 {% include "sekcije/cuvanje-maticnih/razlozi.njk" %}
 {% include "sekcije/cuvanje-maticnih/uslovi.njk" %}
 {% include "sekcije/cuvanje-maticnih/cena.njk" %}
 {% include "sekcije/cuvanje-maticnih/pitanja.njk" %}
+{% include "sekcije/cuvanje-maticnih/citajte.njk" %}
 {% include "sekcije/cuvanje-maticnih/forma.njk" %}
 </div>

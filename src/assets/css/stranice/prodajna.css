@@ -130,6 +130,28 @@
 .lp-faza--istaknuta ~ .lp-faza { opacity: .6; }
 .lp-faza--istaknuta ~ .lp-faza .lp-faza__tacka { border: 0; background: var(--linija); }
 
+/* --- PRIČA (prva transplantacija 1988, link ka blogu) ---------------------- */
+.lp-prica-omot { padding-top: 56px; padding-bottom: 8px; }
+.lp-prica {
+  display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); column-gap: 72px; align-items: center;
+  border-top: 1px solid var(--linija); border-bottom: 1px solid var(--linija); padding-block: 56px;
+}
+.lp-prica__levo { display: flex; flex-direction: column; gap: 6px; }
+.lp-prica__oznaka { font-size: 13px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: var(--lp-podnaslov); }
+.lp-prica__godina { font-family: var(--font-naslov); font-style: italic; font-size: 168px; line-height: .9; color: var(--ljubicasta-200); letter-spacing: -4px; }
+.lp-prica__desno { display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
+.lp-prica__naslov { font-size: 32px; line-height: 1.15; color: var(--ljubicasta-800); }
+.lp-prica__tekst { color: var(--tekst-blag); }
+.lp-prica__citat { margin: 6px 0 0; padding-left: 20px; border-left: 3px solid var(--ljubicasta-300); }
+.lp-prica__citat blockquote { margin: 0; }
+.lp-prica__citat p { font-family: var(--font-naslov); font-style: italic; font-size: 22px; line-height: 1.35; color: var(--ljubicasta-650); }
+.lp-prica__citat figcaption { margin-top: 6px; font-size: 14px; color: var(--tekst-blag); }
+.lp-prica__link, .lp-clanak__dalje { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ljubicasta-600); }
+.lp-prica__link { align-self: flex-start; margin-top: 6px; text-decoration: none; }
+.lp-prica__link:hover { color: var(--ljubicasta-800); text-decoration: underline; }
+.lp-prica__link svg, .lp-clanak__dalje svg { transition: transform .2s ease; }
+.lp-prica__link:hover svg, .lp-clanak:hover .lp-clanak__dalje svg { transform: translate(2px, -2px); }
+
 /* --- PROCES (5 koraka) ----------------------------------------------------- */
 .lp-proces {
   padding-top: 72px; padding-bottom: 30px;
@@ -214,6 +236,24 @@
 .lp-pitanja__levo { flex: .7 1 0; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .lp-pitanja__naslov { font-size: 40px; color: var(--ljubicasta-800); }
 .lp-pitanja__lista { flex: 1.3 1 0; min-width: 0; }
+
+/* --- PROČITAJTE VIŠE (kartice članaka sa bloga) ---------------------------- */
+.lp-citajte { padding-top: 0; padding-bottom: 96px; }
+.lp-citajte__vrh { margin-bottom: 28px; }
+.lp-citajte__naslov { font-size: 36px; color: var(--ljubicasta-800); }
+.lp-citajte__uvod { color: var(--tekst-blag); margin-top: 6px; }
+.lp-citajte__lista { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.lp-clanak {
+  display: flex; flex-direction: column; height: 100%; overflow: hidden; text-decoration: none;
+  background: var(--bela); border: 1px solid var(--linija); border-radius: 24px; transition: box-shadow .25s ease, transform .25s ease;
+}
+.lp-clanak:hover { box-shadow: var(--lp-senka); transform: translateY(-3px); }
+.lp-clanak__foto { display: block; aspect-ratio: 16 / 10; background: var(--ljubicasta-50); }
+.lp-clanak__foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lp-clanak__telo { display: flex; flex-direction: column; gap: 8px; padding: 20px 22px 22px; flex: 1; }
+.lp-clanak__kategorija { font-size: 13px; font-weight: 600; color: var(--lp-podnaslov); }
+.lp-clanak__naslov { font-family: var(--font-naslov); font-size: 22px; line-height: 1.2; color: var(--ljubicasta-800); flex: 1; }
+.lp-clanak__dalje { font-size: 15px; margin-top: 4px; }
 
 /* --- FORMA (završni poziv) -------------------------------------------------- */
 .lp-forma { position: relative; overflow: hidden; background: var(--ljubicasta-600); color: var(--bela); }
@@ -334,6 +374,18 @@
   .lp-faza__opis { font-size: 13px; }
   .lp-faza--istaknuta .lp-faza__naziv { font-size: 20px; }
 
+  .lp-prica-omot { padding-top: 30px; padding-bottom: 0; }
+  .lp-prica { display: block; padding-block: 28px; }
+  .lp-prica__levo { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+  .lp-prica__oznaka { font-size: 11.5px; max-width: 180px; }
+  .lp-prica__godina { font-size: 64px; letter-spacing: -2px; }
+  .lp-prica__desno { gap: 10px; }
+  .lp-prica__naslov { font-size: 24px; }
+  .lp-prica__tekst { font-size: 15px; }
+  .lp-prica__citat { padding-left: 14px; }
+  .lp-prica__citat p { font-size: 19px; }
+  .lp-prica__citat figcaption { font-size: 13px; }
+
   .lp-proces { display: flex; flex-direction: column; padding-top: 40px; padding-bottom: 0; }
   .lp-proces__levo { display: contents; }
   .lp-proces__naslov { font-size: 32px; margin-bottom: 8px; }
@@ -407,6 +459,19 @@
   .lp-pitanja__levo { gap: 6px; margin-bottom: 14px; }
   .lp-pitanja__levo p { font-size: 15px; }
   .lp-pitanja__naslov { font-size: 30px; }
+
+  .lp-citajte { padding-bottom: 40px; }
+  .lp-citajte__vrh { margin-bottom: 16px; }
+  .lp-citajte__naslov { font-size: 28px; }
+  .lp-citajte__uvod { font-size: 15px; }
+  .lp-citajte__lista { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .lp-clanak { flex-direction: row; border-radius: 18px; }
+  .lp-clanak:hover { transform: none; }
+  .lp-clanak__foto { flex: 0 0 104px; aspect-ratio: auto; }
+  .lp-clanak__telo { padding: 14px 16px; gap: 4px; }
+  .lp-clanak__kategorija { font-size: 12px; }
+  .lp-clanak__naslov { font-size: 18px; }
+  .lp-clanak__dalje { font-size: 14px; }
 
   .lp-forma .mc-kontakt__mrlja { display: none; }
   .lp-forma__mreza { display: block; padding-block: 32px 34px; }
