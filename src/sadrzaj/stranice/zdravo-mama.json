@@ -6,7 +6,7 @@
   },
   "hero": {
     "putanja": { "roditeljTekst": "Trudnoća i beba", "roditeljLink": "/trudnoca-i-beba/", "trenutna": "Zdravo mama" },
-    "logoSlika": "/assets/slike/zdravo-mama-logo.webp",
+    "logoSlika": "/assets/slike/zdravo-mama-logo.svg",
     "logoSlikaOpis": "Logo škole Zdravo mama",
     "oznaka": "Škola za trudnice",
     "oznakaTekst": "Program Family Health, u saradnji sa Euromedikom",

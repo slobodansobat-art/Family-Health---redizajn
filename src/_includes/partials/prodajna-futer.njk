@@ -5,12 +5,12 @@
     sadržaj stranice ima "mobilniTraka" { pozovi, dugme }.
     Podaci: podesavanja.kontakt, podesavanja.pravno · Izgled: css/stranice/prodajna.css
     ========================================================================== -#}
-{%- from "makroi/osnovni.njk" import telefonIkonica -%}
+{%- from "makroi/osnovni.njk" import telefonIkonica, logoZnak -%}
 {%- set k = podesavanja.kontakt -%}
 {%- set traka = stranice[kljuc | camel].mobilniTraka if kljuc else null -%}
 <footer class="lp-futer povrsina-tamna">
   <div class="kontejner lp-futer__gore">
-    <span class="lp-futer__logo">{{ podesavanja.sajt.naziv }}</span>
+    <div>{{ logoZnak("lp-futer__logo") }}<span class="sr-only">{{ podesavanja.sajt.naziv }}</span></div>
     <address class="lp-futer__adresa">
       <span>{{ k.adresa }}, {{ k.mesto }} · {{ k.radnoVreme }}</span>
       <span><a href="tel:{{ k.telefonLink }}">{{ k.telefon }}</a> · <a href="tel:{{ k.mobilniLink }}">{{ k.mobilni }}</a> · <a href="mailto:{{ k.email }}">{{ k.email }}</a></span>

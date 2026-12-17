@@ -272,11 +272,12 @@
 .lp-forma__ispod { text-align: center; font-size: 14px; color: var(--tekst-blag); }
 
 /* --- FUTER I TRAKA ----------------------------------------------------------- */
+.lp-zaglavlje .logo__slogan { display: none; }
 .lp-futer { background: var(--ljubicasta-800); color: var(--tekst-na-tamnom); font-size: 14px; }
 .lp-futer a { color: var(--bela); text-decoration: none; }
 .lp-futer a:hover { text-decoration: underline; }
 .lp-futer__gore { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 32px; padding-block: 32px; }
-.lp-futer__logo { font-family: var(--font-logo); font-weight: 500; font-size: 30px; line-height: .8; color: var(--bela); }
+.lp-futer__logo { --lw: 150px; color: var(--bela); --z-luk: var(--ljubicasta-300); }
 .lp-futer__adresa { font-style: normal; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
 .lp-futer__dno { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 16px 26px; border-top: 1px solid var(--ljubicasta-700); font-size: 13px; }
 .lp-futer__dno a { color: var(--tekst-na-tamnom); text-decoration: underline; }
@@ -327,8 +328,8 @@
   .lp-akcija__tekst { flex-basis: 100%; }
   .lp-akcija__link { display: none; }
   .lp-zaglavlje__unutra { padding-block: 14px; }
-  .lp-zaglavlje .logo__tekst { font-size: 30px; }
-  .lp-zaglavlje .logo__luk { width: 126px; height: 12px; }
+  .lp-zaglavlje .logo { --lw: 128px; }
+  .lp-zaglavlje .logo__slogan { display: none; }
   .lp-zaglavlje__pitanje, .lp-zaglavlje__dugme { display: none; }
   .lp-zaglavlje__telefon {
     height: 44px; padding: 0 16px; border-radius: 999px; background: var(--bela); border: 1px solid var(--ljubicasta-100);
@@ -487,7 +488,7 @@
 
   .lp-futer { font-size: 13.5px; }
   .lp-futer__gore { flex-direction: column; align-items: flex-start; gap: 10px; padding-block: 28px 14px; }
-  .lp-futer__logo { font-size: 28px; }
+  .lp-futer__logo { --lw: 136px; }
   .lp-futer__adresa { align-items: flex-start; }
   .lp-futer__dno { flex-direction: column; gap: 6px; padding-block: 12px 24px; font-size: 12.5px; }
 

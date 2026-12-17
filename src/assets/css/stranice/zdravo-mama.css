@@ -22,7 +22,7 @@
   --zm-tirkiz-tamni: #12808A;       /* dugme "Prijavite se za ciklus", ivica mehurića */
   --zm-tirkiz-svetli: #E2F6F7;      /* krug u heroju, istaknut čip, krug sa inicijalima */
   --zm-tirkiz-tekst: #0E6670;       /* tekst na svetlom tirkizu */
-  --zm-logo-pozadina: #15161C;
+  --zm-logo-pozadina: #FFFFFF;   /* originalni vektorski logo ima beli krug */
   --zm-mehur-narandzasta: #F0A078;  /* prelivi na mehurićima */
   --zm-mehur-plava: #6E82D7;
   --zm-senka-logo: 0 10px 28px rgba(31, 39, 71, 0.20);
@@ -54,7 +54,7 @@
   border: 4px solid var(--bela); border-radius: 50%;
   background: var(--zm-logo-pozadina); box-shadow: var(--zm-senka-logo);
 }
-.zm-hero__logo-slika { width: 100%; height: 100%; }
+.zm-hero__logo-slika { width: 100%; height: 100%; object-fit: contain; transform: scale(1.04); }
 .zm-hero__oznaka { color: var(--zm-teget); font-weight: 600; font-size: 15px; line-height: 1.4; }
 .zm-hero__oznaka span { display: block; font-weight: 400; color: var(--tekst-blag); }
 .zm-hero__naslov {

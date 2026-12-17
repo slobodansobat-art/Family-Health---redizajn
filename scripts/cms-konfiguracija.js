@@ -496,7 +496,7 @@ export function napraviCmsKonfiguraciju({ izlaz = PODRAZUMEVANI_IZLAZ, osnova } 
     locale: "sr_Latn",
     site_url: (podesavanja.sajt && podesavanja.sajt.url) || "",
     display_url: (podesavanja.sajt && podesavanja.sajt.url) || "",
-    logo_url: "/assets/slike/logo-cms.svg",
+    logo_url: "/assets/slike/logo-family-health.svg",
     // Slike iz CMS-a se otpremaju u src/assets/slike (na sajtu: /assets/slike/...)
     media_folder: "src/assets/slike",
     public_folder: "/assets/slike",

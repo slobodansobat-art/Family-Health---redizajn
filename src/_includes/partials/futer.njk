@@ -6,11 +6,12 @@
     da se ne poklapa sa menijima u zaglavlju.
     Izgled: src/assets/css/komponente/futer.css
     ========================================================================== -#}
+{%- from "makroi/osnovni.njk" import logoZnak -%}
 {%- set k = podesavanja.kontakt -%}
 <footer class="futer">
   <div class="kontejner futer__mreza">
     <div class="futer__firma">
-      <span class="futer__logo">{{ podesavanja.sajt.naziv }}</span>
+      {{ logoZnak("futer__logo") }}<span class="sr-only">{{ podesavanja.sajt.naziv }}</span>
       <span class="futer__slogan">{{ podesavanja.sajt.slogan }}</span>
       <address class="futer__adresa">
         <span>{{ k.adresa }}, {{ k.mesto }}</span>

@@ -59,15 +59,15 @@
 /* Logo */
 .logo { display: flex; flex-direction: column; text-decoration: none; color: var(--z-logo, var(--tekst-blag)); flex-shrink: 0; }
 .logo:hover { color: var(--z-logo, var(--tekst-blag)); }
-.logo__tekst { font-family: var(--font-logo); font-weight: 500; font-size: 40px; line-height: .8; letter-spacing: -.3px; }
-.logo__tm { font-size: 11px; vertical-align: top; margin-left: 2px; }
-.logo__luk { width: 168px; height: 16px; margin-top: 1px; color: var(--z-luk, var(--ljubicasta-600)); }
-.logo__slogan { font-size: 7.5px; letter-spacing: 1.4px; margin-top: -10px; }
+/* Originalni vektorski znak (makro logoZnak); slogan je tekst, smešten ispod reči "Family" kao u originalu */
+.logo { --lw: 184px; position: relative; }
+.logo-znak { display: block; width: var(--lw, 184px); height: auto; }
+.logo-znak__osmeh { fill: var(--z-luk, var(--ljubicasta-600)); }
+.logo__slogan { position: absolute; left: 1px; top: calc(var(--lw) * .262); font-size: calc(var(--lw) * .037); line-height: 1; letter-spacing: .1em; white-space: nowrap; }
 .logo--tamna { --z-logo: var(--bela); --z-luk: var(--ljubicasta-400); }
 .logo--zlatna { --z-logo: var(--bela); --z-luk: var(--zlatna-500); }
-.logo--mali .logo__tekst { font-size: 30px; }
-.logo--mali .logo__luk { width: 126px; height: 12px; }
-.logo--mali .logo__slogan, .logo--mali .logo__tm { display: none; }
+.logo--mali { --lw: 128px; }
+.logo--mali .logo__slogan { display: none; }
 
 /* Prekidač oblasti (Onkogenetika / Trudnoća i beba) */
 .zaglavlje__oblasti { display: flex; padding: 4px; background: var(--z-prekidac); border-radius: 999px; }
@@ -154,9 +154,8 @@
   .zaglavlje__traka, .zaglavlje__oblasti, .zaglavlje__meni, .zaglavlje__dugme { display: none; }
   .zaglavlje__glavni { flex-wrap: nowrap; padding-block: 14px; gap: 12px; }
   .zaglavlje__mobilno { display: flex; }
-  .zaglavlje .logo__tekst { font-size: 30px; }
-  .zaglavlje .logo__luk { width: 126px; height: 12px; }
-  .zaglavlje .logo__slogan, .zaglavlje .logo__tm { display: none; }
+  .zaglavlje .logo { --lw: 128px; }
+  .zaglavlje .logo__slogan { display: none; }
   .zaglavlje__oblasti-mobilno { display: block; padding: 0 var(--margina) 12px; }
   .zaglavlje__oblasti-mobilno > div { display: flex; padding: 4px; background: var(--z-prekidac); border-radius: 999px; }
   .zaglavlje__oblasti-mobilno .zaglavlje__oblast { flex: 1; text-align: center; padding: 10px 0; }

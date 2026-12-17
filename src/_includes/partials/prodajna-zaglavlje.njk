@@ -5,17 +5,14 @@
     Tekstovi: stranice.<kljuc>.zaglavlje { pitanje, dugme } (dugme nije obavezno)
     Telefon: podesavanja.kontakt   ·   Izgled: css/stranice/prodajna.css (.lp-zaglavlje)
     ========================================================================== -#}
-{%- from "makroi/osnovni.njk" import telefonIkonica -%}
+{%- from "makroi/osnovni.njk" import telefonIkonica, logo -%}
 {%- set z = (stranice[kljuc | camel].zaglavlje if kljuc else {}) or {} -%}
 {%- set k = podesavanja.kontakt -%}
 <a href="#sadrzaj" class="preskoci">{{ podesavanja.tekstovi.preskociNaSadrzaj }}</a>
 {% include "partials/prodajna-akcija.njk" %}
 <header class="lp-zaglavlje">
   <div class="kontejner lp-zaglavlje__unutra">
-    <a href="/" class="logo lp-zaglavlje__logo" aria-label="{{ podesavanja.sajt.naziv }} – početna">
-      <span class="logo__tekst">Family Health<span class="logo__tm">TM</span></span>
-      <svg class="logo__luk" viewBox="0 0 168 16" aria-hidden="true" focusable="false"><path d="M92 3 Q 120 20 150 3" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"></path></svg>
-    </a>
+    {{ logo("", false, "lp-zaglavlje__logo") }}
     <div class="lp-zaglavlje__desno">
       <span class="lp-zaglavlje__kontakt">
         {%- if z.pitanje %}<span class="lp-zaglavlje__pitanje">{{ z.pitanje }}</span>{% endif %}
