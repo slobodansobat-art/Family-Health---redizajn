@@ -154,7 +154,7 @@ def USKRS(g):
         jaje = pisanica(round(19 * k), 'a')
         vrh = round(8 * k)
         return (f'<span aria-hidden="true" style="position: absolute; left: {-27 if k == 1 else -15}px; top: {vrh}px; pointer-events: none;">{levo}</span>'
-                f'<span aria-hidden="true" style="position: absolute; left: calc(100% - {round(5 * k)}px); top: {vrh}px; width: {round(40 * k)}px; height: {round(26 * k)}px; pointer-events: none;">'
+                f'<span aria-hidden="true" style="position: absolute; left: calc(100% + {1 if k == 1 else 2}px); top: {vrh}px; width: {round(40 * k)}px; height: {round(26 * k)}px; pointer-events: none;">'
                 f'<span style="position: absolute; left: 0; top: 0;">{iza}</span>'
                 f'<span style="position: absolute; left: {round(11 * k)}px; top: {round(-1 * k)}px; transform: {{{{kapaT}}}}; transform-origin: 50% 90%;">{jaje}</span>'
                 f'<span style="position: absolute; left: 0; top: 0;">{ispred}</span></span>')

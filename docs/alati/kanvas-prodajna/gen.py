@@ -860,10 +860,16 @@ def hvala(mob):
 '''
     return head(HV['seo']['naslov'], HV['seo']['opis'], mob) + body + SCRIPT0 % (390 if mob else 1440, h)
 
-open(os.path.join(out, 'HvalaCuvanje.dc.html'), 'w').write(hvala(False))
-open(os.path.join(out, 'MobileHvalaCuvanje.dc.html'), 'w').write(hvala(True))
-open(os.path.join(out, 'CuvanjeMaticnih.dc.html'), 'w').write(desktop())
-open(os.path.join(out, 'MobileCuvanjeMaticnih.dc.html'), 'w').write(mobile())
+# Originalni vektorski logo (isti kao na sajtu) umesto Teko teksta
+from logo_kanvas import obradi as _logo
+def _pisi(ime, html_):
+    open(os.path.join(out, ime), 'w').write(_logo(html_)[0])
+
+
+_pisi('HvalaCuvanje.dc.html', hvala(False))
+_pisi('MobileHvalaCuvanje.dc.html', hvala(True))
+_pisi('CuvanjeMaticnih.dc.html', desktop())
+_pisi('MobileCuvanjeMaticnih.dc.html', mobile())
 from uskrs import USKRS
 TEMA = True
 def tema_props(ime, nagib):
@@ -881,18 +887,18 @@ def tema(html, naslov, ime, nagib):
 # Novogodišnja tema: poklončići (novagodina.py)
 from novagodina import NG
 globals().update(NG(globals()))
-open(os.path.join(out, 'PredlogNovaGodina.dc.html'), 'w').write(tema(desktop(), 'Predlog, novogodišnja tema', 'Kapica', -35))
-open(os.path.join(out, 'MobilePredlogNovaGodina.dc.html'), 'w').write(tema(mobile(), 'Predlog, novogodišnja tema', 'Kapica', -35))
+_pisi('PredlogNovaGodina.dc.html', tema(desktop(), 'Predlog, novogodišnja tema', 'Kapica', -35))
+_pisi('MobilePredlogNovaGodina.dc.html', tema(mobile(), 'Predlog, novogodišnja tema', 'Kapica', -35))
 # Uskršnja tema "Pisanica": isti raspored, sopstveni ukrasi i boje (uskrs.py)
 g = globals()
 for k, v in USKRS(g).items():
     g[k] = v
-open(os.path.join(out, 'PredlogUskrs.dc.html'), 'w').write(POSLE(tema(desktop(), 'Predlog, uskršnja tema', 'Pisanica', -14), False))
-open(os.path.join(out, 'MobilePredlogUskrs.dc.html'), 'w').write(POSLE(tema(mobile(), 'Predlog, uskršnja tema', 'Pisanica', -14), True))
+_pisi('PredlogUskrs.dc.html', POSLE(tema(desktop(), 'Predlog, uskršnja tema', 'Pisanica', -14), False))
+_pisi('MobilePredlogUskrs.dc.html', POSLE(tema(mobile(), 'Predlog, uskršnja tema', 'Pisanica', -14), True))
 # Tema za 8. mart "Lale": isti raspored, sopstveni ukrasi (osmimart.py)
 from osmimart import OSMI
 for k, v in OSMI(g).items():
     g[k] = v
-open(os.path.join(out, 'PredlogOsmiMart.dc.html'), 'w').write(POSLE(tema(desktop(), 'Predlog, tema za 8. mart', 'Ruža', 0), False))
-open(os.path.join(out, 'MobilePredlogOsmiMart.dc.html'), 'w').write(POSLE(tema(mobile(), 'Predlog, tema za 8. mart', 'Ruža', 0), True))
+_pisi('PredlogOsmiMart.dc.html', POSLE(tema(desktop(), 'Predlog, tema za 8. mart', 'Ruža', 0), False))
+_pisi('MobilePredlogOsmiMart.dc.html', POSLE(tema(mobile(), 'Predlog, tema za 8. mart', 'Ruža', 0), True))
 print('ok')
