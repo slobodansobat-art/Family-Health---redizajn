@@ -38,16 +38,3 @@
 /* ==========================================================================
    MOBILNI (ispod 960px)
    ========================================================================== */
-@media (max-width: 959px) {
-  .privatnost { padding-block: 26px 40px; }
-  .privatnost__naslov { font-size: 38px; }
-  .privatnost__uvod { margin-top: 10px; font-size: 15px; line-height: 1.5; }
-  .privatnost__mreza { display: block; margin-top: 18px; }
-  .privatnost__odeljci { max-width: none; border-top: 1px solid var(--linija-svetla); font-size: 15px; line-height: 1.5; }
-  .privatnost-odeljak { padding: 0; border-top: 0; border-bottom: 1px solid var(--linija-svetla); }
-  .privatnost-odeljak__naslov { margin: 0; font-size: 20px; line-height: 1.3; }
-  /* Bez JS-a naslov nije dugme, pa mu dajemo isti razmak */
-  .privatnost-odeljak__naslov:not(:has(button)) { padding-block: 16px 8px; }
-  /* razmak ispod teksta je margina (ne padding), da bi zatvoren odeljak bio bez visine */
-  .privatnost-odeljak__tekst > :last-child { margin-bottom: 16px; }
-}

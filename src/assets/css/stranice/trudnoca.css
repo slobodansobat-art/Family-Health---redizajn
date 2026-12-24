@@ -53,7 +53,6 @@
 .trudnoca-poruka__tacka { flex-shrink: 0; width: 12px; height: 12px; margin-top: 8px; border-radius: 50%; background: var(--ljubicasta-600); }
 .trudnoca-poruka__tekst { font-family: var(--font-naslov); font-size: 22px; line-height: 1.35; color: var(--ljubicasta-800); }
 
-
 /* --- HERO ----------------------------------------------------------------- */
 .trudnoca-hero { position: relative; overflow: hidden; background: var(--ljubicasta-50); }
 
@@ -145,7 +144,6 @@
 }
 .trudnoca-alat__vazno-link > span[aria-hidden] { color: var(--ljubicasta-600); flex-shrink: 0; }
 
-
 /* --- VREMENSKA LINIJA ------------------------------------------------------ */
 .trudnoca-linija { padding-top: 72px; padding-bottom: 40px; }
 .trudnoca-linija__zaglavlje { max-width: 640px; margin-bottom: 0; gap: 14px; }
@@ -177,7 +175,6 @@
 .trudnoca-faza__naslov { display: block; font-weight: 600; color: var(--tekst); }
 .trudnoca-faza__tekst { display: block; margin-top: 4px; font-size: 15px; color: var(--tekst-blag); }
 .trudnoca-faza__oznaka { display: block; min-height: 20px; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--ljubicasta-600); }
-
 
 /* --- PRENATALNI TESTOVI ---------------------------------------------------- */
 .trudnoca-testovi { padding-top: 96px; padding-bottom: 40px; }
@@ -307,7 +304,6 @@
 .trudnoca-popust .trudnoca-poklon { flex-shrink: 0; margin-top: 2px; color: var(--ljubicasta-600); }
 .trudnoca-popust strong { font-weight: 600; color: var(--ljubicasta-800); }
 
-
 /* --- VODIČ KROZ IZBOR TESTA (deo sekcije testova, sidro #vodic) ------------ */
 /* Bez JS-a vodič ne radi, pa se ne prikazuje */
 html:not(.js) .trudnoca-vodic { display: none; }
@@ -417,7 +413,6 @@ html:not(.js) .trudnoca-vodic { display: none; }
 .trudnoca-vodic__ispocetka:hover { color: var(--bela); }
 .trudnoca-vodic__napomena { flex: 1 1 100%; padding: 14px 36px; background: var(--ljubicasta-50); font-size: 13px; color: var(--tekst-blag); }
 
-
 /* --- MATIČNE ĆELIJE ------------------------------------------------------- */
 .trudnoca-maticne { position: relative; overflow: hidden; margin-top: 96px; background: var(--ljubicasta-50); }
 .trudnoca-maticne__unutra { position: relative; padding-top: 130px; padding-bottom: 100px; }
@@ -449,7 +444,6 @@ html:not(.js) .trudnoca-vodic { display: none; }
 .trudnoca-maticne__napomena { margin-top: 6px; font-size: 14px; color: var(--tekst-blag); }
 .trudnoca-maticne__dugme { align-self: flex-start; margin-top: 10px; }
 
-
 /* --- ŠKOLA ZA TRUDNICE ----------------------------------------------------- */
 .trudnoca-skola { padding-block: 100px; }
 .trudnoca-skola__mreza { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px 72px; align-items: center; }
@@ -469,7 +463,6 @@ html:not(.js) .trudnoca-vodic { display: none; }
 .trudnoca-skola__dugmad { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 8px; }
 .trudnoca-skola__link { font-weight: 600; color: var(--ljubicasta-600); }
 
-
 /* --- KONTAKT --------------------------------------------------------------- */
 .trudnoca-kontakt { position: relative; overflow: hidden; background: var(--ljubicasta-600); color: var(--bela); }
 .trudnoca-kontakt__mrlja { position: absolute; right: -120px; bottom: -160px; width: 520px; height: 520px; max-width: none; fill: var(--ljubicasta-550); pointer-events: none; }
@@ -486,150 +479,9 @@ html:not(.js) .trudnoca-vodic { display: none; }
 .trudnoca-kontakt__forma { min-width: 0; }
 .trudnoca-kontakt__forma .unos[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 
-
 /* ==========================================================================
    MOBILNI (ispod 960px), prema MobileTrudnoca
    ========================================================================== */
-@media (max-width: 959px) {
-  .trudnoca-naslov-kurziv { font-size: 28px; line-height: 1.1; }
-  .trudnoca-poruka-mesto:not(:empty) { margin-bottom: 20px; }
-  .trudnoca-poruka { padding: 14px 16px; border-radius: 16px; gap: 12px; }
-  .trudnoca-poruka__tacka { width: 10px; height: 10px; margin-top: 7px; }
-  .trudnoca-poruka__tekst { font-size: 18px; }
-
-  /* Hero: bez fotografije, mehurići preko cele sekcije, bez talasa */
-  .trudnoca-hero__mehurici--levo { width: 100%; height: 100%; }
-  .trudnoca-hero__mehurici--desno { display: none; }
-  .trudnoca-talas--dole { display: none; }
-  .trudnoca-hero__mreza { display: block; padding-top: 26px; padding-bottom: 34px; }
-  .trudnoca-hero__levo { gap: 12px; }
-  .trudnoca-hero__naslov { font-size: 38px; line-height: 1.05; }
-  .trudnoca-hero__tekst { font-size: 15px; }
-
-  /* Vremenska linija: uspravna lista sa tačkama (isti sadržaj kao na desktopu) */
-  .trudnoca-linija { padding-top: 30px; padding-bottom: 0; }
-  .trudnoca-linija__zaglavlje { max-width: none; margin-inline: 0; align-items: flex-start; text-align: left; gap: 6px; }
-  .trudnoca-linija__zaglavlje .blag { font-size: 15px; }
-  .trudnoca-linija__skrol { margin-top: 18px; overflow: visible; }
-  .trudnoca-linija__unutra { min-width: 0; }
-  .trudnoca-linija__kriva { display: none; }
-  .trudnoca-linija__faze {
-    display: flex; flex-direction: column; gap: 16px;
-    margin-left: 10px; padding-left: 24px; border-left: 3px solid var(--ljubicasta-300);
-  }
-  .trudnoca-faza { padding: 0; text-align: left; }
-  .trudnoca-faza__tacka { left: -25.5px; top: calc(13px - var(--velicina) / 2); }
-  .trudnoca-faza.je-trenutna .trudnoca-faza__tacka { box-shadow: 0 0 0 5px var(--ljubicasta-150); }
-  .trudnoca-faza__kada { position: static; display: block; font-size: 19px; line-height: 1.35; }
-  .trudnoca-faza__tekst { margin-top: 2px; font-size: 14px; }
-  .trudnoca-faza__oznaka { min-height: 0; margin-top: 4px; }
-  .trudnoca-faza__oznaka:empty { display: none; }
-
-  /* Alat: pitanje u svom redu, broj u sredini između − i + */
-  .trudnoca-alat { margin-top: 8px; max-width: none; padding: 18px; gap: 12px; border-radius: 24px; box-shadow: 0 12px 30px rgba(102, 45, 145, 0.08); }
-  .trudnoca-alat__red { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
-  .trudnoca-alat__brojac { margin-left: 0; justify-content: space-between; }
-  .trudnoca-alat__korak { width: 48px; height: 48px; font-size: 24px; }
-  .trudnoca-alat__unos {
-    width: 96px; height: 56px; border-color: var(--ljubicasta-100);
-    font-family: var(--font-naslov); font-size: 36px; color: var(--ljubicasta-600);
-  }
-
-  /* Prenatalni testovi */
-  .trudnoca-testovi { padding-top: 34px; padding-bottom: 10px; }
-  .trudnoca-testovi__naslov { margin-bottom: 6px; font-size: 28px; }
-  .trudnoca-testovi__tekst { font-size: 14px; }
-  .trudnoca-testovi__napomena {
-    margin: 12px 0 16px; padding: 12px 14px; border-radius: 16px; font-size: 14px;
-    background: var(--upozorenje-pozadina); border: 1px solid var(--upozorenje-ivica); color: var(--upozorenje-tekst);
-  }
-  .trudnoca-testovi__napomena strong { font-weight: 600; }
-
-  /* Kartice paketa: na telefonu red koji se pomera bočno unutar sebe
-     (stranica nema horizontalni skrol), na tabletu sve u jednom redu */
-  .trudnoca-paketi {
-    overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none;
-    padding: 0 var(--margina) 6px; scroll-padding-inline: var(--margina);
-  }
-  .trudnoca-paketi::-webkit-scrollbar { display: none; }
-  .trudnoca-paket { scroll-snap-align: start; }
-
-  /* Vodič: kolone jedna ispod druge */
-  .trudnoca-vodic { margin: 16px 0; border-radius: 24px; scroll-margin-top: 12px; }
-  .trudnoca-vodic__pitanja { flex-basis: 100%; padding: 20px 18px; gap: 16px; }
-  .trudnoca-vodic__naslov { font-size: 26px; }
-  .trudnoca-vodic__tekst { font-size: 15px; }
-  .trudnoca-vodic__odgovor { padding: 9px 13px; font-size: 14px; }
-  .trudnoca-hromozomi { padding: 14px 12px; }
-  .trudnoca-hromozomi__lista { gap: 6px 2px; }
-  .trudnoca-hromozom { width: 20px; }
-  .trudnoca-vodic__rezultat { flex-basis: 100%; padding: 20px 18px; }
-  .trudnoca-vodic__panel { gap: 12px; }
-  .trudnoca-vodic__veliki { font-size: 30px; }
-  .trudnoca-vodic__paket { font-size: 36px; }
-  .trudnoca-vodic__cena { font-size: 30px; }
-  .trudnoca-vodic__napomena { padding: 12px 18px; }
-
-  .trudnoca-bez-izbora { display: block; margin-top: 12px; padding: 18px 20px; border-radius: 24px; }
-  .trudnoca-bez-izbora__tekst { font-size: 20px; }
-  .trudnoca-popust { padding: 14px 16px; font-size: 14px; }
-
-  .trudnoca-izbor { display: block; margin-top: 12px; padding: 20px; border-radius: 24px; }
-  .trudnoca-izbor__naziv { margin-top: 0; font-size: 24px; }
-  .trudnoca-testovi__harmony { max-width: none; font-size: 14px; }
-  .trudnoca-izbor__tekst { font-size: 14px; }
-  .trudnoca-izbor__cene { margin-top: 12px; }
-  .trudnoca-izbor__cena { font-size: 38px; }
-  .trudnoca-izbor__rata { margin-top: 6px; font-size: 14px; }
-  .trudnoca-izbor__banka { margin-top: 0; font-size: 13px; }
-  .trudnoca-izbor__dugmad { margin-top: 14px; }
-  .trudnoca-izbor__vise { min-height: 46px; padding: 12px; }
-
-  /* Matične ćelije: jedna lavanda kartica sa cenom */
-  .trudnoca-maticne { margin: 26px 0 0; background: none; overflow: visible; }
-  .trudnoca-talas--gore { display: none; }
-  .trudnoca-maticne__unutra { padding: 0 var(--margina); }
-  .trudnoca-maticne .trudnoca-poruka { background: var(--ljubicasta-50); }
-  .trudnoca-maticne__mreza {
-    display: block; padding: 24px 20px 30px;
-    background: var(--ljubicasta-50); border-radius: 26px 26px 26px 90px;
-  }
-  .trudnoca-maticne__naslov { margin: 0; font-style: normal; font-size: 26px; color: var(--ljubicasta-800); }
-  .trudnoca-maticne__uvod { margin-top: 8px; font-family: var(--font-tekst); font-size: 14px; line-height: 1.5; color: var(--tekst); }
-  .trudnoca-maticne__lista { margin-top: 10px; gap: 8px; font-size: 14px; }
-  .trudnoca-maticne__vise { margin-top: 14px; padding: 14px 0; }
-  .trudnoca-maticne__kartica { padding: 0; margin-top: 6px; gap: 0; background: none; border-radius: 0; }
-  .trudnoca-maticne__kartica-naslov { display: none; }
-  .trudnoca-maticne__kartica .blag { font-size: 14px; }
-  .trudnoca-maticne__cena { margin-top: 12px; font-size: 50px; }
-  .trudnoca-maticne__rate { margin-top: 8px; font-size: 13px; }
-  .trudnoca-maticne__popust { margin-top: 8px; font-size: 14px; }
-  .trudnoca-maticne__isticanje { margin-top: 10px; padding: 10px 14px; background: var(--bela); font-size: 14px; }
-  .trudnoca-maticne__napomena { margin-top: 8px; font-size: 13px; }
-  .trudnoca-maticne__dugme { margin-top: 14px; min-height: 46px; padding: 12px 18px; font-size: 15px; }
-
-  /* Škola za trudnice: fotografija gore, naslov u kurzivu */
-  .trudnoca-skola { padding: 30px 0 0; }
-  .trudnoca-skola__mreza { display: block; }
-  .trudnoca-skola__foto { height: 170px; min-height: 0; border-radius: 22px; background: var(--ljubicasta-150); font-size: 13px; }
-  .trudnoca-skola__naslov { margin: 16px 0 6px; font-style: italic; font-size: 28px; color: var(--ljubicasta-650); }
-  .trudnoca-skola__tekst { font-size: 15px; }
-  .trudnoca-skola__maticne { margin-top: 10px; font-size: 15px; }
-  .trudnoca-skola__isticanje { margin-top: 10px; font-size: 14px; }
-  .trudnoca-skola__dugme { width: 100%; margin-top: 14px; box-shadow: inset 0 0 0 1px currentColor; }
-
-  /* Kontakt */
-  .trudnoca-kontakt { margin-top: 34px; }
-  .trudnoca-kontakt__mrlja { width: 320px; height: 320px; right: -110px; bottom: -110px; }
-  .trudnoca-kontakt__mreza { display: block; padding-block: 30px 34px; }
-  .trudnoca-kontakt__levo { gap: 8px; }
-  .trudnoca-kontakt__naslov { font-style: normal; font-size: 32px; line-height: 1.1; }
-  .trudnoca-kontakt__tekst { font-size: 15px; }
-  .trudnoca-kontakt__telefoni { flex-direction: row; flex-wrap: wrap; gap: 4px 18px; margin-top: 2px; }
-  .trudnoca-kontakt__telefoni a { font-size: 18px; }
-  .trudnoca-kontakt__forma { margin-top: 16px; }
-}
-
 /* Tablet (600–959px): sve četiri kartice paketa stanu u jedan red */
 @media (min-width: 600px) and (max-width: 959px) {
   .trudnoca-paketi { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; max-width: var(--sirina); }

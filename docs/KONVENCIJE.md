@@ -47,7 +47,6 @@ zaglavlje:
   nazad: /trudnoca-i-beba/           # dugme "nazad" na mobilnom (opciono)
   linkovi: [...]                     # opciono: zamenjuje linkove oblasti
   dugme: { tekst: "...", link: "#kontakt" }   # opciono
-donjaTraka: { tekst: "Zakažite vađenje krvi", link: "#kontakt" }   # ili false
 skripte: ["stranice/harmony.js"]     # opciono
 ---
 {% include "sekcije/harmony/hero.njk" %}
@@ -173,3 +172,26 @@ Situacije na onko stranici: `/onkogenetika/#situacija-1` … `#situacija-6`.
 - Interfejs je na srpskoj latinici: `src/admin/sr-latinica.js` (`npm run cms-prevod`, iz `decap-cms-locales` iste verzije kao Decap u `src/admin/index.html`).
 - Kategorije bloga su samo u `stranice/blog.json` → `lista.kategorije` (CMS ih nudi kao izbor). Članak sa `sakrij: true` ne ide u listu, srodne članke ni mapu sajta.
 - Lokalno uređivanje bez GitHub-a: `npm run cms:lokalno` i `npm start`, pa `http://localhost:8080/admin/`.
+
+## Telefon ima svoje ekrane (do 959px)
+
+Mobilni izgled je poseban dizajn, pa stranica sa `mob: <ime>` u front matter-u nosi dva
+ekrana: `.desk` (desktop sekcije iz `_includes/sekcije`) i `.mob` (ekran za telefon). Mala
+skripta u `layouts/osnova.njk` odmah posle njih uklanja onaj koji se ne koristi, pa nema
+duplih id-jeva ni formi. Blog i članci (bez `mob`) imaju zajednički sadržaj, a telefon
+dobija samo svoje zaglavlje, futer i donju traku.
+
+| Šta | Gde |
+|---|---|
+| Struktura ekrana | `src/mobilni/<ime>.html` (`[[id]]` tekst, `{{ x }}` vrednost, `sc-if`, `sc-for`) |
+| Tekstovi (CMS: Telefon) | `src/sadrzaj/mobilni/<ime>.json` |
+| Ponašanje | `src/assets/js/mobilni/<ime>.js`, pokretač `src/assets/js/mobilni.js` |
+| Stil | `src/assets/css/mobilni/`: `osnova.css`, `ekrani.css` (sa kanvasa), `dopune.css` (ručno) |
+| Crtanje pri izradi | `scripts/mobilni/crtaj.js` |
+| Uvoz sa kanvasa | `node scripts/mobilni/uvezi.js <folder>`; spisak ekrana u `scripts/mobilni/strane.js` |
+
+- Cene, telefoni, raspored škole i akcija čitaju se iz istih fajlova kao desktop
+  (`crtaj.js`, `podaci()`); u tekstovima su oznake, npr. `{cenaTrio}`.
+- Uvoz sa kanvasa prepisuje `src/mobilni`, `js/mobilni` i `ekrani.css`. Tekst menjan u
+  CMS-u ostaje sve dok je na kanvasu isti original.
+- Nova analiza bez svog mobilnog ekrana koristi desktop šablon (`analiza.css` ima i mobilni raspored).

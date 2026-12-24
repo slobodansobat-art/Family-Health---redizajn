@@ -1,5 +1,5 @@
 /* Ručne dopune za telefon (ne diraju se pri uvozu sa kanvasa) */
-.mob > div { width: auto !important; }
+.mob > div { width: auto !important; min-height: 0 !important; }
 .mob nav[aria-label="Brzi kontakt"] { padding-bottom: calc(18px + env(safe-area-inset-bottom)) !important; }
 /* Meni preko celog ekrana */
 #mobilni-meni { position: fixed; inset: 0; z-index: 60; overflow-y: auto; overscroll-behavior: contain; background: #FFFFFF; }

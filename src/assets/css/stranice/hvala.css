@@ -19,11 +19,3 @@
 .hvala__koraci li > span:last-child > span { color: var(--tekst-blag); }
 .hvala__tacka { position: relative; flex-shrink: 0; margin-top: 5px; }
 
-@media (max-width: 959px) {
-  .hvala__mreza { padding-block: 40px 48px; gap: 32px; }
-  .hvala__levo { flex-basis: 100%; gap: 14px; }
-  .hvala__ikonica { width: 64px; height: 64px; }
-  .hvala__tekst { font-size: 17px; }
-  .hvala__dugmad .dugme { flex: 1 1 100%; }
-  .hvala__kartica { flex-basis: 100%; padding: 22px 20px 8px; border-radius: 24px; }
-}

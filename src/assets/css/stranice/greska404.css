@@ -36,22 +36,3 @@
 /* ==========================================================================
    MOBILNI (ispod 960px)
    ========================================================================== */
-@media (max-width: 959px) {
-  .greska { display: flex; flex-direction: column; align-items: stretch; padding-block: 30px 40px; gap: 0; }
-  .greska__tekst, .greska__dugme { align-self: auto; }
-  .greska__tekst { gap: 12px; }
-  .greska__broj { font-size: 90px; }
-  .greska__naslov { font-size: 36px; }
-  .greska__opis { font-size: 16px; }
-  /* Poziv telefonom i opisi oblasti ostaju i na mobilnom (skica ih izostavlja,
-     ali odluka vlasnika je da se sadržaj ne gubi na telefonu) */
-
-  .greska__oblasti { display: block; margin-top: 18px; border-top: 1px solid var(--linija-svetla); }
-  .greska__oblast { flex-direction: column; gap: 2px; padding: 14px 0; border: 0; border-bottom: 1px solid var(--linija-svetla); border-radius: 0; }
-  .greska__oblast:hover { background: none; }
-  .greska__oblast-naziv { display: flex; justify-content: space-between; width: 100%; font-size: 22px; }
-  .greska__oblast-opis { font-size: 14px; }
-  .greska__strelica { color: var(--ljubicasta-600); }
-
-  .greska__dugme { width: 100%; margin-top: 22px; }
-}
