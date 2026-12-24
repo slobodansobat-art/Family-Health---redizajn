@@ -34,8 +34,8 @@
     },
     "nemojteCekati": "Ne želite da čekate? Pozovite nas odmah:",
     "link": {
-      "tekst": "Više o matičnim ćelijama",
-      "link": "/maticne-celije/"
+      "tekst": "Nazad na početnu",
+      "link": "/"
     }
   }
 }
