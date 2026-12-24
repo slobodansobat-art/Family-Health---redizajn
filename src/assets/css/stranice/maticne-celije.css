@@ -241,8 +241,6 @@
 .mc-proces .koraci__naslov { font-size: 22px; }
 .mc-proces .koraci__stavka.je-zavrsen .koraci__naslov { color: var(--tekst-blag); }
 .mc-proces .koraci__stavka.je-aktivan .koraci__naslov { color: var(--ljubicasta-800); }
-.mc-proces .koraci__broj { color: var(--ljubicasta-600); border-color: var(--ljubicasta-300); }
-.mc-proces .koraci__stavka.je-aktivan .koraci__broj { box-shadow: 0 0 0 7px var(--ljubicasta-150); }
 /* Ilustracije su velike (260 × 230) i imaju svoj krug u pozadini */
 .mc-proces .koraci__ilustracija {
   flex: 1 1 240px; width: auto; height: auto; border-radius: 0; background: none;
@@ -465,14 +463,11 @@
   .mc-proces { padding-top: 36px; padding-bottom: 0; }
   .mc-proces__naslov { margin-bottom: 6px; font-size: 30px; }
   .mc-proces__uvod { margin-bottom: 12px; font-size: 15px; }
-  .mc-proces .koraci__linija { left: 19px; top: 30px; height: calc(100% - 60px); }
-  .mc-proces .koraci__broj { width: 40px; height: 40px; font-size: 15px; border-color: var(--ljubicasta-300); color: var(--ljubicasta-600); }
-  .mc-proces .koraci__stavka.je-otvoren .koraci__broj { border-color: var(--ljubicasta-600); box-shadow: 0 0 0 6px var(--ljubicasta-150); }
   .mc-proces .koraci__podnaslov { font-size: 14px; }
   .mc-proces .koraci__naslov { font-size: 20px; color: var(--tekst-blag); }
   .mc-proces .koraci__stavka.je-otvoren .koraci__naslov { color: var(--ljubicasta-800); }
   .mc-proces .koraci__plus svg { width: 22px; height: 22px; }
-  .mc-proces .koraci__lista .koraci__panel { padding: 0 0 12px 54px; }
+  .mc-proces .koraci__lista .koraci__panel { padding: 0 0 12px 29px; }
   .mc-proces .koraci__lista .koraci__sadrzaj { gap: 6px; padding: 14px 16px; background: var(--ljubicasta-50); border-radius: 18px; color: var(--tekst); font-size: 14px; }
   .mc-proces .koraci__lista .koraci__glava { display: block; font-size: 19px; line-height: 1.2; }
   .mc-proces .koraci__lista .koraci__cinjenice { gap: 4px; margin-top: 2px; }

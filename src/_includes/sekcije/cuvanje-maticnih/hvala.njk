@@ -21,9 +21,9 @@
 <section class="kontejner lp-hvala__mreza" aria-labelledby="lp-hvala-sledi">
   <div>
     <h2 id="lp-hvala-sledi" class="naslov-m">{{ d.sledi.naslov }}</h2>
-    <ol class="lp-hvala__koraci">
+    <ol class="lp-hvala__koraci" data-put="osnova sam">
       {%- for s in d.sledi.koraci %}
-      <li><span class="lp-hvala__broj{% if loop.first %} lp-hvala__broj--puno{% endif %}">{{ loop.index }}</span><span><span class="lp-hvala__korak-naslov">{{ s.naslov }}</span><span class="lp-hvala__korak-tekst">{{ s.tekst }}</span></span></li>
+      <li><span class="put-tacka lp-hvala__tacka" aria-hidden="true"></span><span><span class="lp-hvala__korak-naslov">{{ s.naslov }}</span><span class="lp-hvala__korak-tekst">{{ s.tekst }}</span></span></li>
       {%- endfor %}
     </ol>
   </div>

@@ -101,11 +101,7 @@
 .harmony-razlike__lista li { display: flex; gap: 18px; }
 .harmony-razlike__lista strong { display: block; font-weight: 600; color: var(--mint-900); }
 .harmony-razlike__lista strong + span { color: var(--tekst-blag); }
-.harmony-broj {
-  flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%;
-  background: var(--mint-600); color: var(--bela); font-weight: 600;
-  display: flex; align-items: center; justify-content: center;
-}
+.harmony-tacka { position: relative; flex-shrink: 0; margin-top: 5px; }
 .harmony-razlike__izvor { margin-top: 26px; font-size: 13px; color: var(--tekst-blag); }
 
 .harmony-razlike__panel {
@@ -371,7 +367,7 @@
   .harmony-razlike__uvod { margin-bottom: 14px; font-size: 15px; }
   .harmony-razlike__lista { gap: 14px; font-size: 15px; }
   .harmony-razlike__lista li { gap: 12px; }
-  .harmony-broj { width: 30px; height: 30px; font-size: 14px; }
+  .harmony-tacka { width: 13px; height: 13px; }
   .harmony-razlike__izvor { margin-top: 14px; }
   .harmony-razlike__panel { display: none; }
 

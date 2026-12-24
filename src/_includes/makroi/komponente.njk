@@ -28,11 +28,11 @@
   <div class="koraci__levo">
     <span class="koraci__linija" aria-hidden="true"></span>
     <span class="koraci__ispuna" aria-hidden="true"></span>
-    <ol class="koraci__lista">
+    <ol class="koraci__lista" data-put="osnova mobilni">
       {%- for s in stavke %}
       <li class="koraci__stavka">
         <button type="button" class="koraci__dugme" id="{{ id }}-dugme-{{ loop.index }}" aria-controls="{{ id }}-panel-{{ loop.index }}" aria-expanded="{{ 'true' if loop.first else 'false' }}">
-          <span class="koraci__broj">{{ loop.index }}</span>
+          <span class="put-tacka koraci__broj" aria-hidden="true"></span>
           <span class="koraci__naslovi">
             <span class="koraci__naslov">{{ s.naslov }}</span>
             {%- if s.podnaslov and s.oznaka %}<span class="koraci__podnaslov"><span>{{ s.podnaslov }}</span><span class="koraci__znak">{{ s.oznaka }}</span></span>
@@ -52,7 +52,9 @@
       <div class="koraci__ilustracija" aria-hidden="true">{% include "ilustracije/" + s.ilustracija + ".njk" ignore missing %}</div>
       {%- endif %}
       <div class="koraci__sadrzaj">
-        <p class="koraci__oznaka">{{ t.korakOd | replace("{n}", loop.index) | replace("{N}", stavke | length) }}</p>
+        {%- if s.podnaslov %}
+        <p class="koraci__oznaka">{{ s.podnaslov }}</p>
+        {%- endif %}
         <h3 class="koraci__glava">{{ s.glava or s.naslov }}</h3>
         {%- if s.tekstMobilni %}
         <div class="koraci__tekst"><div class="samo-desktop">{{ s.tekstMd | md | safe if s.tekstMd else s.tekst }}</div><div class="samo-mobilni">{{ s.tekstMobilni }}</div></div>

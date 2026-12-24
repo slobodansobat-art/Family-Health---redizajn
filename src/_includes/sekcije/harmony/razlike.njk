@@ -11,10 +11,10 @@
     <div class="harmony-razlike__tekst">
       <h2 id="harmony-razlike-naslov" class="naslov-l harmony-naslov">{{ d.naslov }}</h2>
       <p class="harmony-razlike__uvod"><span class="samo-desktop">{{ d.uvodMd | mdRed | safe }}</span><span class="samo-mobilni">{{ (d.uvodMobilniMd or d.uvodMd) | mdRed | safe }}</span></p>
-      <ol class="harmony-razlike__lista">
+      <ol class="harmony-razlike__lista put--mint" data-put="osnova">
         {%- for s in d.stavke %}
         <li>
-          <span class="harmony-broj" aria-hidden="true">{{ loop.index }}</span>
+          <span class="put-tacka harmony-tacka" aria-hidden="true"></span>
           <span><strong>{{ s.naslov }}</strong><span class="samo-desktop">{{ s.tekst }}</span><span class="samo-mobilni">{{ s.tekstMobilni or s.tekst }}</span></span>
         </li>
         {%- endfor %}

@@ -182,14 +182,10 @@ html:not(.js) .zm-ras__panel + .zm-ras__panel { margin-top: 48px; }
 .zm-kako { background: var(--zm-breskva); }
 .zm-kako > .kontejner { padding-block: 72px; }
 .zm-kako__naslov { margin-bottom: 28px; font-size: 40px; }
-.zm-kako__koraci { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
-.zm-kako__korak { padding: 26px; border-radius: 26px; background: var(--bela); }
-.zm-kako__broj {
-  display: flex; align-items: center; justify-content: center; width: 40px; height: 40px;
-  border-radius: 50%; background: var(--zm-teget); color: var(--bela); font-weight: 600;
-}
+.zm-kako__koraci { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; }
+.zm-kako__tacka { position: relative; --put-podloga: var(--zm-breskva); }
 .zm-kako__tekstovi { display: block; }
-.zm-kako__ime { display: block; margin-top: 14px; font-size: 18px; font-weight: 600; color: var(--zm-naslov); }
+.zm-kako__ime { display: block; margin-top: 18px; font-family: var(--font-naslov); font-size: 26px; font-weight: 400; line-height: 1.2; color: var(--zm-naslov); }
 .zm-kako__tekst { display: block; margin-top: 6px; color: var(--tekst-blag); }
 
 /* --- PRIJAVA (forma) ------------------------------------------------------- */
@@ -244,8 +240,8 @@ html:not(.js) .zm-ras__panel + .zm-ras__panel { margin-top: 48px; }
 .zm-hvala__kartica { flex: 1 1 400px; min-width: 0; padding: 32px 34px 14px; border-radius: 32px; background: var(--bela); box-shadow: var(--zm-senka-kartica); }
 .zm-hvala__podnaslov { font-family: var(--font-naslov); font-weight: 400; font-size: 32px; line-height: 1.1; color: var(--zm-naslov); }
 .zm-hvala__koraci { list-style: none; margin-top: 14px; }
-.zm-hvala__koraci li { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-top: 1px solid var(--zm-linija); }
-.zm-hvala__koraci .zm-kako__broj { flex-shrink: 0; }
+.zm-hvala__koraci li { display: flex; gap: 16px; align-items: flex-start; padding: 14px 0; }
+.zm-hvala__tacka { position: relative; flex-shrink: 0; margin-top: 6px; }
 .zm-hvala__ime { display: block; font-size: 17px; font-weight: 600; color: var(--zm-naslov); }
 .zm-hvala__opis { display: block; margin-top: 2px; color: var(--tekst-blag); }
 
@@ -321,8 +317,7 @@ html:not(.js) .zm-ras__panel + .zm-ras__panel { margin-top: 48px; }
   .zm-hvala__kartica { flex: none; padding: 20px 20px 6px; border-radius: 24px; box-shadow: none; }
   .zm-hvala__podnaslov { font-size: 26px; }
   .zm-hvala__koraci { margin-top: 8px; }
-  .zm-hvala__koraci li { gap: 12px; padding: 14px 0; }
-  .zm-hvala__koraci .zm-kako__broj { width: 32px; height: 32px; }
+  .zm-hvala__koraci li { gap: 14px; padding: 10px 0; }
   .zm-hvala__ime { font-size: 16px; }
   .zm-hvala__opis { font-size: 15px; }
 
@@ -330,11 +325,11 @@ html:not(.js) .zm-ras__panel + .zm-ras__panel { margin-top: 48px; }
   .zm-kako { margin-top: 24px; }
   .zm-kako > .kontejner { padding-block: 28px; }
   .zm-kako__naslov { margin-bottom: 12px; font-size: 28px; }
-  .zm-kako__koraci { display: flex; flex-direction: column; gap: 10px; }
-  .zm-kako__korak { display: flex; gap: 12px; padding: 16px; border-radius: 20px; }
-  .zm-kako__broj { flex-shrink: 0; width: 32px; height: 32px; }
-  .zm-kako__ime { margin-top: 0; font-size: 16px; }
-  .zm-kako__tekst { margin-top: 0; font-size: 14px; }
+  .zm-kako__koraci { display: flex; flex-direction: column; gap: 20px; }
+  .zm-kako__korak { display: flex; gap: 16px; }
+  .zm-kako__tacka { flex-shrink: 0; width: 13px; height: 13px; margin-top: 7px; }
+  .zm-kako__ime { margin-top: 0; font-size: 21px; }
+  .zm-kako__tekst { margin-top: 2px; font-size: 15px; }
 
   /* Prijava */
   .zm-prijava__mreza { display: block; padding-top: 32px; padding-bottom: 10px; }

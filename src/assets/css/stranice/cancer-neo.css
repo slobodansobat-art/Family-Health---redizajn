@@ -119,9 +119,13 @@
 .neo-zasto__vrh { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 48px; margin-bottom: 40px; }
 .neo-zasto__vrh .neo-zaglavlje { max-width: 620px; }
 .neo-zasto__uvod { max-width: 420px; color: var(--tekst-blag); }
-.neo-zasto__kartice { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; }
-.neo-zasto__kartica { display: flex; flex-direction: column; gap: 8px; padding-top: 22px; border-top: 1px solid var(--neo-ivica-dugmeta); }
-.neo-zasto__naslov { font-family: var(--font-naslov); font-size: 27px; line-height: 1.2; color: var(--zlatna-700); }
+.neo-zasto__kartice { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.neo-zasto__kartica {
+  display: flex; flex-direction: column; gap: 12px; padding: 32px 28px 30px;
+  background: var(--bela); border: 1px solid var(--neo-ivica); border-radius: 28px;
+}
+.neo-zasto__broj { font-family: var(--font-naslov); font-style: italic; font-size: 44px; line-height: 1; color: var(--neo-broj); }
+.neo-zasto__naslov { font-family: var(--font-naslov); font-size: 26px; line-height: 1.15; color: var(--neo-900); }
 .neo-zasto__tekst { color: var(--tekst-blag); }
 
 /* --- KAKO DELUJE (tamna) ----------------------------------------------------- */
@@ -152,15 +156,26 @@
 .neo-proces__foto.slika--prazna { min-height: 0; padding: 0; background: var(--neo-foto); }
 .neo-proces__foto .slika__opis { display: none; }  /* opis je u aria-label; krug je premali za tekst */
 .neo-proces__koraci { list-style: none; }
-.neo-proces__korak { position: relative; padding: 0 0 34px 40px; }
+.neo-proces__korak { position: relative; display: flex; gap: 24px; padding-bottom: 36px; }
 .neo-proces__korak:last-child { padding-bottom: 0; }
-/* Tačke na tankoj zlatnoj liniji (css/komponente/put.css) */
-.neo-proces__koraci { --put-boja: var(--zlatna-700); --put-podloga: var(--slonovaca); --put-sjaj: rgba(138, 106, 46, .34); }
-.neo-proces__tacka { position: absolute; left: 0; top: 5px; }
-.neo-proces__korak:not(:last-child)::after { content: ""; position: absolute; z-index: -1; left: 7px; top: 20px; bottom: -5px; width: 1px; background: var(--neo-ivica-dugmeta); }
-.neo-proces__oznaka { font-size: 15px; font-weight: 600; color: var(--zlatna-700); }
-.neo-proces__naslov { margin-top: 2px; font-family: var(--font-naslov); font-size: 27px; line-height: 1.2; color: var(--neo-900); }
-.neo-proces__tekst { max-width: 580px; margin-top: 6px; color: var(--tekst-blag); }
+/* Broj u krugu: prazan dok linija ne stigne, zatim taman sa zlatnim brojem (css/komponente/put.css) */
+.neo-proces__koraci { --put-boja: var(--zlatna-700); --put-podloga: var(--slonovaca); --put-osnova: #E8DCC4; --put-sjaj: rgba(138, 106, 46, .34); }
+.neo-proces__broj {
+  position: relative; flex-shrink: 0; width: 56px; height: 56px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--zlatna-700); font-family: var(--font-naslov); font-style: italic; font-size: 24px; line-height: 1;
+  transition: background .35s ease, color .35s ease, border-color .35s ease;
+}
+.neo-proces__broj.je-upaljena { background: var(--neo-900); border-color: var(--neo-900); color: var(--zlatna-500); }
+.neo-proces__broj .put-linija { background: var(--zlatna-500); }
+.neo-proces__sadrzaj { flex: 1; min-width: 0; padding-top: 6px; }
+.neo-proces__naslovi { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.neo-proces__naslov { font-family: var(--font-naslov); font-size: 27px; line-height: 1.15; color: var(--neo-900); }
+.neo-proces__oznaka {
+  padding: 3px 12px; border-radius: 999px; background: var(--neo-zlatna-meka); color: var(--neo-zlatna-tamna);
+  font-size: 13px; font-weight: 600;
+}
+.neo-proces__tekst { max-width: 560px; margin-top: 8px; color: var(--tekst-blag); }
 
 /* --- DA LI JE ZA VAS (#za-vas): upitnik --------------------------------------- */
 .neo-zavas { background: var(--bela); }
@@ -292,7 +307,8 @@
   .neo-zasto__vrh { display: block; margin-bottom: 0; }
   .neo-zasto__uvod { max-width: none; margin-top: 12px; font-size: 15px; }
   .neo-zasto__kartice { display: flex; flex-direction: column; gap: 12px; margin-top: 22px; }
-  .neo-zasto__kartica { gap: 3px; padding-top: 14px; }
+  .neo-zasto__kartica { gap: 8px; padding: 22px 20px; border-radius: 24px; }
+  .neo-zasto__broj { font-size: 38px; }
   .neo-zasto__naslov { font-size: 23px; }
   .neo-zasto__tekst { font-size: 15px; }
 
@@ -314,11 +330,12 @@
   .neo-proces__koordinator { margin-top: 6px; padding: 14px 16px; border-radius: 20px; }
   .neo-proces__foto { width: 52px; height: 52px; }
   .neo-proces__koraci { margin-top: 28px; }
-  .neo-proces__korak { padding: 0 0 22px 30px; }
-  .neo-proces__tacka { width: 13px; height: 13px; }
-  .neo-proces__korak:not(:last-child)::after { left: 6px; top: 18px; }
-  .neo-proces__oznaka { font-size: 14px; }
-  .neo-proces__naslov { margin-top: 1px; font-size: 21px; }
+  .neo-proces__korak { gap: 16px; padding-bottom: 28px; }
+  .neo-proces__broj { width: 44px; height: 44px; font-size: 21px; }
+  .neo-proces__sadrzaj { padding-top: 6px; }
+  .neo-proces__naslovi { display: block; }
+  .neo-proces__naslov { font-size: 23px; }
+  .neo-proces__oznaka { display: inline-block; margin-top: 6px; }
   .neo-proces__tekst { font-size: 15px; }
 
   /* Za vas */

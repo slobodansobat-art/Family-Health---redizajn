@@ -1,7 +1,7 @@
 /* PUT: linija sa tačkama koja se puni pri skrolovanju (JS: stranice/put.js)
    Lista ima atribut data-put, tačke klasu .put-tacka. Osnovna linija je na samoj stranici.
    Boje: --put-boja (tačka i linija), --put-podloga (prazna tačka), --put-sjaj (puls). */
-[data-put] { isolation: isolate; --put-boja: var(--ljubicasta-600); --put-podloga: var(--bela); --put-sjaj: rgba(102, 45, 145, .32); }
+:where([data-put]) { isolation: isolate; --put-boja: var(--ljubicasta-600); --put-podloga: var(--bela); --put-sjaj: rgba(102, 45, 145, .32); }
 .put-tacka {
   display: block; width: 15px; height: 15px; border-radius: 50%;
   border: 1.5px solid var(--put-boja); background: var(--put-podloga);
@@ -9,7 +9,11 @@
 }
 .put-tacka.je-upaljena { background: var(--put-boja); }
 .put-tacka.je-aktivna { animation: put-puls 2.4s ease-out infinite; }
+.put-osnova { position: absolute; z-index: -1; background: var(--put-osnova, var(--ljubicasta-200)); pointer-events: none; }
 .put-linija { position: absolute; background: var(--put-boja); pointer-events: none; }
+/* Boje oblasti: mint (Harmony), plava (Zdravo mama) */
+.put--mint { --put-boja: var(--mint-600); --put-osnova: var(--mint-200); --put-sjaj: rgba(31, 122, 110, .32); }
+.put--plava { --put-boja: #33447A; --put-osnova: #C9CFE2; --put-sjaj: rgba(51, 68, 122, .3); }
 @keyframes put-puls { 0% { box-shadow: 0 0 0 0 var(--put-sjaj); } 70%, 100% { box-shadow: 0 0 0 11px transparent; } }
 @media (prefers-reduced-motion: reduce) {
   .put-tacka { transition: none; }

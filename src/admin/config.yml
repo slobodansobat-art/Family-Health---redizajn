@@ -212,11 +212,6 @@ collections:
                 label: Preskoci na sadrzaj
                 required: false
                 widget: string
-              - name: korakOd
-                label: Oznaka koraka
-                required: false
-                widget: string
-                hint: "{n} = broj koraka, {N} = ukupno koraka"
               - name: sledeciKorak
                 label: Sledeći Korak
                 required: false

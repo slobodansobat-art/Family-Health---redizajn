@@ -296,8 +296,7 @@
 .lp-hvala__koraci { list-style: none; display: flex; flex-direction: column; gap: 20px; }
 .lp-hvala__koraci li { display: flex; gap: 14px; align-items: flex-start; }
 .lp-hvala__koraci li > span:last-child { display: flex; flex-direction: column; gap: 2px; }
-.lp-hvala__broj { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--ljubicasta-600); color: var(--ljubicasta-600); display: flex; align-items: center; justify-content: center; font-weight: 600; flex-shrink: 0; box-sizing: border-box; }
-.lp-hvala__broj--puno { background: var(--ljubicasta-600); color: var(--bela); }
+.lp-hvala__tacka { position: relative; flex-shrink: 0; margin-top: 6px; }
 .lp-hvala__korak-naslov { font-family: var(--font-naslov); font-size: 22px; line-height: 1.2; color: var(--ljubicasta-800); }
 .lp-hvala__korak-tekst { font-size: 15px; color: var(--tekst-blag); }
 .lp-hvala__desno { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 22px; }

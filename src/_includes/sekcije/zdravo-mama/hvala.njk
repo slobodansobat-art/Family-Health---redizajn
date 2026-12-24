@@ -35,10 +35,10 @@
 
     <div class="zm-hvala__kartica">
       <h2 class="zm-hvala__podnaslov">{{ d.sledi.naslov }}</h2>
-      <ol class="zm-hvala__koraci">
+      <ol class="zm-hvala__koraci put--plava" data-put="osnova sam">
         {%- for k in d.sledi.koraci %}
         <li>
-          <span class="zm-kako__broj" aria-hidden="true">{{ loop.index }}</span>
+          <span class="put-tacka zm-hvala__tacka" aria-hidden="true"></span>
           <span><strong class="zm-hvala__ime">{{ k.naslov }}</strong>
           {%- if k.tekstMobilni %}<span class="zm-hvala__opis samo-desktop">{{ k.tekst }}</span><span class="zm-hvala__opis samo-mobilni">{{ k.tekstMobilni }}</span>{% else %}<span class="zm-hvala__opis">{{ k.tekst }}</span>{% endif %}</span>
         </li>

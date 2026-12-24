@@ -5,10 +5,10 @@
 <section class="zm-kako" aria-labelledby="zm-kako-naslov">
   <div class="kontejner">
     <h2 id="zm-kako-naslov" class="zm-naslov zm-kako__naslov">{{ d.naslov }}</h2>
-    <ol class="zm-kako__koraci">
+    <ol class="zm-kako__koraci put--plava" data-put="osnova">
       {%- for k in d.koraci %}
       <li class="zm-kako__korak">
-        <span class="zm-kako__broj" aria-hidden="true">{{ loop.index }}</span>
+        <span class="put-tacka zm-kako__tacka" aria-hidden="true"></span>
         <span class="zm-kako__tekstovi">
           <strong class="zm-kako__ime">{{ k.naslov }}</strong>
           {%- if k.tekstMobilni %}

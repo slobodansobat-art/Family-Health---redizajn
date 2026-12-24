@@ -14,10 +14,10 @@
 .hvala__kartica { flex: 1 1 420px; min-width: 0; background: var(--bela); border-radius: 32px; padding: 32px 34px 18px; }
 .hvala__podnaslov { color: var(--ljubicasta-800); margin-bottom: 8px; font-size: 28px; }
 .hvala__koraci { list-style: none; }
-.hvala__koraci li { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-top: 1px solid var(--linija-svetla); }
+.hvala__koraci li { display: flex; gap: 16px; align-items: flex-start; padding: 14px 0; }
 .hvala__koraci strong { display: block; font-weight: 600; color: var(--ljubicasta-800); }
 .hvala__koraci li > span:last-child > span { color: var(--tekst-blag); }
-.hvala__broj { flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--ljubicasta-50); color: var(--ljubicasta-600); display: flex; align-items: center; justify-content: center; font-weight: 600; }
+.hvala__tacka { position: relative; flex-shrink: 0; margin-top: 5px; }
 
 @media (max-width: 959px) {
   .hvala__mreza { padding-block: 40px 48px; gap: 32px; }

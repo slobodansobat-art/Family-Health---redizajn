@@ -1,5 +1,5 @@
 {#- SYMPHONY · "Od poziva do nalaza": četiri kartice postupka
-    Desktop: ikonica u kartici. Mobilni: redni broj u krugu umesto ikonice.
+    Desktop: ikonica u kartici. Mobilni: linija sa tačkama umesto ikonica.
     Sadržaj: stranice.symphony.proces   ·   Stil: css/stranice/symphony.css -#}
 {%- set d = stranice.symphony.proces -%}
 {#- Ikonice koraka (ključ iz JSON-a: telefon | kuca | epruveta | nalaz) -#}
@@ -14,11 +14,11 @@
 {%- endmacro %}
 <section class="symphony-proces kontejner" aria-labelledby="symphony-proc">
   <h2 id="symphony-proc" class="naslov-m symphony-naslov symphony-proces__naslov">{{ d.naslov }}</h2>
-  <ol class="symphony-proces__lista">
+  <ol class="symphony-proces__lista" data-put="osnova mobilni">
     {%- for k in d.koraci %}
     <li class="symphony-proces__korak{% if k.istaknuto %} symphony-proces__korak--istaknuto{% endif %}">
       {{ ikonica(k.ikonica) }}
-      <span class="symphony-proces__broj" aria-hidden="true">{{ loop.index }}</span>
+      <span class="put-tacka symphony-proces__tacka" aria-hidden="true"></span>
       <span class="symphony-proces__tekst"><strong>{{ k.naslov }}</strong><span>{{ k.tekst }}</span></span>
     </li>
     {%- endfor %}

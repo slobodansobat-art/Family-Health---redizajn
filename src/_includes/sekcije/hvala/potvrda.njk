@@ -21,9 +21,9 @@
     </div>
     <div class="hvala__kartica">
       <h2 class="naslov-s hvala__podnaslov">{{ d.sledi.naslov }}</h2>
-      <ol class="hvala__koraci">
+      <ol class="hvala__koraci" data-put="osnova sam">
         {%- for k in d.sledi.koraci %}
-        <li><span class="hvala__broj" aria-hidden="true">{{ loop.index }}</span><span><strong>{{ k.naslov }}</strong>{% if k.tekstMobilni %}<span class="samo-desktop">{{ k.tekst }}</span><span class="samo-mobilni">{{ k.tekstMobilni }}</span>{% else %}<span>{{ k.tekst }}</span>{% endif %}</span></li>
+        <li><span class="put-tacka hvala__tacka" aria-hidden="true"></span><span><strong>{{ k.naslov }}</strong>{% if k.tekstMobilni %}<span class="samo-desktop">{{ k.tekst }}</span><span class="samo-mobilni">{{ k.tekstMobilni }}</span>{% else %}<span>{{ k.tekst }}</span>{% endif %}</span></li>
         {%- endfor %}
       </ol>
     </div>

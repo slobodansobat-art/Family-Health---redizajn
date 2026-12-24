@@ -177,7 +177,7 @@
 .symphony-proces__korak { background: var(--ljubicasta-25); border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
 .symphony-proces__korak--istaknuto { background: var(--ljubicasta-50); }
 .symphony-proces__ikonica { color: var(--ljubicasta-600); flex-shrink: 0; }
-.symphony-proces__broj { display: none; }
+.symphony-proces__tacka { display: none; }
 .symphony-proces__tekst { display: flex; flex-direction: column; gap: 8px; }
 .symphony-proces__tekst strong { font-weight: 600; color: var(--ljubicasta-800); }
 .symphony-proces__tekst span { color: var(--tekst-blag); font-size: 15px; }
@@ -305,14 +305,10 @@
   /* Proces: redni broj umesto ikonice */
   .symphony-proces { padding-top: 34px; padding-bottom: 0; }
   .symphony-proces__naslov { margin-bottom: 14px; }
-  .symphony-proces__lista { display: flex; flex-direction: column; gap: 8px; }
-  .symphony-proces__korak { flex-direction: row; align-items: flex-start; gap: 14px; border-radius: 18px; padding: 14px 16px; }
+  .symphony-proces__lista { display: flex; flex-direction: column; gap: 20px; }
+  .symphony-proces__korak { flex-direction: row; align-items: flex-start; gap: 16px; border-radius: 0; padding: 0; background: none; }
   .symphony-proces__ikonica { display: none; }
-  .symphony-proces__broj {
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-    width: 32px; height: 32px; border-radius: 50%; background: var(--ljubicasta-600); color: var(--bela);
-    font-weight: 600; font-size: 14px;
-  }
+  .symphony-proces__tacka { display: block; position: relative; flex-shrink: 0; width: 13px; height: 13px; margin-top: 6px; }
   .symphony-proces__tekst { display: block; }
   .symphony-proces__tekst strong { display: block; }
   .symphony-proces__tekst span { font-size: 14px; }

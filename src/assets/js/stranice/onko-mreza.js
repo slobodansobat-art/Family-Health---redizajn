@@ -27,9 +27,12 @@
     }
     var K = [kugla('#FFFFFF', '#F1EAF8', '#A996C4'), kugla('#FFFFFF', '#D6C8EA', '#6E4A99'), kugla('#F7F0FF', '#B790DD', '#5A2F86'), kugla('#FFF6F9', '#E6C2D3', '#8A4A70')];
     var KZ = kugla('#FFFBEF', '#F0C877', '#9A6A1E'), SJ = ['236,228,246', '197,181,217', '183,144,221', '230,194,211'], ZL = '240,200,119';
+    // Izlazak iz jezgra: svaka tačka ima svoj trenutak, brzinu, smer i nagib putanje, pa se ne kreću kao jedan krug.
+    // Krajnja mesta su ista za sve (kad je e = 1, sva odstupanja nestaju).
+    function sl(i, k) { var x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); }
     var P = T.map(function (q, i) {
-      var r = Math.sqrt(q[0] * q[0] + q[1] * q[1]), a = Math.atan2(q[1], q[0]);
-      return { r: r, a: a, v: q[2], k: q[3], nit: q[4], z: Math.sin(i * 12.9898) * 0.9, f: (i * 2.399) % 6.283, kas: 0.35 + 0.55 * ((a + Math.PI) / 6.2832), spin: 5.4 + r / 260, zl: 0 };
+      var r = Math.sqrt(q[0] * q[0] + q[1] * q[1]), a = Math.atan2(q[1], q[0]), kas = 0.25 + 1.35 * sl(i, 1);
+      return { r: r, a: a, v: q[2], k: q[3], nit: q[4], z: Math.sin(i * 12.9898) * 0.9, f: (i * 2.399) % 6.283, kas: kas, tr: 4.35 - kas - 0.7 * sl(i, 2), spin: (sl(i, 3) < 0.3 ? -1 : 1) * (1.7 + 4.6 * sl(i, 4)), osa: 6.283 * sl(i, 5), sp: 0.25 + 0.5 * sl(i, 6), tal: 0.35 + 0.5 * sl(i, 7), zl: 0 };
     });
     var izbor = []; P.forEach(function (p, i) { if (p.nit && p.v >= 5 && p.r > 85 && T.every(function (q, j) { return j === i || Math.hypot(q[0] - T[i][0], q[1] - T[i][1]) > p.v + q[2] + 17; })) izbor.push(i); });
     izbor.sort(function (x, y) { return (x * 7) % 11 - (y * 7) % 11; });
@@ -41,8 +44,10 @@
       var cx = W / 2, cy = H / 2, s = Math.min(H / 2 - 8, W / 2 - 10) / 240, okret = t * 0.045, nj = Math.sin(t * 0.22) * 0.3;
       // Mesto tačke; e je koliko se odvila iz sredine
       function mesto(p, e) {
-        var a = p.a - p.spin * (1 - e) + okret, r = p.r * e * (1 + 0.018 * Math.sin(t * 0.8 + p.f)), z = p.z * r * 0.55;
-        var x = Math.cos(a) * r, y = Math.sin(a) * r + Math.cos(t * 0.6 + p.f) * 1.6 * e;
+        var o = 1 - e, a = p.a - p.spin * o + p.tal * Math.sin(e * 7 + p.f) * o + okret;
+        var r = p.r * e * (1 + 0.018 * Math.sin(t * 0.8 + p.f) + p.tal * 1.5 * e * o * Math.sin(e * 9 + p.f * 2)), z = p.z * r * 0.55;
+        var x = Math.cos(a) * r, y = Math.sin(a) * r, co = Math.cos(p.osa), si = Math.sin(p.osa), sp = (y * co - x * si) * p.sp * o * (1 + e);
+        x += sp * si; y += Math.cos(t * 0.6 + p.f) * 1.6 * e - sp * co;
         var x2 = x * Math.cos(nj) + z * Math.sin(nj), z2 = z * Math.cos(nj) - x * Math.sin(nj), d = 1 + z2 / 900;
         return { x: cx + x2 * s * d, y: cy + y * s * d, d: d, z: z2 };
       }
@@ -50,7 +55,7 @@
       var tk = t - ULAZ - 1.4, ko = -1, u = 0;
       if (tk > 0) { ko = izbor[Math.floor(tk / KRUG) % izbor.length]; u = tk % KRUG; }
       var pali = ko >= 0 ? meko(u / 0.9) * (1 - meko((u - KRUG + 0.9) / 0.9)) : 0;
-      var M = P.map(function (p, i) { var e = meko((t - p.kas) / ULAZ), m = mesto(p, e); m.e = e; m.i = i; return m; });
+      var M = P.map(function (p, i) { var e = meko((t - p.kas) / p.tr), m = mesto(p, e); m.e = e; m.i = i; return m; });
       // Blag sjaj iza svega
       var ul = meko(t / 1.6);
       g = ctx.createRadialGradient(cx, cy, 0, cx, cy, 235 * s); g.addColorStop(0, rgba('162,123,201', 0.26 * ul)); g.addColorStop(0.5, rgba('130,90,175', 0.09 * ul)); g.addColorStop(1, rgba('130,90,175', 0));
@@ -58,7 +63,7 @@
       // Niti: izrastu iz jezgra kad tačka stigne na mesto, pa njima povremeno prođe svetlo
       ctx.lineCap = 'round';
       for (i = 0; i < P.length; i++) {
-        p = P[i]; if (!p.nit) continue; var m = M[i], n = meko((t - p.kas - ULAZ * 0.62) / 1.5); if (n <= 0) continue;
+        p = P[i]; if (!p.nit) continue; var m = M[i], n = meko((t - p.kas - p.tr * 0.7) / 1.5); if (n <= 0) continue;
         var ex = cx + (m.x - cx) * n, ey = cy + (m.y - cy) * n, zz = i === ko ? pali : 0;
         g = ctx.createLinearGradient(cx, cy, m.x, m.y); g.addColorStop(0, rgba('255,255,255', 0.3)); g.addColorStop(1, rgba(SJ[p.k], 0.13));
         ctx.strokeStyle = g; ctx.lineWidth = 0.8; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(ex, ey); ctx.stroke();
@@ -78,7 +83,7 @@
         if (m.e < 0.995) {
           var pre = m; ctx.lineCap = 'butt';
           for (var k = 1; k <= 9; k++) {
-            var e2 = meko((t - k * 0.03 - p.kas) / ULAZ), w = mesto(p, e2);
+            var e2 = meko((t - k * 0.04 - p.kas) / p.tr), w = mesto(p, e2);
             ctx.strokeStyle = rgba(SJ[p.k], 0.34 * vid * (1 - k / 10)); ctx.lineWidth = Math.max(0.5, vel * 1.3 * (1 - k / 10)); ctx.beginPath(); ctx.moveTo(pre.x, pre.y); ctx.lineTo(w.x, w.y); ctx.stroke(); pre = w;
           }
           ctx.lineCap = 'round';

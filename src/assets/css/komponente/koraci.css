@@ -19,7 +19,7 @@
 .koraci--zlatna { --k-akcent: var(--zlatna-700); --k-tamna: var(--neo-900); --k-meka: #F1E6D0; --k-staza: #E9DFCB; --k-panel: var(--slonovaca); }
 
 .koraci__levo { flex: .8 1 320px; min-width: 0; position: relative; }
-.koraci__linija, .koraci__ispuna { position: absolute; left: 21px; top: 44px; width: 3px; border-radius: 2px; }
+.koraci__linija, .koraci__ispuna { position: absolute; left: 7.5px; top: 44px; width: 2px; border-radius: 2px; }
 .koraci__linija { height: calc((var(--broj-koraka) - 1) * var(--k-visina)); background: var(--k-staza); }
 .koraci__ispuna { height: calc(var(--aktivan) * var(--k-visina)); background: var(--k-akcent); transition: height .55s cubic-bezier(.4, 0, .2, 1); }
 .koraci__lista { list-style: none; position: relative; }
@@ -27,15 +27,14 @@
   width: 100%; height: var(--k-visina); display: flex; align-items: center; gap: 20px;
   background: transparent; border: 0; padding: 0; text-align: left; color: var(--tekst);
 }
+/* Tačka na liniji (bez broja). Desktop: linija prati izabrani korak. Mobilni: puni se pri skrolu (put.js). */
 .koraci__broj {
-  flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-weight: 600; font-size: 16px;
-  background: var(--bela); color: var(--tekst-blag); border: 2px solid var(--k-staza);
-  transition: background .3s ease, border-color .3s ease, box-shadow .3s ease, color .3s ease;
+  --put-boja: var(--k-akcent); --put-podloga: var(--bela); --put-osnova: var(--k-staza); --put-sjaj: var(--k-meka);
+  position: relative; flex-shrink: 0; width: 17px; height: 17px;
+  transition: background .3s ease, box-shadow .3s ease;
 }
-.koraci__stavka.je-zavrsen .koraci__broj { background: var(--k-akcent); border-color: var(--k-akcent); color: var(--bela); }
-.koraci__stavka.je-aktivan .koraci__broj { background: var(--k-akcent); border-color: var(--k-akcent); color: var(--bela); box-shadow: 0 0 0 6px var(--k-meka); }
+.koraci__stavka.je-zavrsen .koraci__broj { background: var(--k-akcent); }
+.koraci__stavka.je-aktivan .koraci__broj { background: var(--k-akcent); box-shadow: 0 0 0 6px var(--k-meka); }
 .koraci__naslovi { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .koraci__naslov { font-family: var(--font-naslov); font-size: 23px; line-height: 1.15; color: var(--tekst-blag); transition: color .3s ease; }
 .koraci__stavka.je-aktivan .koraci__naslov, .koraci__stavka.je-zavrsen .koraci__naslov { color: var(--k-tamna); }
@@ -86,25 +85,23 @@ html:not(.js) .koraci__panel + .koraci__panel { margin-top: 16px; }
 /* --- Mobilni: harmonika --------------------------------------------------- */
 @media (max-width: 959px) {
   .koraci { display: block; }
-  .koraci__linija { left: 17px; top: 28px; height: calc(100% - 56px); }
-  .koraci__ispuna, .js .koraci__paneli { display: none; }
+  .koraci__linija, .koraci__ispuna, .js .koraci__paneli { display: none; }
   html:not(.js) .koraci__paneli { margin-top: 12px; }
   html:not(.js) .koraci__panel { padding: 22px; border-radius: 24px; gap: 16px; }
   html:not(.js) .koraci__ilustracija { width: 96px; height: 96px; }
   html:not(.js) .koraci__ilustracija svg { max-width: 64px; max-height: 64px; }
   html:not(.js) .koraci__glava { font-size: 24px; }
-  .koraci__dugme { height: auto; padding: 10px 0; gap: 14px; }
-  .koraci__broj { width: 36px; height: 36px; font-size: 14px; border-color: var(--k-akcent); color: var(--k-akcent); position: relative; }
+  .koraci__dugme { height: auto; padding: 10px 0; gap: 16px; }
+  .koraci__broj { width: 13px; height: 13px; }
   .koraci__stavka.je-aktivan .koraci__broj { box-shadow: none; }
-  .koraci__stavka.je-zavrsen .koraci__broj { background: var(--bela); color: var(--k-akcent); }
-  .koraci__stavka.je-otvoren .koraci__broj { background: var(--k-akcent); color: var(--bela); }
+  .koraci__stavka.je-aktivan .koraci__broj:not(.je-upaljena), .koraci__stavka.je-zavrsen .koraci__broj:not(.je-upaljena) { background: var(--put-podloga); }
   .koraci__naslov { flex: 1; font-size: 20px; color: var(--k-tamna); }
   .koraci__podnaslov { font-size: 13px; }
   .koraci__naslovi { flex: 1; }
   .koraci__plus { display: block; color: var(--k-akcent); transition: transform .3s ease; }
   .koraci__dugme[aria-expanded="true"] .koraci__plus { transform: rotate(45deg); }
   /* panel premešten u listu (JS) */
-  .koraci__lista .koraci__panel { display: block; padding: 0 0 12px 50px; background: none; border-radius: 0; animation: none; }
+  .koraci__lista .koraci__panel { display: block; padding: 0 0 12px 29px; background: none; border-radius: 0; animation: none; }
   .koraci__lista .koraci__ilustracija, .koraci__lista .koraci__oznaka, .koraci__lista .koraci__glava, .koraci__lista .koraci__dalje { display: none; }
   .koraci__lista .koraci__sadrzaj { gap: 8px; font-size: 15px; color: var(--tekst-blag); }
   .koraci__lista .koraci__cinjenice li { font-size: 14px; }

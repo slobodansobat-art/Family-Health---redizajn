@@ -1,5 +1,6 @@
 {#- CANCER NEO · Proces (#proces): koordinator levo (lepljiv na desktopu),
-    vremenska linija od pet koraka desno.
+    vremenska linija od pet koraka desno (linija se puni pri skrolu, put.js).
+    Jedina stranica na kojoj koraci imaju brojeve (premium izgled).
     Sadržaj: stranice.cancerNeo.proces   ·   Stil: css/stranice/cancer-neo.css (PROCES) -#}
 {%- from "makroi/osnovni.njk" import slika -%}
 {%- set d = stranice.cancerNeo.proces -%}
@@ -14,13 +15,17 @@
         <span><strong>{{ d.koordinator.ime }}</strong><span>{{ d.koordinator.uloga }}</span></span>
       </div>
     </div>
-    <ol class="neo-proces__koraci" data-put>
+    <ol class="neo-proces__koraci" data-put="osnova">
       {%- for k in d.koraci %}
       <li class="neo-proces__korak">
-        <span class="put-tacka neo-proces__tacka" aria-hidden="true"></span>
-        <p class="neo-proces__oznaka">{{ k.oznaka }}</p>
-        <h3 class="neo-proces__naslov">{{ k.naslov }}</h3>
-        <p class="neo-proces__tekst">{{ k.tekst }}</p>
+        <span class="put-tacka neo-proces__broj" aria-hidden="true">{{ loop.index }}</span>
+        <div class="neo-proces__sadrzaj">
+          <div class="neo-proces__naslovi">
+            <h3 class="neo-proces__naslov">{{ k.naslov }}</h3>
+            <span class="neo-proces__oznaka">{{ k.oznaka }}</span>
+          </div>
+          <p class="neo-proces__tekst">{{ k.tekst }}</p>
+        </div>
       </li>
       {%- endfor %}
     </ol>
