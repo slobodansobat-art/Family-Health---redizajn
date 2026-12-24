@@ -7079,18 +7079,16 @@ collections:
                     required: false
                   - name: cena
                     label: Cena
+                    widget: hidden
                     required: false
-                    widget: number
-                    value_type: int
                   - name: brojRata
                     label: Broj rata
+                    widget: hidden
                     required: false
-                    widget: number
-                    value_type: int
                   - name: rateTekst
                     label: Rate Tekst
                     required: false
-                    widget: string
+                    widget: text
                   - name: rateTekstMobilni
                     label: Rate Tekst (telefon)
                     widget: hidden
@@ -7105,9 +7103,8 @@ collections:
                     required: false
                   - name: popust
                     label: Popust
+                    widget: hidden
                     required: false
-                    widget: number
-                    value_type: int
                   - name: popustTekst
                     label: Popust Tekst
                     required: false

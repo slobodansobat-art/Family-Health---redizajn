@@ -68,7 +68,9 @@ const RECNIK = {
 const POSEBNO = {
   "stranice/harmony/paketi/stavke/cena": { widget: "hidden" },
   "stranice/symphony/cena/cena": { widget: "hidden" },
-  "stranice/trudnoca/maticne/cena": { widget: "hidden" },
+  "stranice/trudnoca/maticne/kartica/cena": { widget: "hidden" },
+  "stranice/trudnoca/maticne/kartica/brojRata": { widget: "hidden" },
+  "stranice/trudnoca/maticne/kartica/popust": { widget: "hidden" },
   "stranice/trudnoca/testovi/paketi/cena": { hint: "Jedino mesto za cenu testa: odavde ide na sve stranice, desktop i telefon." },
   "stranice/maticne-celije/paketi/stavke/cena": { hint: "Jedino mesto za cenu paketa: odavde ide na sve stranice, osim prodajne (akcija)." },
   "podesavanja/kontakt/viberLink": { label: "Viber link", hint: "Oblik: viber://chat?number=%2B381… (broj bez nule, %2B je znak +)" },

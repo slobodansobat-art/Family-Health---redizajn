@@ -65,7 +65,7 @@
   <link rel="stylesheet" href="/assets/css/glavni.css?v={{ izrada.verzija }}">
   {#- Desktop stil stranica; blog ga koristi i na telefonu #}
   <link rel="stylesheet" href="/assets/css/stranice.css?v={{ izrada.verzija }}"{% if mob %} media="(min-width: 960px), print"{% endif %}>
-  <link rel="stylesheet" href="/assets/css/mobilni.css?v={{ izrada.verzija }}" media="screen and (max-width: 959px)">
+  <link rel="stylesheet" href="/assets/css/mobilni.css?v={{ izrada.verzija }}" media="(max-width: 959px)">
   {%- if page.url == "/" %}
   {% include "partials/schema.njk" %}
   {%- endif %}

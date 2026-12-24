@@ -34,12 +34,13 @@ export function podaci() {
     },
     oznake: {
       telefon: k.telefon, mobilni: k.mobilni, telefonLekari: k.lekari, telefonGinekolozi: k.ginekolozi, email: k.email,
+      telefonLink: k.telefonLink, lekariLink: k.lekariLink, ginekoloziLink: k.ginekoloziLink, satiOdDo: "od " + k.radnoVreme.replace(/^\D+/, "").replace("–", " do "),
       adresa: k.adresa, mesto: k.mesto, radnoVreme: k.radnoVreme, radnoVremeSati: k.radnoVreme.replace(/^\D+/, ""), rataSymphony: formatirajEvre(cena("Symphony") / 3),
       cenaTrio: formatirajEvre(cena("Trio")), cenaKvartet: formatirajEvre(cena("Kvartet")), cenaPlus: formatirajEvre(cena("Plus")), cenaSymphony: formatirajEvre(cena("Symphony")),
       cenaMaticne: formatirajEvre(paket20), rataMaticne: formatirajEvre(paket20 / rata), cenaMaticnePopust: formatirajEvre(paket20 - popust), rataMaticnePopust: formatirajEvre((paket20 - popust) / rata),
       cenaAkcija: lp.cena.cena, ustedaAkcija: lp.cena.usteda, cenaSet: formatirajEvre(set), popustPrenatalni: formatirajEvre(popust), cenaToti: formatirajEvre(mc.toti.cena),
     },
-    veze: { "@telefonLink": k.telefonLink, "@mobilniLink": k.mobilniLink, "@email": k.email, "@viberLink": k.viberLink },
+    veze: { "@telefonLink": k.telefonLink, "@mobilniLink": k.mobilniLink, "@lekariLink": k.lekariLink, "@ginekoloziLink": k.ginekoloziLink, "@telefon": k.telefon, "@email": k.email, "@viberLink": k.viberLink },
   };
 }
 

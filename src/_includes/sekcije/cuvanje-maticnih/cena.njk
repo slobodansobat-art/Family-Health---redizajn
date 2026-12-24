@@ -10,7 +10,7 @@
   </div>
   <div class="lp-ponuda__kartica">
     {%- set ak = stranice.cuvanjeMaticnihCelija.akcija %}
-    <span class="lp-ponuda__oznaka">{{ ak.naziv if (ak and ak.ukljuceno and ak.naziv) else d.oznaka }}</span>
+    <span class="lp-ponuda__oznaka" data-bez-akcije="{{ d.oznaka }}">{{ ak.naziv if (ak and ak.ukljuceno and ak.naziv) else d.oznaka }}</span>
     <p class="lp-ponuda__paket">{{ d.paket }}</p>
     <div class="lp-ponuda__cena">
       {{ cena(d, "lp-cena--velika") }}

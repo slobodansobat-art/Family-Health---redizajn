@@ -342,8 +342,8 @@
       "tekst": "Direktna linija za lekare,"
     },
     {
-      "id": "t4f0da3",
-      "tekst": "radnim danom od 8 do 16 h"
+      "id": "t90aa76",
+      "tekst": "radnim danom {satiOdDo}"
     },
     {
       "id": "tf0a687",

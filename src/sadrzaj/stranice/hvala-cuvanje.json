@@ -12,7 +12,7 @@
       "koraci": [
         {
           "naslov": "Pozivamo vas",
-          "tekst": "Javljamo se radnim danima od 8 do 16 h, sa broja 011 43 87 752."
+          "tekst": "Javljamo se radnim danima {satiOdDo}, sa broja {telefon}."
         },
         {
           "naslov": "Besplatna konsultacija",

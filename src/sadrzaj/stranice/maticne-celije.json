@@ -2,7 +2,7 @@
   "_naziv": "Matične ćelije",
   "seo": {
     "naslov": "Matične ćelije iz pupčanika – Cells4Life | Family Health",
-    "opis": "Čuvanje matičnih ćelija iz krvi pupčanika u banci Cells4Life, uz TotiCyte obradu. 1.980 € ili 12 rata po 165 € bez kamate. Izračunajte cenu i rok odluke."
+    "opis": "Čuvanje matičnih ćelija iz krvi pupčanika u banci Cells4Life, uz TotiCyte obradu. {cenaMaticne} ili 12 rata po {rataMaticne} bez kamate. Izračunajte cenu i rok odluke."
   },
   "hero": {
     "putanja": { "roditeljTekst": "Trudnoća i beba", "roditeljLink": "/trudnoca-i-beba/", "trenutna": "Matične ćelije" },
@@ -44,7 +44,7 @@
       { "pitanje": "Gde se čuva i šta ako banka propadne?", "istaknuto": "2 lokacije", "istaknutoOpis": "uz osiguranje za slučaj bankrota", "odgovor": "Banka Cells4Life u Velikoj Britaniji čuva delove uzorka na dve lokacije. Banka i sama potpisuje vaš ugovor i osigurana je za slučaj bankrota." },
       { "pitanje": "Po kojim standardima radi banka?", "istaknuto": "HTA", "istaknutoOpis": "britanska licenca", "odgovor": "Obrada i čuvanje uz licencu britanske agencije HTA." },
       { "pitanje": "Da li je slanje uzorka iz Srbije zakonito?", "istaknuto": "Dozvola", "istaknutoOpis": "pribavljamo je mi, u vaše ime", "odgovor": "Za iznošenje uzorka iz zemlje potrebna je dozvola. Pribavljamo je mi. Taksa se plaća posebno, a iznos navodimo unapred, bez iznenađenja." },
-      { "pitanje": "Kada i koliko tačno plaćam?", "istaknuto": "12 rata", "istaknutoOpis": "bez kamate, kad stigne sertifikat", "odgovor": "Set od 120 € plaćate pri preuzimanju, a paket tek kada stigne sertifikat, odjednom ili u 12 rata bez kamate. Sve stavke vidite u kalkulatoru ispod." }
+      { "pitanje": "Kada i koliko tačno plaćam?", "istaknuto": "12 rata", "istaknutoOpis": "bez kamate, kad stigne sertifikat", "odgovor": "Set od {cenaSet} plaćate pri preuzimanju, a paket tek kada stigne sertifikat, odjednom ili u 12 rata bez kamate. Sve stavke vidite u kalkulatoru ispod." }
     ]
   },
   "rok": {
@@ -77,7 +77,7 @@
     "uvod": "Vi treba samo da ponesete set u porodilište. Sve ostalo organizujemo mi.",
     "stavke": [
       { "podnaslov": "Tokom trudnoće", "naslov": "Konsultacije i ugovor", "glava": "Besplatan razgovor, pa ugovor", "tekst": "Na konsultacijama sa lekarom prolazimo kroz anamnezu, pakete i sva vaša pitanja. Ugovor potpisujete vi, Family Health i banka Cells4Life.", "cinjenice": ["Prvi razgovor je besplatan", "Ugovor potpisuje i sama banka"], "ilustracija": "maticne-celije/ugovor" },
-      { "podnaslov": "Pre porođaja", "naslov": "Preuzimate NanoCool set", "glava": "Set čeka spreman, uz torbu za porodilište", "tekst": "NanoCool set služi za prikupljanje i transport i čuva uzorak na pravoj temperaturi sve do laboratorije. Plaćate ga pri preuzimanju, 120 €.", "cinjenice": ["Set nosite sa sobom u porodilište", "Plaća se pri preuzimanju, pre porođaja"], "ilustracija": "maticne-celije/set", "ilustracijaOznake": ["NanoCool set"] },
+      { "podnaslov": "Pre porođaja", "naslov": "Preuzimate NanoCool set", "glava": "Set čeka spreman, uz torbu za porodilište", "tekst": "NanoCool set služi za prikupljanje i transport i čuva uzorak na pravoj temperaturi sve do laboratorije. Plaćate ga pri preuzimanju, {cenaSet}.", "cinjenice": ["Set nosite sa sobom u porodilište", "Plaća se pri preuzimanju, pre porođaja"], "ilustracija": "maticne-celije/set", "ilustracijaOznake": ["NanoCool set"] },
       { "podnaslov": "Porođaj", "naslov": "Prikupljanje krvi", "glava": "Bezbolno, posle presecanja pupčanika", "tekst": "Lekar ili babica prikuplja krv iz pupčanika, dok je još povezan sa posteljicom. Majka i beba ne osećaju ništa, a prikupljanje je moguće i kod carskog reza.", "cinjenice": ["U svim porodilištima u Srbiji", "Moguće i uz odloženo presecanje pupčanika"], "ilustracija": "maticne-celije/kesa" },
       { "podnaslov": "Isti dan", "naslov": "Kurir i avion", "glava": "Uzorak putuje istog dana", "tekst": "Javite nam se posle porođaja, a kurir preuzima set iz porodilišta. Uzorak avionom putuje u laboratoriju u Engleskoj. Dozvolu za iznošenje uzorka pribavljamo mi.", "cinjenice": ["Transport organizujemo mi", "Dozvola za iznošenje uzorka je uključena u proceduru"], "ilustracija": "maticne-celije/avion", "ilustracijaOznake": ["Srbija", "Engleska"] },
       { "podnaslov": "Posle obrade", "naslov": "Sertifikat", "glava": "Crno na belo: koliko je ćelija sačuvano", "tekst": "Posle obrade dobijate rezultate analiza i sertifikat o broju i kvalitetu sačuvanih ćelija. Tek tada plaćate paket.", "cinjenice": ["Paket plaćate kad stigne sertifikat", "Odjednom ili u 12 rata bez kamate"], "ilustracija": "maticne-celije/sertifikat" },
@@ -105,7 +105,7 @@
     "prenatalni": {
       "naziv": "Prenatalni test radim kod vas",
       "popust": 300,
-      "tekstMd": "Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija. [Koji test je za vas?](/trudnoca-i-beba/#vodic)",
+      "tekstMd": "Svaka trudnica koja kod nas uradi prenatalni test ostvaruje {popustPrenatalni} popusta na osnovnu cenu čuvanja matičnih ćelija. [Koji test je za vas?](/trudnoca-i-beba/#vodic)",
       "ukljucenNaPocetku": false
     },
     "ukljucenoNaslov": "Šta je uključeno u paket",

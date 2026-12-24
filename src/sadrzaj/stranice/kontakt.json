@@ -2,7 +2,7 @@
   "_naziv": "Kontakt",
   "seo": {
     "naslov": "Kontakt i ordinacija | Family Health",
-    "opis": "Ordinacija u Vladimira Popovića 6, Novi Beograd, radnim danima od 8 do 16 h. Telefon 011 43 87 752, mejl info@familyhealth.rs."
+    "opis": "Ordinacija: {adresa}, {mesto}, radnim danima {satiOdDo}. Telefon {telefon}, mejl {email}."
   },
   "hero": {
     "naslov": "Tu smo za vas.",

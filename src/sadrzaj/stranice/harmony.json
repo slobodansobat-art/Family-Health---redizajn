@@ -2,7 +2,7 @@
   "_naziv": "Harmony (prenatalni test)",
   "seo": {
     "naslov": "Harmony prenatalni test – cena i paketi | Family Health",
-    "opis": "Harmony test kompanije Roche: precizan skrining za trizomije 21, 18 i 13 iz krvi majke, od 490 €. Rezultat za 3 radna dana od prijema uzorka u laboratoriju."
+    "opis": "Harmony test kompanije Roche: precizan skrining za trizomije 21, 18 i 13 iz krvi majke, od {cenaTrio}. Rezultat za 3 radna dana od prijema uzorka u laboratoriju."
   },
   "hero": {
     "putanja": [
@@ -73,7 +73,7 @@
     },
     "dugme": { "tekst": "Zakažite vađenje krvi", "link": "#kontakt" },
     "napomenaMobilniMd": "**Kombinovani (double) test se radi uvek.** Prenatalni test ga dopunjuje, ali ne zamenjuje.",
-    "popustMd": "**300 € popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi) [Niste sigurni koji test? Vodič kroz izbor →](/trudnoca-i-beba/#vodic)"
+    "popustMd": "**{popustPrenatalni} popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje {popustPrenatalni} popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi) [Niste sigurni koji test? Vodič kroz izbor →](/trudnoca-i-beba/#vodic)"
   },
   "koraci": {
     "naslov": "Kako izgleda testiranje",

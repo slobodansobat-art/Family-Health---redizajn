@@ -37,7 +37,7 @@
     "oznakaSledeci": "Sledeći korak",
     "faze": [
       { "kada": "11–14. nedelja", "naslov": "Kombinovani (double) test", "tekst": "Obavezan pregled kod ginekologa: ultrazvuk bebe i krv." },
-      { "kada": "Uz kombinovani test", "naslov": "Prenatalni test", "tekst": "Harmony ili Symphony, iz krvi, od 10. nedelje. Od 490 €." },
+      { "kada": "Uz kombinovani test", "naslov": "Prenatalni test", "tekst": "Harmony ili Symphony, iz krvi, od 10. nedelje. Od {cenaTrio}." },
       { "kada": "Drugi trimestar", "naslov": "Škola za trudnice", "tekst": "Besplatna online predavanja lekara i psihologa." },
       { "kada": "Do 38. nedelje", "naslov": "Odluka o matičnim ćelijama", "tekst": "Potpisujete ugovor i dobijate set za porodilište." },
       { "kada": "Porođaj", "naslov": "Prikupljanje krvi iz pupčanika", "tekst": "Bezbolno za mamu i bebu. Kurir preuzima set." }
@@ -83,7 +83,7 @@
     "bezIzbora": "Izaberite paket u tabeli ili odgovorite na pitanja vodiča.",
     "bezIzboraMobilni": "Izaberite paket ili odgovorite na pitanja vodiča iznad.",
     "bezIzboraDugme": { "tekst": "Na vodič ↑", "link": "#vodic" },
-    "popustMd": "**300 € popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi)"
+    "popustMd": "**{popustPrenatalni} popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje {popustPrenatalni} popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi)"
   },
   "vodic": {
     "nadnaslov": "Vodič kroz izbor · 4 pitanja",
@@ -128,7 +128,7 @@
       "nedeljaPre": "Test možete uraditi od 10. nedelje, za {razlika}. Termin možete rezervisati već sada.",
       "nedeljaSada": "U {n}. nedelji ste: test možete uraditi već sada.",
       "rezultat": "Rezultat za {rok}.",
-      "popustMd": "**Uz ovaj test: 300 € popusta** na osnovnu cenu čuvanja matičnih ćelija.",
+      "popustMd": "**Uz ovaj test: {popustPrenatalni} popusta** na osnovnu cenu čuvanja matičnih ćelija.",
       "dugmeIzaberite": "Izaberite {paket} ↓",
       "dugme": { "tekst": "Zakažite", "link": "#kontakt" },
       "drugaOpcija": "Druga opcija"
@@ -174,15 +174,15 @@
       "tekstMobilni": "Prikupljanje, transport, obrada i čuvanje 20 godina u banci Cells4Life.",
       "cena": 1980,
       "brojRata": 12,
-      "rateTekst": "ili {broj} rata po {rata} bez kamate, uz sve Banca Intesa kartice. TotiCyte obrada +300 €.",
-      "rateTekstMobilni": "ili {broj} rata po {rata} bez kamate, uz Banca Intesa kartice. TotiCyte +300 €.",
+      "rateTekst": "ili {broj} rata po {rata} bez kamate, uz sve Banca Intesa kartice. TotiCyte obrada +{cenaToti}.",
+      "rateTekstMobilni": "ili {broj} rata po {rata} bez kamate, uz Banca Intesa kartice. TotiCyte +{cenaToti}.",
       "isticanje": "Paket plaćate tek kad stigne sertifikat o sačuvanim ćelijama.",
       "popust": 300,
       "popustTekst": "Uz prenatalni test kod nas: {cena} ({popust} popusta na osnovnu cenu).",
       "popustTekstMobilni": "Uz prenatalni test kod nas: {cena}.",
       "isticanjeMobilni": "Paket plaćate tek kad stigne sertifikat.",
-      "napomena": "Pored paketa: set za prikupljanje 120 € i državna taksa za iznošenje uzorka. Paketi i za 25, 30 i 50 godina.",
-      "napomenaMobilni": "Set 120 € i državna taksa plaćaju se posebno. Paketi i za 25, 30 i 50 godina.",
+      "napomena": "Pored paketa: set za prikupljanje {cenaSet} i državna taksa za iznošenje uzorka. Paketi i za 25, 30 i 50 godina.",
+      "napomenaMobilni": "Set {cenaSet} i državna taksa plaćaju se posebno. Paketi i za 25, 30 i 50 godina.",
       "dugme": { "tekst": "Izračunajte tačnu cenu", "link": "/maticne-celije/#paketi" }
     }
   },

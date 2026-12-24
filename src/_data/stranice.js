@@ -17,7 +17,10 @@ export default () => {
   const cena = (naziv) => stranice.trudnoca.testovi.paketi.find((p) => p.naziv === naziv).cena;
   for (const p of stranice.harmony.paketi.stavke) p.cena = cena(p.naziv.replace("Harmony ", ""));
   stranice.symphony.cena.cena = cena("Symphony");
-  stranice.trudnoca.maticne.cena = stranice.maticneCelije.paketi.stavke[0].cena;
+  const mc = stranice.maticneCelije.paketi, kartica = stranice.trudnoca.maticne.kartica;
+  kartica.cena = mc.stavke[0].cena;
+  kartica.brojRata = mc.obracun.brojRata;
+  kartica.popust = mc.prenatalni.popust;
   // Akcija kojoj je prošao rok ("vaziDo", uključivo) više se ne prikazuje
   const akcija = stranice.cuvanjeMaticnihCelija.akcija;
   const danas = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Belgrade" }).format(new Date());

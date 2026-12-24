@@ -32,7 +32,7 @@ function klasaZa(dekl) {
 const OZNAKE = [
   [/011 43 87 752/g, "{telefon}"], [/062 553 443/g, "{mobilni}"], [/062 554 860/g, "{telefonLekari}"],
   [/062 554 994/g, "{telefonGinekolozi}"], [/info@familyhealth\.rs/g, "{email}"],
-  [/Vladimira Popovića 6/g, "{adresa}"], [/Novi Beograd/g, "{mesto}"], [/Radnim danima 8–16[ \u00a0]h/g, "{radnoVreme}"], [/^8–16[ \u00a0]h$/, "{radnoVremeSati}"], [/(?<=danima )8–16[ \u00a0]h/g, "{radnoVremeSati}"],
+  [/Vladimira Popovića 6/g, "{adresa}"], [/Novi Beograd/g, "{mesto}"], [/Radnim danima 8–16[ \u00a0]h/g, "{radnoVreme}"], [/^8–16[ \u00a0]h$/, "{radnoVremeSati}"], [/od 8 do 16[ \u00a0]h/g, "{satiOdDo}"], [/(?<=danima )8–16[ \u00a0]h/g, "{radnoVremeSati}"],
 ];
 const CENE = [
   [/(?<![\d.,])490[ \u00a0]€/g, "{cenaTrio}"], [/(?<![\d.,])590[ \u00a0]€/g, "{cenaKvartet}"], [/(?<![\d.,])690[ \u00a0]€/g, "{cenaPlus}"],
@@ -106,8 +106,9 @@ function uvezi(strana) {
       if (stat.length) at.class = ((at.class ? at.class + " " : "") + klasaZa(stat));
       if (din.length) at.style = din.map((d) => d.trim()).join("; ");
     }
+    if (at["aria-label"]) at["aria-label"] = at["aria-label"].replace("011 43 87 752", "[[@telefon]]");
     if (at["href"] && /^tel:|^mailto:|^viber:/.test(at.href)) {
-      at.href = at.href.replace("tel:+381114387752", "tel:[[@telefonLink]]").replace("tel:+38162553443", "tel:[[@mobilniLink]]").replace("mailto:info@familyhealth.rs", "mailto:[[@email]]").replace(/^viber:.*$/, "[[@viberLink]]");
+      at.href = at.href.replace("tel:+381114387752", "tel:[[@telefonLink]]").replace("tel:+38162553443", "tel:[[@mobilniLink]]").replace("tel:+38162554860", "tel:[[@lekariLink]]").replace("tel:+38162554994", "tel:[[@ginekoloziLink]]").replace("mailto:info@familyhealth.rs", "mailto:[[@email]]").replace(/^viber:.*$/, "[[@viberLink]]");
     }
     return [ime, at, obradi(deca)];
   });

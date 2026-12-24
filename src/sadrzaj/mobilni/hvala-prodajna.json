@@ -10,8 +10,8 @@
       "tekst": "Hvala, primili smo vašu prijavu."
     },
     {
-      "id": "td54c73",
-      "tekst": "Zovemo vas u toku radnog dana, od 8 do 16 h, sa broja {telefon}. Razgovor ne obavezuje na ugovor."
+      "id": "t8dcbd1",
+      "tekst": "Zovemo vas u toku radnog dana, {satiOdDo}, sa broja {telefon}. Razgovor ne obavezuje na ugovor."
     },
     {
       "id": "t15f613",

@@ -6,8 +6,8 @@
   },
   "potvrda": {
     "naslov": "Hvala, primili smo vaš uput.",
-    "tekstMd": "Zovemo pacijenta istog radnog dana. Vi ne morate ništa da radite. Direktna linija za lekare: [062 554 860](tel:+38162554860).",
-    "tekstMdMobilni": "Zovemo pacijenta istog radnog dana. Direktna linija za lekare: [062 554 860](tel:+38162554860).",
+    "tekstMd": "Zovemo pacijenta istog radnog dana. Vi ne morate ništa da radite. Direktna linija za lekare: [{telefonLekari}](tel:{lekariLink}).",
+    "tekstMdMobilni": "Zovemo pacijenta istog radnog dana. Direktna linija za lekare: [{telefonLekari}](tel:{lekariLink}).",
     "dugmeGlavno": {
       "tekst": "Nazad na stranicu za lekare",
       "link": "/za-lekare/"
