@@ -1,5 +1,5 @@
 {#- ZA LEKARE · "Vaš deo / naš deo": tok od uputa do odluke
-    Desktop: lekar levo, Family Health desno, tačke na liniji u sredini (puna = korak lekara).
+    Desktop: lekar levo, Family Health desno, tačke na liniji u sredini (linija se puni pri skrolu, put.js).
     Mobilni: koraci jedan ispod drugog, sa oznakom "Vaš korak" / "Naš korak".
     Korak bez "vasTekst" je samo naš (i obrnuto).
     Sadržaj: stranice.zaLekare.tok  ·  Stil: css/stranice/za-lekare.css (.lekari-tok) -#}
@@ -15,10 +15,10 @@
         <span class="lekari-tok__strana lekari-tok__strana--vi">{{ d.oznakaVi }}</span>
         <span class="lekari-tok__strana lekari-tok__strana--mi">{{ d.oznakaMi }}</span>
       </div>
-      <ol class="lekari-tok__lista">
+      <ol class="lekari-tok__lista" data-put>
         {%- for s in d.koraci %}
-        <li class="lekari-tok__korak{% if s.vasTekst %} lekari-tok__korak--vas{% endif %}">
-          <span class="lekari-tok__broj" aria-hidden="true"></span>
+        <li class="lekari-tok__korak">
+          <span class="put-tacka lekari-tok__broj" aria-hidden="true"></span>
           <h3 class="lekari-tok__naslov">{{ s.naslov }}</h3>
           {%- if s.vasTekst %}
           <div class="lekari-tok__oblak lekari-tok__oblak--vas">

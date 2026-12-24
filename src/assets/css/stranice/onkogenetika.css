@@ -83,16 +83,12 @@
 .onko-proces__naslov { margin-bottom: 36px; font-size: 36px; color: var(--ljubicasta-800); }
 .onko-proces__napomena { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; margin-top: 48px; padding: 24px 28px; border-radius: 28px; background: var(--ljubicasta-50); color: var(--tekst); }
 .onko-proces__napomena p { flex: 1 1 480px; max-width: 760px; }
-/* Put: tačke na tankoj liniji; poslednja je puna */
+/* Put: tačke na tankoj liniji (css/komponente/put.css) */
 .onko-put { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); list-style: none; }
 .onko-put__korak { position: relative; padding: 34px 36px 0 0; }
 .onko-put__korak:last-child { padding-right: 0; }
-.onko-put__korak::before {
-  content: ""; position: absolute; left: 0; top: 0; width: 15px; height: 15px; border-radius: 50%;
-  border: 1.5px solid var(--ljubicasta-600); background: var(--bela);
-}
-.onko-put__korak:last-child::before { background: var(--ljubicasta-600); }
-.onko-put__korak:not(:last-child)::after { content: ""; position: absolute; left: 14px; right: 0; top: 7px; height: 1px; background: var(--ljubicasta-200); }
+.onko-put__tacka { position: absolute; left: 0; top: 0; }
+.onko-put__korak:not(:last-child)::after { content: ""; position: absolute; z-index: -1; left: 14px; right: 0; top: 7px; height: 1px; background: var(--ljubicasta-200); }
 .onko-put__oznaka { font-size: 15px; font-weight: 600; color: var(--ljubicasta-600); }
 .onko-put__naslov { margin: 4px 0 8px; font-family: var(--font-naslov); font-size: 26px; line-height: 1.2; color: var(--ljubicasta-800); }
 .onko-put__tekst { color: var(--tekst-blag); }
@@ -181,7 +177,7 @@
   .onko-put { display: block; }
   .onko-put__korak, .onko-put__korak:last-child { padding: 0 0 22px 30px; }
   .onko-put__korak:last-child { padding-bottom: 0; }
-  .onko-put__korak::before { top: 5px; width: 13px; height: 13px; }
+  .onko-put__tacka { top: 5px; width: 13px; height: 13px; }
   .onko-put__korak:not(:last-child)::after { left: 6px; right: auto; top: 18px; bottom: -5px; width: 1px; height: auto; }
   .onko-put__oznaka { font-size: 14px; }
   .onko-put__naslov { margin: 1px 0 4px; font-size: 21px; }

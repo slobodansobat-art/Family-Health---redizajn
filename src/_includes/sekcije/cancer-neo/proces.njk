@@ -14,9 +14,10 @@
         <span><strong>{{ d.koordinator.ime }}</strong><span>{{ d.koordinator.uloga }}</span></span>
       </div>
     </div>
-    <ol class="neo-proces__koraci">
+    <ol class="neo-proces__koraci" data-put>
       {%- for k in d.koraci %}
       <li class="neo-proces__korak">
+        <span class="put-tacka neo-proces__tacka" aria-hidden="true"></span>
         <p class="neo-proces__oznaka">{{ k.oznaka }}</p>
         <h3 class="neo-proces__naslov">{{ k.naslov }}</h3>
         <p class="neo-proces__tekst">{{ k.tekst }}</p>

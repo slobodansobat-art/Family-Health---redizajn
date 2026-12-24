@@ -1,4 +1,4 @@
-{#- ONKOGENETIKA · kako izgleda proces: linija sa tačkama, bez brojeva
+{#- ONKOGENETIKA · kako izgleda proces: linija sa tačkama, puni se pri skrolu (put.js)
     Desktop: četiri kolone na jednoj liniji. Mobilni: linija ide nadole.
     Sadržaj: stranice.onkogenetika.proces (podnaslov = kratka oznaka iznad naslova)
     Stil: css/stranice/onkogenetika.css (.onko-proces) -#}
@@ -6,9 +6,10 @@
 <section id="proces" class="onko-proces" aria-labelledby="onko-proces-naslov">
   <div class="kontejner">
     <h2 id="onko-proces-naslov" class="naslov-m onko-proces__naslov">{{ d.naslov }}</h2>
-    <ol class="onko-put">
+    <ol class="onko-put" data-put>
       {%- for k in d.koraci %}
       <li class="onko-put__korak">
+        <span class="put-tacka onko-put__tacka" aria-hidden="true"></span>
         <p class="onko-put__oznaka">{{ k.podnaslov }}</p>
         <h3 class="onko-put__naslov">{{ k.naslov }}</h3>
         <p class="onko-put__tekst">{{ k.tekst }}</p>

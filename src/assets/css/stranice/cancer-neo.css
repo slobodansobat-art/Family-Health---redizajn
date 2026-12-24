@@ -154,13 +154,10 @@
 .neo-proces__koraci { list-style: none; }
 .neo-proces__korak { position: relative; padding: 0 0 34px 40px; }
 .neo-proces__korak:last-child { padding-bottom: 0; }
-/* Tačke na tankoj zlatnoj liniji; poslednja je puna */
-.neo-proces__korak::before {
-  content: ""; position: absolute; left: 0; top: 5px; width: 15px; height: 15px; border-radius: 50%;
-  border: 1.5px solid var(--zlatna-700); background: var(--slonovaca);
-}
-.neo-proces__korak:last-child::before { background: var(--zlatna-700); }
-.neo-proces__korak:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: 20px; bottom: -5px; width: 1px; background: var(--neo-ivica-dugmeta); }
+/* Tačke na tankoj zlatnoj liniji (css/komponente/put.css) */
+.neo-proces__koraci { --put-boja: var(--zlatna-700); --put-podloga: var(--slonovaca); --put-sjaj: rgba(138, 106, 46, .34); }
+.neo-proces__tacka { position: absolute; left: 0; top: 5px; }
+.neo-proces__korak:not(:last-child)::after { content: ""; position: absolute; z-index: -1; left: 7px; top: 20px; bottom: -5px; width: 1px; background: var(--neo-ivica-dugmeta); }
 .neo-proces__oznaka { font-size: 15px; font-weight: 600; color: var(--zlatna-700); }
 .neo-proces__naslov { margin-top: 2px; font-family: var(--font-naslov); font-size: 27px; line-height: 1.2; color: var(--neo-900); }
 .neo-proces__tekst { max-width: 580px; margin-top: 6px; color: var(--tekst-blag); }
@@ -318,7 +315,7 @@
   .neo-proces__foto { width: 52px; height: 52px; }
   .neo-proces__koraci { margin-top: 28px; }
   .neo-proces__korak { padding: 0 0 22px 30px; }
-  .neo-proces__korak::before { width: 13px; height: 13px; }
+  .neo-proces__tacka { width: 13px; height: 13px; }
   .neo-proces__korak:not(:last-child)::after { left: 6px; top: 18px; }
   .neo-proces__oznaka { font-size: 14px; }
   .neo-proces__naslov { margin-top: 1px; font-size: 21px; }

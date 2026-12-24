@@ -63,16 +63,15 @@
 .lekari-tok__strana--mi { grid-column: 3; justify-self: start; background: var(--ljubicasta-600); color: var(--bela); }
 .lekari-tok__lista { position: relative; list-style: none; display: flex; flex-direction: column; gap: 18px; }
 .lekari-tok__lista::before {
-  content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; margin-left: -1px;
+  content: ""; position: absolute; z-index: -1; left: 50%; top: 0; bottom: 0; width: 2px; margin-left: -1px;
   background: linear-gradient(var(--ljubicasta-100), var(--ljubicasta-400), var(--ljubicasta-100));
 }
 .lekari-tok__korak { position: relative; display: grid; grid-template-columns: 1fr 72px 1fr; grid-template-areas: "vas broj nas"; align-items: center; }
 .lekari-tok__broj {
   grid-area: broj; justify-self: center; position: relative;
   width: 17px; height: 17px; border-radius: 50%;
-  background: var(--bela); border: 1.5px solid var(--ljubicasta-600); box-shadow: 0 0 0 6px var(--bela);
+  box-shadow: 0 0 0 6px var(--bela);
 }
-.lekari-tok__korak--vas .lekari-tok__broj { background: var(--ljubicasta-600); }
 .lekari-tok__naslov,
 .lekari-tok__ko {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -226,7 +225,7 @@
   .lekari-tok__lista::before { display: none; }
   .lekari-tok__korak { display: grid; grid-template-columns: 17px minmax(0, 1fr); grid-template-areas: none; column-gap: 14px; align-items: start; padding-bottom: 22px; }
   .lekari-tok__korak:last-child { padding-bottom: 0; }
-  .lekari-tok__korak:not(:last-child)::before { content: ""; position: absolute; left: 8px; top: 30px; bottom: -8px; width: 1px; background: var(--ljubicasta-100); }
+  .lekari-tok__korak:not(:last-child)::before { content: ""; position: absolute; z-index: -1; left: 8px; top: 30px; bottom: -8px; width: 1px; background: var(--ljubicasta-100); }
   .lekari-tok__broj { grid-column: 1; grid-row: 1 / span 3; align-self: start; margin-top: 12px; box-shadow: none; }
   .lekari-tok__naslov {
     position: static; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; white-space: normal;
