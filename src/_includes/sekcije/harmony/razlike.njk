@@ -1,5 +1,5 @@
 {#- HARMONY · "Šta Harmony radi drugačije": četiri razlike + dijagram
-    (ceo genom naspram ciljane analize) i merač udela DNK bebe.
+    (ciljana analiza) i merač udela DNK bebe.
     Kraći tekstovi za telefon: polja …Mobilni (prazno = desktop tekst).
     Sadržaj: stranice.harmony.razlike   ·   Stil: css/stranice/harmony.css (.harmony-razlike)
     Dijagram se crta ovde: 24 hromozoma (1–22, X, Y), istaknuti su 13, 18, 21, X i Y. -#}
@@ -23,15 +23,8 @@
     </div>
 
     <div class="harmony-razlike__panel">
-      {#- Dijagram: gornji red ceo genom (svi jednaki), donji red Harmony (visoki samo ciljani) #}
-      <svg class="harmony-dijagram" width="539" height="310" viewBox="0 0 539 310" role="img" aria-label="{{ d.dijagram.opis }}">
-        <text x="20" y="28" class="harmony-dijagram__naslov">{{ d.dijagram.sirokiNaslov }}</text>
-        <text x="20" y="48" class="harmony-dijagram__opis">{{ d.dijagram.sirokiOpis }}</text>
-        {%- for h in hromozomi %}
-        {%- set x = 20 + loop.index0 * 21 %}
-        <rect x="{{ x }}" y="84" width="16" height="26" rx="3" class="harmony-dijagram__sve"></rect>
-        <text x="{{ x + 8 }}" y="126" text-anchor="middle" class="harmony-dijagram__broj">{{ h }}</text>
-        {%- endfor %}
+      {#- Dijagram: visoki su samo hromozomi koje Harmony ciljano analizira #}
+      <svg class="harmony-dijagram" width="539" height="174" viewBox="0 132 539 174" role="img" aria-label="{{ d.dijagram.opis }}">
         <text x="20" y="152" class="harmony-dijagram__naslov harmony-dijagram__naslov--mint">{{ d.dijagram.ciljaniNaslov }}</text>
         <text x="20" y="172" class="harmony-dijagram__opis harmony-dijagram__opis--mint">{{ d.dijagram.ciljaniOpis }}</text>
         {%- for h in hromozomi %}

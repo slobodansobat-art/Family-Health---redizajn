@@ -1,6 +1,6 @@
 {#- SYMPHONY · "Šta Symphony pregleda": interaktivni kariogram (24 hromozoma)
-    Dugmad biraju režim (Harmony Kvartet / Plus / Symphony) i boje pokrivene
-    hromozome. Bez JavaScript-a prikazuje se podrazumevani režim (Symphony).
+    Dugmad biraju šta se prikazuje (svi, najčešći, polni, mikrodelecije) i boje
+    te hromozome. Bez JavaScript-a prikazuje se podrazumevani režim (svi).
     Sadržaj: stranice.symphony.kariogram   ·   Stil: css/stranice/symphony.css
     JS: js/stranice/symphony.js (čita podatke iz #symphony-rezimi) -#}
 {%- set d = stranice.symphony.kariogram -%}
@@ -38,6 +38,9 @@
     <li class="symphony-kariogram__stavka{% if s.sporedno %} symphony-kariogram__stavka--sporedno{% endif %}"><strong>{{ s.naslov }}</strong><span>{{ s.tekst }}</span></li>
     {%- endfor %}
   </ul>
+
+  <p class="symphony-napomena">{{ d.napomenaMd | mdRed | safe }}</p>
+  <p class="blag symphony-kariogram__zakljucak">{{ d.zakljucakMd | mdRed | safe }}</p>
 
   <script type="application/json" id="symphony-rezimi">{{ d.rezimi | uJson | safe }}</script>
 </section>

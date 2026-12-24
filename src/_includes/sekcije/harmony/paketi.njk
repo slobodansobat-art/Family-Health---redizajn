@@ -45,8 +45,6 @@
     </div>
     {%- endif %}{% endfor %}
 
-    <p class="harmony-paketi__symphony"><span class="samo-desktop">{{ d.symphonyMd | mdRed | safe }}</span><span class="samo-mobilni">{{ (d.symphonyMobilniMd or d.symphonyMd) | mdRed | safe }}</span></p>
-
     {#- Samo na mobilnom: kratka napomena o kombinovanom testu odmah uz pakete #}
     <p class="harmony-paketi__napomena samo-mobilni">{{ d.napomenaMobilniMd | mdRed | safe }}</p>
 

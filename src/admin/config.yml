@@ -2624,14 +2624,6 @@ collections:
                     label: Opis
                     required: false
                     widget: text
-                  - name: sirokiNaslov
-                    label: Siroki Naslov
-                    required: false
-                    widget: string
-                  - name: sirokiOpis
-                    label: Siroki Opis
-                    required: false
-                    widget: string
                   - name: ciljaniNaslov
                     label: Ciljani Naslov
                     required: false
@@ -2767,32 +2759,6 @@ collections:
                     widget: string
               - name: napomenaMobilniMd
                 label: Napomena mobilni
-                required: false
-                widget: markdown
-                buttons:
-                  - bold
-                  - italic
-                  - link
-                  - bulleted-list
-                  - numbered-list
-                editor_components: []
-                modes:
-                  - rich_text
-              - name: symphonyMd
-                label: Symphony
-                required: false
-                widget: markdown
-                buttons:
-                  - bold
-                  - italic
-                  - link
-                  - bulleted-list
-                  - numbered-list
-                editor_components: []
-                modes:
-                  - rich_text
-              - name: symphonyMobilniMd
-                label: Symphony mobilni
                 required: false
                 widget: markdown
                 buttons:
@@ -5782,6 +5748,32 @@ collections:
                 label: Napomena
                 required: false
                 widget: hidden
+              - name: napomenaMd
+                label: Napomena
+                required: false
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                  - bulleted-list
+                  - numbered-list
+                editor_components: []
+                modes:
+                  - rich_text
+              - name: zakljucakMd
+                label: Zakljucak
+                required: false
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                  - bulleted-list
+                  - numbered-list
+                editor_components: []
+                modes:
+                  - rich_text
               - name: rezimi
                 label: Rezimi
                 required: false
@@ -5869,96 +5861,6 @@ collections:
                     label: Sporedno
                     required: false
                     widget: boolean
-          - name: poredjenje
-            label: Poređenje
-            required: false
-            widget: object
-            collapsed: true
-            fields:
-              - name: naslov
-                label: Naslov
-                required: false
-                widget: string
-              - name: tekst
-                label: Tekst
-                required: false
-                widget: text
-              - name: napomenaMd
-                label: Napomena
-                required: false
-                widget: markdown
-                buttons:
-                  - bold
-                  - italic
-                  - link
-                  - bulleted-list
-                  - numbered-list
-                editor_components: []
-                modes:
-                  - rich_text
-              - name: kolonaOsobina
-                label: Kolona osobina
-                required: false
-                widget: string
-              - name: kolonaHarmony
-                label: Kolona harmony
-                required: false
-                widget: string
-              - name: kolonaHarmonyLink
-                label: Kolona harmony Link
-                required: false
-                widget: string
-              - name: kolonaSymphony
-                label: Kolona symphony
-                required: false
-                widget: string
-              - name: redovi
-                label: Redovi
-                required: false
-                widget: list
-                label_singular: stavku
-                collapsed: true
-                summary: "{{fields.osobina}}"
-                fields:
-                  - name: osobina
-                    label: Osobina
-                    required: false
-                    widget: string
-                  - name: harmony
-                    label: Harmony
-                    required: false
-                    widget: string
-                  - name: symphony
-                    label: Symphony
-                    required: false
-                    widget: string
-              - name: zakljucakMd
-                label: Zakljucak
-                required: false
-                widget: markdown
-                buttons:
-                  - bold
-                  - italic
-                  - link
-                  - bulleted-list
-                  - numbered-list
-                editor_components: []
-                modes:
-                  - rich_text
-              - name: harmonyLink
-                label: Harmony Link
-                required: false
-                widget: object
-                collapsed: true
-                fields:
-                  - name: tekst
-                    label: Tekst
-                    required: false
-                    widget: string
-                  - name: link
-                    label: Link
-                    required: false
-                    widget: string
           - name: nalaz
             label: Nalaz
             required: false
@@ -6198,6 +6100,96 @@ collections:
                     widget: string
                   - name: dugme
                     label: Dugme
+                    required: false
+                    widget: string
+          - name: poredjenje
+            label: Poređenje
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekst
+                label: Tekst
+                required: false
+                widget: text
+              - name: napomenaMd
+                label: Napomena
+                required: false
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                  - bulleted-list
+                  - numbered-list
+                editor_components: []
+                modes:
+                  - rich_text
+              - name: kolonaOsobina
+                label: Kolona osobina
+                required: false
+                widget: string
+              - name: kolonaHarmony
+                label: Kolona harmony
+                required: false
+                widget: string
+              - name: kolonaHarmonyLink
+                label: Kolona harmony Link
+                required: false
+                widget: string
+              - name: kolonaSymphony
+                label: Kolona symphony
+                required: false
+                widget: string
+              - name: redovi
+                label: Redovi
+                required: false
+                widget: list
+                label_singular: stavku
+                collapsed: true
+                summary: "{{fields.osobina}}"
+                fields:
+                  - name: osobina
+                    label: Osobina
+                    required: false
+                    widget: string
+                  - name: harmony
+                    label: Harmony
+                    required: false
+                    widget: string
+                  - name: symphony
+                    label: Symphony
+                    required: false
+                    widget: string
+              - name: zakljucakMd
+                label: Zakljucak
+                required: false
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                  - bulleted-list
+                  - numbered-list
+                editor_components: []
+                modes:
+                  - rich_text
+              - name: harmonyLink
+                label: Harmony Link
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
                     required: false
                     widget: string
       - name: trudnoca

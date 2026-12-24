@@ -30,10 +30,10 @@
   },
   "razlike": {
     "naslov": "Šta Harmony radi drugačije",
-    "uvodMd": "Svi neinvazivni testovi rade se iz krvi majke. Razlika je u tome šta laboratorija čita: Harmony ide u dubinu za najčešće poremećaje, a [Symphony](/trudnoca-i-beba/symphony/) u širinu, kroz ceo genom.",
-    "uvodMobilniMd": "Oba testa su iz krvi majke: Harmony ide u dubinu za najčešće poremećaje, [Symphony](/trudnoca-i-beba/symphony/) u širinu, kroz ceo genom.",
+    "uvodMd": "Harmony ide u dubinu: iz jedne epruvete vaše krvi ciljano analizira hromozome na kojima su poremećaji najčešći.",
+    "uvodMobilniMd": "Iz jedne epruvete vaše krvi ciljano analizira hromozome na kojima su poremećaji najčešći.",
     "stavke": [
-      { "naslov": "Ciljana, dubinska analiza", "tekst": "Hromozomi 13, 18 i 21 čine manje od 10% genoma. Harmony ne čita ceo genom, nego ciljano i dublje analizira baš hromozome koji se ispituju (DANSR tehnologija, analiza na mikročipu).", "tekstMobilni": "Hromozomi 13, 18 i 21 čine manje od 10% genoma, a Harmony baš njih analizira ciljano i dublje (DANSR tehnologija, mikročip)." },
+      { "naslov": "Ciljana, dubinska analiza", "tekst": "Hromozomi 13, 18 i 21 čine manje od 10% genoma. Harmony zato ciljano i dublje analizira baš hromozome koji se ispituju (DANSR tehnologija, analiza na mikročipu).", "tekstMobilni": "Hromozomi 13, 18 i 21 čine manje od 10% genoma, a Harmony baš njih analizira ciljano i dublje (DANSR tehnologija, mikročip)." },
       { "naslov": "Udeo DNK bebe se meri u svakom uzorku", "tekst": "Uz pomoć SNP tehnologije meri se koliki deo slobodne DNK potiče od bebe, i taj podatak ulazi u izračunavanje rizika (FORTE algoritam) i u nalaz. Ako DNK bebe nema dovoljno, ne dobijate nepouzdan rezultat, nego novo vađenje krvi.", "tekstMobilni": "Meri se SNP tehnologijom, a ne procenjuje, i ulazi u proračun rizika (FORTE) i u nalaz. Ako je premali, sledi novo vađenje krvi, ne nepouzdan rezultat." },
       { "naslov": "Manje od 0,1% lažno pozitivnih rezultata", "tekst": "U studiji NEXT, kod visokog rizika za Daunov sindrom nalaz se potvrdio u 81% slučajeva. Kod kombinovanog skrininga u prvom trimestru (kombinovani test: krv i ultrazvuk) taj procenat je bio 3,4%. Manje lažnih uzbuna znači i manje nepotrebnih amniocenteza.", "tekstMobilni": "U studiji NEXT nalaz visokog rizika za Daunov sindrom potvrdio se u 81% slučajeva, naspram 3,4% kod kombinovanog skrininga. Manje lažnih uzbuna, manje nepotrebnih amniocenteza." },
       { "naslov": "Najviše proučavan neinvazivni test", "tekst": "78 objavljenih stručnih studija sa više od 330.000 žena, kod jednoplodnih i blizanačkih trudnoća i trudnoća iz vantelesne oplodnje.", "tekstMobilni": "78 objavljenih studija sa više od 330.000 žena: jednoplodne i blizanačke trudnoće i trudnoće iz vantelesne oplodnje." }
@@ -41,9 +41,7 @@
     "izvor": "Izvor: Roche, materijali za zdravstvene radnike o Harmony testu (podaci o studijama zaključno sa decembrom 2023).",
     "izvorMobilni": "Izvor: Roche (podaci o studijama zaključno sa decembrom 2023).",
     "dijagram": {
-      "opis": "Poređenje: analiza celog genoma raspoređuje očitavanja na sve hromozome, a Harmony ih usmerava na hromozome 13, 18, 21, X i Y",
-      "sirokiNaslov": "Symphony, analiza celog genoma",
-      "sirokiOpis": "širi pregled: očitavanja na sva 24 hromozoma",
+      "opis": "Harmony usmerava analizu na hromozome 13, 18, 21, X i Y",
       "ciljaniNaslov": "Harmony, ciljana analiza",
       "ciljaniOpis": "dubinska analiza hromozoma koji se ispituju"
     },
@@ -75,8 +73,6 @@
     },
     "dugme": { "tekst": "Zakažite vađenje krvi", "link": "#kontakt" },
     "napomenaMobilniMd": "**Kombinovani (double) test se radi uvek.** Prenatalni test ga dopunjuje, ali ne zamenjuje.",
-    "symphonyMd": "Treba vam širi pregled, svih hromozoma i većih mikrodelecija? [Pogledajte Symphony test](/trudnoca-i-beba/symphony/)",
-    "symphonyMobilniMd": "Širi pregled, svih hromozoma i većih mikrodelecija: [Symphony test](/trudnoca-i-beba/symphony/)",
     "popustMd": "**300 € popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi) [Niste sigurni koji test? Vodič kroz izbor →](/trudnoca-i-beba/#vodic)"
   },
   "koraci": {
@@ -171,7 +167,7 @@
       { "pitanje": "Da li Harmony zamenjuje kombinovani (double) test?", "odgovor": "Ne. Kombinovani (double) test se radi uvek, pre prenatalnog testa. Njegov ultrazvučni deo pregleda razvoj bebe, a to test iz krvi ne može da zameni. Harmony se radi uz njega, da bi se rizik za hromozomske poremećaje proverio preciznije." },
       { "pitanje": "Da li treba da uradim Harmony test ako imam manje od 35 godina?", "odgovor": "Stručna udruženja preporučuju da se test ponudi svakoj trudnici. Većina beba sa Daunovim sindromom rodi se kod majki mlađih od 35 godina, iako je rizik veći posle 35." },
       { "pitanje": "Kako se pripremiti za vađenje krvi?", "odgovor": "Nije potrebna posebna priprema. Ne morate biti našte, jer hrana, piće i doba dana ne utiču na genetski test. Pripremite poslednji nalaz ultrazvuka, a krv vadimo u našoj ordinaciji ili kod vas kući, a dolazak ne naplaćujemo." },
-      { "pitanje": "Imam blizance. Mogu li da uradim test?", "odgovor": "Da. Kod blizanačke trudnoće radi se Harmony Trio, za trizomije 21, 18 i 13, ili Symphony. Umesto pola svake bebe utvrđuje se samo da li je prisutan Y hromozom [potvrditi]. Polne aneuploidije i DiGeorge mikrodelecija ne mogu se ispitati Harmony testom kod blizanaca." },
+      { "pitanje": "Imam blizance. Mogu li da uradim test?", "odgovor": "Da. Kod blizanačke trudnoće radi se Harmony Trio, za trizomije 21, 18 i 13. Umesto pola svake bebe utvrđuje se samo da li je prisutan Y hromozom [potvrditi]. Polne aneuploidije i DiGeorge mikrodelecija ne mogu se ispitati Harmony testom kod blizanaca." },
       { "pitanje": "Trudnoća je začeta vantelesnom oplodnjom. Da li je test moguć?", "odgovor": "Da, i kod trudnoća začetih vantelesnom oplodnjom, uključujući one sa doniranom jajnom ćelijom." },
       { "pitanje": "Primam heparin. Da li to utiče na test?", "odgovor": "Test je moguće uraditi i uz terapiju heparinom." },
       { "pitanje": "Mogu li da saznam pol bebe?", "odgovor": "Da, pol bebe se određuje u paketima Kvartet i Plus. [potvrditi za paket Trio]" },

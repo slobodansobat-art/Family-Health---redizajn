@@ -1,11 +1,10 @@
 /* =============================================================================
    SYMPHONY: interaktivni kariogram (sekcija "Šta Symphony pregleda")
    -----------------------------------------------------------------------------
-   Dugme režima (Harmony Kvartet / Harmony Plus / Symphony) boji hromozome koje
-   taj test pregleda i menja sažetak ispod slike.
+   Dugme režima (svi / najčešći / polni / mikrodelecije) boji te hromozome i menja sažetak ispod slike.
    Podaci o režimima: src/sadrzaj/stranice/symphony.json -> kariogram.rezimi
    (na stranici u <script id="symphony-rezimi">).
-   Bez JS-a stranica prikazuje podrazumevani režim (Symphony).
+   Bez JS-a stranica prikazuje podrazumevani režim (svi).
    ========================================================================== */
 (function () {
   "use strict";
@@ -30,11 +29,11 @@
     // Dugmad: samo izabrano je "pritisnuto"
     dugmad.forEach(function (d, j) { d.setAttribute("aria-pressed", j === i ? "true" : "false"); });
 
-    // Boja režima (mint za Harmony, ljubičasta za Symphony)
+    // Boja režima
     rezimi.forEach(function (x) { okvir.classList.remove("symphony-kariogram__okvir--" + x.boja); });
     okvir.classList.add("symphony-kariogram__okvir--" + r.boja);
 
-    // Hromozomi: pokriven (obojen) i označen (mikrodelecija, npr. 22q11.2)
+    // Hromozomi: pokriven (obojen) i označen (mikrodelecije)
     hromozomi.forEach(function (h) {
       var oznaka = h.getAttribute("data-hromozom");
       h.classList.toggle("je-pokriven", r.hromozomi.indexOf(oznaka) !== -1);

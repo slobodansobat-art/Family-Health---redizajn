@@ -119,7 +119,6 @@
 .harmony-dijagram__opis { font-size: 13px; fill: var(--tekst-blag); }
 .harmony-dijagram__broj { font-size: 11px; fill: var(--tekst-blag); }
 .harmony-dijagram__naslov--mint, .harmony-dijagram__opis--mint, .harmony-dijagram__broj--mint { fill: var(--mint-900); }
-.harmony-dijagram__sve { fill: var(--ljubicasta-400); }
 .harmony-dijagram__ciljani { fill: var(--mint-600); }
 .harmony-dijagram__ostali { fill: var(--mint-150); }
 .harmony-merac__staza { fill: var(--mint-150); }
@@ -165,7 +164,6 @@
 .harmony-paketi__zbir-rata { margin-top: 8px; font-size: 15px; font-weight: 600; color: var(--mint-600); }
 .harmony-paketi__zbir-banka { margin-top: 2px; font-size: 14px; color: var(--tekst-blag); }
 .harmony-paketi__dugme { padding: 15px 24px; }
-.harmony-paketi__symphony { margin-top: 18px; color: var(--tekst-blag); }
 .harmony-paketi__napomena {
   margin-top: 12px; padding: 12px 14px; border-radius: 16px; font-size: 14px;
   background: var(--upozorenje-pozadina); border: 1px solid var(--upozorenje-ivica); color: var(--upozorenje-tekst);
@@ -364,7 +362,6 @@
   .harmony-paketi__zbir-opis, .harmony-paketi__zbir-iznos, .harmony-paketi__dugme { display: none; }
   .harmony-paketi__zbir-rata { margin-top: 0; font-size: 14px; }
   .harmony-paketi__zbir-banka { font-size: 12px; }
-  .harmony-paketi__symphony { margin-top: 12px; font-size: 14px; }
   .harmony-popust { padding: 14px 16px; font-size: 14px; }
 
   /* Razlike: samo lista (dijagrami su na malom ekranu nečitljivi) */
