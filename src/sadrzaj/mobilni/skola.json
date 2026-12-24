@@ -1,0 +1,373 @@
+{
+  "_naziv": "Škola Zdravo mama (telefon)",
+  "tekstovi": [
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t67f673",
+      "tekst": "/ Zdravo mama"
+    },
+    {
+      "id": "t78db1b",
+      "tekst": "Zdravo mama, besplatna škola za trudnice."
+    },
+    {
+      "id": "t222cda",
+      "tekst": "Osam predavača odgovara na pitanja o porođaju, anesteziji, ishrani i nezi bebe. Vi slušate od kuće i pitate šta god želite."
+    },
+    {
+      "id": "tbaf601",
+      "tekst": "Prijavite se besplatno"
+    },
+    {
+      "id": "t532ff4",
+      "tekst": "Vaučer za"
+    },
+    {
+      "id": "t4e67b3",
+      "tekst": "besplatan ultrazvuk"
+    },
+    {
+      "id": "t62c319",
+      "tekst": "u Euromediku, posle sva četiri termina"
+    },
+    {
+      "id": "td9bf1c",
+      "tekst": "Online, četvrtkom od 14 do 16 h"
+    },
+    {
+      "id": "t9d75d9",
+      "tekst": "Jedna prijava važi za ceo ciklus"
+    },
+    {
+      "id": "tc1398d",
+      "tekst": "Četiri četvrtka, osam tema"
+    },
+    {
+      "id": "t8ab402",
+      "tekst": "Online, od 14 do 16 h. Prijavljujete se jednom, za ceo ciklus."
+    },
+    {
+      "id": "t44a5ea",
+      "tekst": "{{ c.n }}. četvrtak"
+    },
+    {
+      "id": "tba073e",
+      "tekst": "Predavači"
+    },
+    {
+      "id": "tb85bbf",
+      "tekst": "Svakodnevno rade sa trudnicama i bebama. Posle svakog predavanja ostaje vreme za vaša pitanja."
+    },
+    {
+      "id": "t2a0e5c",
+      "tekst": "Kako funkcioniše"
+    },
+    {
+      "id": "ta2a783",
+      "tekst": "Prijavite se jednom"
+    },
+    {
+      "id": "t28a16b",
+      "tekst": "Potvrdu i link šaljemo na mejl. [način slanja linka: potvrditi]"
+    },
+    {
+      "id": "t38c8b9",
+      "tekst": "Pratite od kuće"
+    },
+    {
+      "id": "t89b774",
+      "tekst": "Četvrtkom od 14 do 16 h."
+    },
+    {
+      "id": "t344a0f",
+      "tekst": "Dobijate vaučer"
+    },
+    {
+      "id": "ta32e3d",
+      "tekst": "Posle sva četiri termina, besplatan ultrazvuk u Euromediku."
+    },
+    {
+      "id": "t7fc434",
+      "tekst": "Česta pitanja"
+    },
+    {
+      "id": "t72a022",
+      "tekst": "U saradnji sa: Euromedik, Lilly Junior, Bambo Nature, Pregnacare. Novosti:"
+    },
+    {
+      "id": "tc7addc",
+      "tekst": "@zdravo_mama"
+    },
+    {
+      "id": "tb40b8c",
+      "tekst": "Prijava za Zdravo mama"
+    },
+    {
+      "id": "te0537c",
+      "tekst": "Besplatno je. Uz sva četiri termina dobijate i vaučer za ultrazvuk. Ciklus: {{ cikTekst }}"
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t3539f9",
+      "tekst": "Ime i prezime *"
+    },
+    {
+      "id": "tf68c82",
+      "tekst": "Mejl adresa *"
+    },
+    {
+      "id": "t06ae8c",
+      "tekst": "Nedelja trudnoće *"
+    },
+    {
+      "id": "t1487d0",
+      "tekst": "Kako ste čuli za nas?"
+    },
+    {
+      "id": "t1fb985",
+      "tekst": "Izaberite"
+    },
+    {
+      "id": "t55f015",
+      "tekst": "Instagram"
+    },
+    {
+      "id": "t76cabb",
+      "tekst": "Preporuka lekara"
+    },
+    {
+      "id": "tdeaa45",
+      "tekst": "Prijateljica ili porodica"
+    },
+    {
+      "id": "t8b36e9",
+      "tekst": "Google"
+    },
+    {
+      "id": "t9e377f",
+      "tekst": "Drugo"
+    },
+    {
+      "id": "t76a482",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi prijave za školu. *"
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t464d7b",
+      "tekst": "Želim da na mejl dobijam edukativne sadržaje i pogodnosti za trudnice."
+    },
+    {
+      "id": "t031587",
+      "tekst": "Prijavite se"
+    },
+    {
+      "id": "tbf1b36",
+      "tekst": "Dok čekate prvo predavanje"
+    },
+    {
+      "id": "t7df9de",
+      "tekst": "Dve odluke u trudnoći imaju svoj rok."
+    },
+    {
+      "id": "te4f5d7",
+      "tekst": "Od 10. nedelje"
+    },
+    {
+      "id": "t1feb14",
+      "tekst": "Prenatalni test, od {cenaTrio}"
+    },
+    {
+      "id": "t51a9b7",
+      "tekst": "Krv vadimo kod vas kući, dolazak je besplatan."
+    },
+    {
+      "id": "tc0ba5e",
+      "tekst": "Do 38. nedelje"
+    },
+    {
+      "id": "t4e55fa",
+      "tekst": "Matične ćelije, 12 rata po {rataMaticne}"
+    },
+    {
+      "id": "t59ef30",
+      "tekst": "Uz prenatalni test kod nas štedite {popustPrenatalni}."
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "pa0240e",
+      "tekst": "Danas"
+    },
+    {
+      "id": "p11c66b",
+      "tekst": "Održano"
+    },
+    {
+      "id": "pc9ba51",
+      "tekst": "Sledeće"
+    },
+    {
+      "id": "pcea48f",
+      "tekst": "Uskoro"
+    },
+    {
+      "id": "p27d13c",
+      "tekst": "Sledeće predavanje"
+    },
+    {
+      "id": "pb9964a",
+      "tekst": "Online, od 14 do 16 h"
+    },
+    {
+      "id": "peaf9b0",
+      "tekst": "Novi ciklus"
+    },
+    {
+      "id": "p27cc60",
+      "tekst": "Termine objavljujemo na @zdravo_mama"
+    },
+    {
+      "id": "p2272cc",
+      "tekst": "Mesto za fotografiju: "
+    },
+    {
+      "id": "p70f352",
+      "tekst": " [termini uskoro]"
+    },
+    {
+      "id": "pcd0801",
+      "tekst": "Da li su predavanja besplatna?"
+    },
+    {
+      "id": "p131c5b",
+      "tekst": "Da. Prijava i sva predavanja su besplatni."
+    },
+    {
+      "id": "pfc3faf",
+      "tekst": "Mogu li da slušam samo pojedina predavanja?"
+    },
+    {
+      "id": "pdff699",
+      "tekst": "Možete. Za vaučer za besplatan ultrazvuk potrebno je da odslušate sva četiri termina u ciklusu."
+    },
+    {
+      "id": "pdbf4cf",
+      "tekst": "Kako dobijam vaučer za ultrazvuk?"
+    },
+    {
+      "id": "p4ece8d",
+      "tekst": "Kada odslušate sva četiri termina, javite se Euromediku i zakažite besplatan ultrazvuk. [način potvrde prisustva: potvrditi]"
+    },
+    {
+      "id": "p2ac6dd",
+      "tekst": "Gde pratim novosti i nove termine?"
+    },
+    {
+      "id": "p4404ea",
+      "tekst": "Na Instagram profilu @zdravo_mama, a prijavljenima šaljemo podsetnik pred svako predavanje. [potvrditi podsetnik]"
+    },
+    {
+      "id": "pbb0a3f",
+      "tekst": " [potvrditi temu]"
+    }
+  ]
+}

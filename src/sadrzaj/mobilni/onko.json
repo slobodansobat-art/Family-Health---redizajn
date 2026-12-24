@@ -1,0 +1,401 @@
+{
+  "_naziv": "Onkogenetika (telefon)",
+  "tekstovi": [
+    {
+      "id": "t872d0a",
+      "tekst": "Onkogenetika, za pacijente i lekare"
+    },
+    {
+      "id": "t595a09",
+      "tekst": "Od uzorka tumora do predloga ciljane terapije."
+    },
+    {
+      "id": "tbace9e",
+      "tekst": "Analiza u nemačkim laboratorijama, uz konzilijum onkologa."
+    },
+    {
+      "id": "t7376bf",
+      "tekst": "Zakažite besplatne konsultacije"
+    },
+    {
+      "id": "t8c103f",
+      "tekst": "Prvi razgovor sa lekarom je besplatan"
+    },
+    {
+      "id": "t6684ab",
+      "tekst": "Nije potrebna nova biopsija"
+    },
+    {
+      "id": "t61fd76",
+      "tekst": "Javljamo vam se istog radnog dana"
+    },
+    {
+      "id": "t84faef",
+      "tekst": "Ja sam lekar"
+    },
+    {
+      "id": "t25e10f",
+      "tekst": "Sa kojim pitanjem dolazite?"
+    },
+    {
+      "id": "tfc229b",
+      "tekst": "Imena testova ne morate da znate."
+    },
+    {
+      "id": "tcf798d",
+      "tekst": "Koja ciljana terapija može da pomogne?"
+    },
+    {
+      "id": "t9e62c7",
+      "tekst": "Cancer Precision ili Cancer Essential"
+    },
+    {
+      "id": "tbf24cb",
+      "tekst": "Za svaku relevantnu promenu u tumoru navodimo da li postoji ciljani lek ili klinička studija."
+    },
+    {
+      "id": "t42ab11",
+      "tekst": "Uzorak"
+    },
+    {
+      "id": "t858f38",
+      "tekst": "Tkivo tumora, a za Precision i krv"
+    },
+    {
+      "id": "t0a87a6",
+      "tekst": "Rezultat"
+    },
+    {
+      "id": "tf4e7aa",
+      "tekst": "3 do 6 nedelja"
+    },
+    {
+      "id": "t7e133b",
+      "tekst": "Sve o analizi"
+    },
+    {
+      "id": "t6f40d6",
+      "tekst": "Pitajte lekara da li je ovo za vas"
+    },
+    {
+      "id": "t5fa86d",
+      "tekst": "Može li analiza samo iz krvi?"
+    },
+    {
+      "id": "t7203c4",
+      "tekst": "Tečna biopsija (Cancer Detect)"
+    },
+    {
+      "id": "t65d9fb",
+      "tekst": "Genetski profil tumora iz uzorka krvi, bez nove biopsije."
+    },
+    {
+      "id": "t4f97bb",
+      "tekst": "Krv"
+    },
+    {
+      "id": "tfe65d5",
+      "tekst": "4 do 6 nedelja"
+    },
+    {
+      "id": "t6a63ec",
+      "tekst": "Da li se bolest vratila?"
+    },
+    {
+      "id": "t113405",
+      "tekst": "MRD praćenje"
+    },
+    {
+      "id": "t3305c1",
+      "tekst": "Tragove tumorske DNK u krvi otkrivamo pre standardnih metoda."
+    },
+    {
+      "id": "tac4860",
+      "tekst": "Jednom tkivo i krv, zatim samo krv"
+    },
+    {
+      "id": "te4eead",
+      "tekst": "Kontrola na 3 do 6 meseci"
+    },
+    {
+      "id": "t4845f0",
+      "tekst": "Da li je rizik nasledan u porodici?"
+    },
+    {
+      "id": "t20881b",
+      "tekst": "Genetika naslednih tumora"
+    },
+    {
+      "id": "t64ec4e",
+      "tekst": "Kod 15–20% pacijenata predispozicija za tumor je nasleđena. Nalaz pomaže i članovima porodice."
+    },
+    {
+      "id": "t2ea556",
+      "tekst": "[potvrditi]"
+    },
+    {
+      "id": "t77cd0c",
+      "tekst": "Pitajte lekara"
+    },
+    {
+      "id": "t60746c",
+      "tekst": "Postoji li personalizovana peptidna terapija?"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t510fb8",
+      "tekst": "Biramo peptide za terapiju koja pomaže imunom sistemu da prepozna tumor."
+    },
+    {
+      "id": "t43d829",
+      "tekst": "Uzorak tumora i krv"
+    },
+    {
+      "id": "t573268",
+      "tekst": "Analiza 4 do 6 nedelja"
+    },
+    {
+      "id": "t714725",
+      "tekst": "Šta rezultati znače za lečenje?"
+    },
+    {
+      "id": "td5029e",
+      "tekst": "Cancer Advice"
+    },
+    {
+      "id": "tb4e33d",
+      "tekst": "Konzilijum nemačkih onkologa pregleda nalaze i razgovara sa vama preko video poziva."
+    },
+    {
+      "id": "t562291",
+      "tekst": "Postojeći nalazi, bez novog uzorka"
+    },
+    {
+      "id": "tc8ca76",
+      "tekst": "Izveštaj za 2 nedelje, na engleskom"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "t079162",
+      "tekst": "Kako izgleda proces"
+    },
+    {
+      "id": "t1111f9",
+      "tekst": "Besplatno"
+    },
+    {
+      "id": "t0e4912",
+      "tekst": "Razgovor sa lekarom"
+    },
+    {
+      "id": "td35165",
+      "tekst": "Lekar pregleda vaše nalaze i predlaže analizu, uz okvirnu cenu, pre bilo kakve obaveze."
+    },
+    {
+      "id": "tf65dd7",
+      "tekst": "Bez nove biopsije"
+    },
+    {
+      "id": "t5a518c",
+      "tekst": "Tkivo tumora donosite iz patologije, a mi vam kažemo šta da tražite. Krv vadimo u ordinaciji ili kod vas kući, bez naplate dolaska."
+    },
+    {
+      "id": "td0732a",
+      "tekst": "Obično 3 do 6 nedelja"
+    },
+    {
+      "id": "tefac9a",
+      "tekst": "Analiza u Nemačkoj"
+    },
+    {
+      "id": "tda1807",
+      "tekst": "Laboratorija CeGaT u Tibingenu poredi tumorsko i zdravo tkivo. Transport organizujemo mi."
+    },
+    {
+      "id": "t50afe7",
+      "tekst": "Za vas i vašeg onkologa"
+    },
+    {
+      "id": "t51fc8a",
+      "tekst": "Izveštaj i preporuka"
+    },
+    {
+      "id": "tbf9ee5",
+      "tekst": "Navodi da li za promenu postoji ciljani lek ili klinička studija. Po želji ga tumači konzilijum nemačkih onkologa."
+    },
+    {
+      "id": "t094bee",
+      "tekst": "Cena zavisi od analize i panela. Okvirnu cenu dobijate na besplatnim konsultacijama."
+    },
+    {
+      "id": "t041215",
+      "tekst": "Za onkologe i patologe"
+    },
+    {
+      "id": "t00a254",
+      "tekst": "Uputite pacijenta, a ostalo vodimo mi."
+    },
+    {
+      "id": "t87f696",
+      "tekst": "Uzorak, papirologija, slanje i tumačenje izveštaja."
+    },
+    {
+      "id": "tb02de9",
+      "tekst": "Sve za lekare"
+    },
+    {
+      "id": "tc65229",
+      "tekst": "Direktna linija: {telefonLekari}"
+    },
+    {
+      "id": "t5c9908",
+      "tekst": "Prvi razgovor je besplatan."
+    },
+    {
+      "id": "t3bd7d5",
+      "tekst": "Ostavite broj i lekar vam se javlja istog radnog dana. Podatke ne prosleđujemo bez vaše saglasnosti."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t505e8c",
+      "tekst": "Javljate se kao"
+    },
+    {
+      "id": "tef5841",
+      "tekst": "Pacijent"
+    },
+    {
+      "id": "t19c430",
+      "tekst": "Član porodice"
+    },
+    {
+      "id": "t73e271",
+      "tekst": "Lekar"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    }
+  ]
+}

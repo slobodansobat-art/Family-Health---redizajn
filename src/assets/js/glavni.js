@@ -43,7 +43,9 @@
       g.id = p.id + "-greska";
       g.textContent = porukaZaPolje(p);
       var okvir = p.closest(".polje");
-      if (okvir) okvir.appendChild(g); else p.closest("label").insertAdjacentElement("afterend", g);
+      if (okvir) okvir.appendChild(g);
+      else if (p.closest("label")) p.closest("label").insertAdjacentElement("afterend", g);
+      else p.insertAdjacentElement("afterend", g);
       p.setAttribute("aria-invalid", "true");
       p.setAttribute("aria-errormessage", g.id);
       if (!prvo) {

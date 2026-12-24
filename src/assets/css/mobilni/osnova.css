@@ -1,0 +1,6 @@
+/* Ekrani sa kanvasa računaju na podrazumevane mere pregledača: ovde se za njih
+   vraća ono što 02-osnova.css menja za ostatak sajta. */
+:where(.mob, .mob *) { box-sizing: revert; }
+.mob :where(h1, h2, h3, h4, p, ul, ol, figure, blockquote) { margin: revert; padding: revert; }
+.mob :where(button, input, select, textarea) { color: revert; font: revert; }
+.mob :where(img, svg) { max-width: none; }

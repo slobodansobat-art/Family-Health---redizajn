@@ -171,6 +171,8 @@ function polje(kljuc, vrednost, staro, putanja) {
   const osnovno = { name: kljuc, label: labelaZa(kljuc), required: false };
   const posebno = POSEBNO[putanja] || {};
   let p = napraviPolje(kljuc, vrednost, staro, putanja, osnovno);
+  // Telefon ima svoje ekrane (kolekcija "Telefon"): stara polja "…Mobilni" tih stranica se ne prikazuju
+  if (/^stranice\//.test(putanja) && jeMobilni(kljuc) && !/^stranice\/(blog|analiza)\//.test(putanja)) return { name: kljuc, label: p.label, widget: "hidden", required: false };
   if (jeMobilni(kljuc) && p.widget !== "hidden" && !p.hint) p.hint = "Kraći tekst koji se prikazuje na telefonu.";
   if (jeSlika(kljuc) && !p.hint) p.hint = "Fotografija (JPG, PNG ili WebP). Dok je prazno, prikazuje se obojeno polje sa opisom.";
   if (posebno.widget === "hidden") p = { name: kljuc, label: p.label, widget: "hidden", required: false };
@@ -405,6 +407,28 @@ export function napraviCmsKonfiguraciju({ izlaz = PODRAZUMEVANI_IZLAZ, osnova } 
     }),
   };
 
+  // 2b) Telefon: tekstovi mobilnih ekrana (src/sadrzaj/mobilni). Menja se samo tekst;
+  //     raspored i redosled dolaze iz src/mobilni. Oznake u { } su cene i telefoni.
+  const telefon = {
+    name: "mobilni",
+    label: "Telefon (tekstovi ekrana)",
+    editor: { preview: false },
+    files: jsonFajlovi(`${SADRZAJ}/mobilni`).map((f) => ({
+      name: path.basename(f, ".json"),
+      label: citajJson(`${SADRZAJ}/mobilni/${f}`)._naziv,
+      file: `${SADRZAJ}/mobilni/${f}`,
+      fields: [
+        { name: "_naziv", label: "Naziv", widget: "hidden", required: false },
+        {
+          name: "tekstovi", label: "Tekstovi, redom kako idu na ekranu", label_singular: "tekst", widget: "list", collapsed: true, summary: "{{fields.tekst}}",
+          allow_add: false, allow_remove: false, allow_reorder: false,
+          hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima.",
+          fields: [{ name: "id", label: "Oznaka", widget: "hidden" }, { name: "tekst", label: "Tekst", widget: "text" }],
+        },
+      ],
+    })),
+  };
+
   // 3) Onko analize: svaka analiza je poseban fajl; nove se dodaju iz CMS-a
   const sveAnalize = jsonFajlovi(`${SADRZAJ}/analize`).map((f) => citajJson(`${SADRZAJ}/analize/${f}`));
   const uzorAnalize = spojiObjekte(sveAnalize);
@@ -501,7 +525,7 @@ export function napraviCmsKonfiguraciju({ izlaz = PODRAZUMEVANI_IZLAZ, osnova } 
     media_folder: "src/assets/slike",
     public_folder: "/assets/slike",
     slug: { encoding: "ascii", clean_accents: true, sanitize_replacement: "-" },
-    collections: [opste, stranice, analize, blog],
+    collections: [opste, stranice, telefon, analize, blog],
   };
 
   const zaglavlje =

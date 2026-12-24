@@ -1,0 +1,145 @@
+{
+  "_naziv": "Hvala, uput lekara (telefon)",
+  "tekstovi": [
+    {
+      "id": "tde47ed",
+      "tekst": "Hvala, primili smo vaš uput."
+    },
+    {
+      "id": "t5427a0",
+      "tekst": "Zovemo pacijenta istog radnog dana. Vi ne morate ništa da radite."
+    },
+    {
+      "id": "t15f613",
+      "tekst": "Šta sledi"
+    },
+    {
+      "id": "t590382",
+      "tekst": "Zovemo pacijenta"
+    },
+    {
+      "id": "t133b6c",
+      "tekst": "Objašnjavamo analizu, cenu i proceduru."
+    },
+    {
+      "id": "td63d61",
+      "tekst": "Uzorak i slanje"
+    },
+    {
+      "id": "t84202f",
+      "tekst": "Dogovaramo uzorak i organizujemo transport do laboratorije."
+    },
+    {
+      "id": "t597142",
+      "tekst": "Izveštaj stiže vama"
+    },
+    {
+      "id": "t63c43a",
+      "tekst": "Šaljemo ga vama i pacijentu, a po potrebi ga zajedno tumačimo."
+    },
+    {
+      "id": "tc65229",
+      "tekst": "Direktna linija: {telefonLekari}"
+    },
+    {
+      "id": "t6639ee",
+      "tekst": "Nazad na stranicu za lekare"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    }
+  ]
+}

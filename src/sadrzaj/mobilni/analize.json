@@ -1,0 +1,389 @@
+{
+  "_naziv": "Sve analize (telefon)",
+  "tekstovi": [
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta6dc75",
+      "tekst": "/ Sve analize"
+    },
+    {
+      "id": "t615ea1",
+      "tekst": "Sve analize, od izbora terapije do praćenja."
+    },
+    {
+      "id": "tc0d417",
+      "tekst": "Ako niste sigurni, naš lekar predlaže analizu besplatno."
+    },
+    {
+      "id": "t560cd5",
+      "tekst": "Pretražite analize"
+    },
+    {
+      "id": "td0391a",
+      "tekst": "Šta vam treba?"
+    },
+    {
+      "id": "t42ab11",
+      "tekst": "Uzorak"
+    },
+    {
+      "id": "t02dafa",
+      "tekst": "Rezultat: {{ t.time }}"
+    },
+    {
+      "id": "t7e133b",
+      "tekst": "Sve o analizi"
+    },
+    {
+      "id": "t77cd0c",
+      "tekst": "Pitajte lekara"
+    },
+    {
+      "id": "tb7b0d3",
+      "tekst": "Nijedna analiza ne odgovara izboru."
+    },
+    {
+      "id": "t358c4c",
+      "tekst": "ili"
+    },
+    {
+      "id": "t8497f1",
+      "tekst": "prikažite sve"
+    },
+    {
+      "id": "t591c42",
+      "tekst": "[spisak ostalih analiza iz ponude: dodati]"
+    },
+    {
+      "id": "tce4133",
+      "tekst": "Ne znate koja je prava?"
+    },
+    {
+      "id": "t7632e9",
+      "tekst": "To je najčešće pitanje i ne morate sami da ga rešite. Lekar na osnovu vaših nalaza predlaže analizu i cenu, bez obaveze."
+    },
+    {
+      "id": "t7376bf",
+      "tekst": "Zakažite besplatne konsultacije"
+    },
+    {
+      "id": "t6354f5",
+      "tekst": "Lekar ste? Uputstva za uzorak"
+    },
+    {
+      "id": "t5c9908",
+      "tekst": "Prvi razgovor je besplatan."
+    },
+    {
+      "id": "tef495f",
+      "tekst": "Ostavite broj i lekar vam se javlja istog radnog dana. Ponesite nalaze koje imate."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t505e8c",
+      "tekst": "Javljate se kao"
+    },
+    {
+      "id": "tef5841",
+      "tekst": "Pacijent"
+    },
+    {
+      "id": "t19c430",
+      "tekst": "Član porodice"
+    },
+    {
+      "id": "t73e271",
+      "tekst": "Lekar"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "p80a504",
+      "tekst": "Sve"
+    },
+    {
+      "id": "pdb38ff",
+      "tekst": "Izbor terapije"
+    },
+    {
+      "id": "pb979e4",
+      "tekst": "Tečna biopsija"
+    },
+    {
+      "id": "p357d0d",
+      "tekst": "Praćenje"
+    },
+    {
+      "id": "p91e289",
+      "tekst": "Nasledni rizik"
+    },
+    {
+      "id": "p97e343",
+      "tekst": "Peptidna terapija"
+    },
+    {
+      "id": "p16d1b2",
+      "tekst": "Tumačenje nalaza"
+    },
+    {
+      "id": "p2cb6b7",
+      "tekst": "Široka analiza tumora: 781 gen, fuzije, TMB, MSI i HRD, za izbor ciljane terapije."
+    },
+    {
+      "id": "pef3433",
+      "tekst": "Tkivo i krv"
+    },
+    {
+      "id": "p49e459",
+      "tekst": "4–6 nedelja"
+    },
+    {
+      "id": "p2392ab",
+      "tekst": "Ciljani panel od 6 do 24 gena, prema vrsti tumora, za izbor ciljane terapije."
+    },
+    {
+      "id": "pe91bba",
+      "tekst": "Tkivo"
+    },
+    {
+      "id": "pb01ec1",
+      "tekst": "3–4 nedelje"
+    },
+    {
+      "id": "p0cdda3",
+      "tekst": "Cancer Precision Double Best"
+    },
+    {
+      "id": "p3d8a94",
+      "tekst": "Cancer Precision i tečna biopsija iz krvi zajedno: profil tumora iz tkiva i dodatni uvid iz krvi."
+    },
+    {
+      "id": "p9d31b0",
+      "tekst": "Tečna biopsija: genetske promene tumora iz uzorka krvi, bez nove biopsije, i praćenje tokom lečenja."
+    },
+    {
+      "id": "p2f3d83",
+      "tekst": "Krv, 3 epruvete"
+    },
+    {
+      "id": "pfb5663",
+      "tekst": "Otkriva povratak bolesti pre standardnih metoda: prati tumorsku DNK u krvi, tokom i posle lečenja."
+    },
+    {
+      "id": "p3226bf",
+      "tekst": "Prvo tkivo i krv, zatim krv"
+    },
+    {
+      "id": "pbbdc8d",
+      "tekst": "kontrola na 3–6 meseci"
+    },
+    {
+      "id": "p013f8b",
+      "tekst": "Proverava da li postoji nasledna sklonost ka tumorima, važno i za ostale članove porodice."
+    },
+    {
+      "id": "p4f97bb",
+      "tekst": "Krv"
+    },
+    {
+      "id": "p797ade",
+      "tekst": "Premium usluga: analiza egzoma tumora i izbor peptida za personalizovanu peptidnu terapiju."
+    },
+    {
+      "id": "pd8e2e5",
+      "tekst": "Konzilijum nemačkih onkologa: razgovor preko video poziva i pisana preporuka za sledeći korak u lečenju."
+    },
+    {
+      "id": "p98b242",
+      "tekst": "Postojeći nalazi"
+    },
+    {
+      "id": "p3b4eb3",
+      "tekst": "2 nedelje"
+    },
+    {
+      "id": "p540201",
+      "tekst": "Savremena imunohistohemija"
+    },
+    {
+      "id": "p2e938b",
+      "tekst": "Određivanje biomarkera u tkivu tumora, kao dopuna genetskoj analizi."
+    },
+    {
+      "id": "pbacf29",
+      "tekst": "Preseci tkiva"
+    },
+    {
+      "id": "p32f560",
+      "tekst": "rak tumor karcinom metastaze dojka pluca debelo debelog crevo kolorektalni prostata jajnik zeludac zeluca pankreas stitna stitasta zlezda melanom koza gliom mozak mozga ciljana terapija lek"
+    },
+    {
+      "id": "p3c1b94",
+      "tekst": "rak tumor karcinom dojka pluca debelo debelog crevo kolorektalni prostata jajnik zeludac zeluca pankreas stitna stitasta zlezda melanom koza gliom mozak mozga ciljana terapija lek"
+    },
+    {
+      "id": "p1c8124",
+      "tekst": "rak tumor karcinom dojka pluca debelo debelog crevo kolorektalni prostata tecna biopsija krv bez biopsije"
+    },
+    {
+      "id": "p5de565",
+      "tekst": "povratak recidiv kontrola posle operacije"
+    },
+    {
+      "id": "pb8ad0f",
+      "tekst": "peptidi neoantigeni imuni sistem premium"
+    },
+    {
+      "id": "pfb113b",
+      "tekst": "konzilijum drugo misljenje tumacenje onkolog"
+    },
+    {
+      "id": "p1d6f15",
+      "tekst": "brca nasledni porodica rak dojka jajnik"
+    },
+    {
+      "id": "p2a75d6",
+      "tekst": "Svi"
+    },
+    {
+      "id": "pfaed3f",
+      "tekst": "Tkivo tumora"
+    },
+    {
+      "id": "p15d39c",
+      "tekst": "Prikazano "
+    },
+    {
+      "id": "p597065",
+      "tekst": " od "
+    },
+    {
+      "id": "p7495d8",
+      "tekst": " analiza"
+    }
+  ]
+}

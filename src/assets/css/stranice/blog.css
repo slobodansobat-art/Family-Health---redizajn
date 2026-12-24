@@ -64,7 +64,7 @@
 .blog-lista { padding-block: 24px var(--sekcija); }
 .blog-lista__vrh { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 14px; }
 .blog-lista__naslov { font-family: var(--font-naslov); font-size: 30px; line-height: 1.15; color: var(--ljubicasta-800); }
-.blog-lista__filter .cip { cursor: pointer; }
+.blog-lista__filter .cip { cursor: pointer; min-height: 44px; }
 .blog-lista__stavke { list-style: none; border-top: 1px solid var(--linija); }
 .blog-stavka { border-bottom: 1px solid var(--linija); }
 .blog-stavka__unutra {

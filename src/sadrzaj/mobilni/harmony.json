@@ -1,0 +1,485 @@
+{
+  "_naziv": "Harmony (telefon)",
+  "tekstovi": [
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "tff15ee",
+      "tekst": "/ Harmony"
+    },
+    {
+      "id": "t7c9f80",
+      "tekst": "Harmony test, iz jedne epruvete krvi."
+    },
+    {
+      "id": "t7f5a7c",
+      "tekst": "Test kompanije Roche. Od 10. nedelje, bez rizika za bebu, a krv vadimo i kod vas kući."
+    },
+    {
+      "id": "t6755e6",
+      "tekst": "Cena"
+    },
+    {
+      "id": "t6e0d84",
+      "tekst": "od {cenaTrio}"
+    },
+    {
+      "id": "t5d7663",
+      "tekst": "Rezultat za"
+    },
+    {
+      "id": "tbbe40f",
+      "tekst": "3 radna dana"
+    },
+    {
+      "id": "te56fdd",
+      "tekst": "Zakažite vađenje krvi"
+    },
+    {
+      "id": "ta00a91",
+      "tekst": "Dolazak na vašu adresu je besplatan, u celoj Srbiji"
+    },
+    {
+      "id": "tbed79d",
+      "tekst": "3 rate bez kamate, uz Banca Intesa kartice"
+    },
+    {
+      "id": "t61fd76",
+      "tekst": "Javljamo vam se istog radnog dana"
+    },
+    {
+      "id": "t09e2b4",
+      "tekst": "Manje lažnih uzbuna"
+    },
+    {
+      "id": "t0b42ae",
+      "tekst": "Koliko često se visok rizik za Daunov sindrom zaista potvrdi:"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tbc49f3",
+      "tekst": "81%"
+    },
+    {
+      "id": "taec49c",
+      "tekst": "Kombinovani (double) test"
+    },
+    {
+      "id": "t42aeca",
+      "tekst": "3,4%"
+    },
+    {
+      "id": "t25df86",
+      "tekst": "Studija NEXT. Izvor: Roche. Manje lažnih uzbuna znači i manje nepotrebnih amniocenteza."
+    },
+    {
+      "id": "t35f4a8",
+      "tekst": "78"
+    },
+    {
+      "id": "t4720ec",
+      "tekst": "objavljenih studija, sa više od 330.000 žena"
+    },
+    {
+      "id": "t7c0d8d",
+      "tekst": "> 99%"
+    },
+    {
+      "id": "tddcc59",
+      "tekst": "otkrivenih slučajeva Daunovog sindroma"
+    },
+    {
+      "id": "tef20a6",
+      "tekst": "Šta Harmony radi drugačije"
+    },
+    {
+      "id": "te18eb5",
+      "tekst": "Ciljano i dubinski analizira baš hromozome koji se ispituju (tehnologija DANSR)."
+    },
+    {
+      "id": "t5091f0",
+      "tekst": "Udeo DNK bebe se meri u svakom uzorku (SNP mikroaraj), a ne procenjuje. Ako ga nema dovoljno, ne dobijate nepouzdan rezultat, nego besplatno novo vađenje krvi."
+    },
+    {
+      "id": "ta65962",
+      "tekst": "Lažno pozitivnih rezultata je manje od 0,1%."
+    },
+    {
+      "id": "t7da19f",
+      "tekst": "Izaberite paket"
+    },
+    {
+      "id": "t36b3e0",
+      "tekst": "Harmony {{ p.name }}"
+    },
+    {
+      "id": "tafb6c3",
+      "tekst": "Zakažite {{ selFull }}"
+    },
+    {
+      "id": "t16ae65",
+      "tekst": "ili 3 rate po {{ rate }}, bez kamate, uz Banca Intesa kartice"
+    },
+    {
+      "id": "t9c868d",
+      "tekst": "Kombinovani (double) test se radi uvek."
+    },
+    {
+      "id": "tb19878",
+      "tekst": "Prenatalni test ga dopunjuje, ali ne zamenjuje."
+    },
+    {
+      "id": "t601720",
+      "tekst": "Niste sigurni?"
+    },
+    {
+      "id": "t469aff",
+      "tekst": "Pomozite mi da izaberem"
+    },
+    {
+      "id": "tff87a3",
+      "tekst": "Ne morate nigde da idete"
+    },
+    {
+      "id": "td83149",
+      "tekst": "Naš medicinski tehničar dolazi u vreme koje vam odgovara. Uzima jednu epruvetu krvi, za nekoliko minuta. Ako želite, dođite u našu ordinaciju."
+    },
+    {
+      "id": "t2b53c8",
+      "tekst": "Šta rezultat znači"
+    },
+    {
+      "id": "t64970d",
+      "tekst": "Harmony je skrining test: pokazuje verovatnoću, a ne postavlja dijagnozu."
+    },
+    {
+      "id": "taaff23",
+      "tekst": "Sledeći korak:"
+    },
+    {
+      "id": "te76ead",
+      "tekst": "Uz test štedite {popustPrenatalni} na matične ćelije"
+    },
+    {
+      "id": "t40273a",
+      "tekst": "Čuvanje 20 godina plaćate"
+    },
+    {
+      "id": "t36eaca",
+      "tekst": "{cenaMaticnePopust}"
+    },
+    {
+      "id": "tf2840d",
+      "tekst": "umesto {cenaMaticne}, ili 12 rata po {rataMaticnePopust}, bez kamate, uz Banca Intesa kartice."
+    },
+    {
+      "id": "t8f6e2d",
+      "tekst": "Izračunajte svoju cenu"
+    },
+    {
+      "id": "t7fc434",
+      "tekst": "Česta pitanja"
+    },
+    {
+      "id": "td495fa",
+      "tekst": "Još pitanja"
+    },
+    {
+      "id": "tcfc888",
+      "tekst": "Ostavite broj. Zovemo istog radnog dana."
+    },
+    {
+      "id": "t527cfc",
+      "tekst": "Dogovaramo termin i odgovaramo na vaša pitanja. Razgovor je besplatan."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t84e11c",
+      "tekst": "Izabrali ste:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "pe644f1",
+      "tekst": "Trio"
+    },
+    {
+      "id": "p7899f0",
+      "tekst": "Trizomije 13, 18 i 21 · i za blizance"
+    },
+    {
+      "id": "p3ffda0",
+      "tekst": "Kvartet"
+    },
+    {
+      "id": "p434a58",
+      "tekst": "+ polni hromozomi · najčešći izbor"
+    },
+    {
+      "id": "p32ba78",
+      "tekst": "Plus"
+    },
+    {
+      "id": "pcd99f2",
+      "tekst": "+ DiGeorge mikrodelecija"
+    },
+    {
+      "id": "pbb1521",
+      "tekst": "Zakazivanje"
+    },
+    {
+      "id": "pdbce10",
+      "tekst": "Telefonom ili preko forme. Dogovaramo termin i da li krv vadimo u ordinaciji ili kod vas kući. Pripremite nalaz kombinovanog testa i ultrazvuka."
+    },
+    {
+      "id": "pd28bf0",
+      "tekst": "Vađenje krvi"
+    },
+    {
+      "id": "p06963c",
+      "tekst": "Jedna epruveta venske krvi, za nekoliko minuta. Ne morate biti našte. Dolazak na kućnu adresu ne naplaćujemo."
+    },
+    {
+      "id": "p83575c",
+      "tekst": "Analiza u laboratoriji"
+    },
+    {
+      "id": "p5e961d",
+      "tekst": "Laboratorija izdvaja delove DNK bebe iz krvi majke, meri njihov udeo i proverava broj hromozoma."
+    },
+    {
+      "id": "p0a87a6",
+      "tekst": "Rezultat"
+    },
+    {
+      "id": "pcb4356",
+      "tekst": "Za 3 radna dana od prijema uzorka. Rezultat tumači vaš ginekolog, zajedno sa ultrazvukom. [način dostave: potvrditi]"
+    },
+    {
+      "id": "p54c156",
+      "tekst": "Nizak rizik"
+    },
+    {
+      "id": "p2d27d4",
+      "tekst": "Verovatnoća za ispitivane hromozomske poremećaje je veoma mala. Test ipak ne isključuje poremećaj u potpunosti."
+    },
+    {
+      "id": "p8690aa",
+      "tekst": "Trudnoća se dalje vodi uobičajeno. Test ne zamenjuje ultrazvuk, koji otkriva i druge, fizičke promene."
+    },
+    {
+      "id": "p726e30",
+      "tekst": "Visok rizik"
+    },
+    {
+      "id": "p6115f8",
+      "tekst": "Verovatnoća za neki od ispitivanih poremećaja je veća od uobičajene. To još nije dijagnoza: skrining test može dati i lažno pozitivan rezultat."
+    },
+    {
+      "id": "p7fab7b",
+      "tekst": "Nalaz se potvrđuje dijagnostičkom metodom, najčešće amniocentezom, uz genetsko savetovanje. U slučaju pozitivnog rezultata laboratorija pokriva troškove amniocenteze [potvrditi]."
+    },
+    {
+      "id": "pf91d23",
+      "tekst": "Bez rezultata"
+    },
+    {
+      "id": "p54a788",
+      "tekst": "U malom broju slučajeva test ne može da izda rezultat, najčešće zato što u krvi ima premalo DNK bebe."
+    },
+    {
+      "id": "p76c5f9",
+      "tekst": "Preporučuje se ponovno vađenje krvi i testiranje, koje je besplatno, ili druga dijagnostička metoda."
+    },
+    {
+      "id": "pe4e30e",
+      "tekst": "Da li Harmony zamenjuje kombinovani (double) test?"
+    },
+    {
+      "id": "p0123a1",
+      "tekst": "Ne. Kombinovani (double) test se radi uvek, pre prenatalnog testa. Njegov ultrazvučni deo pregleda razvoj bebe, a to test iz krvi ne može da zameni. Harmony se radi uz njega, da bi se rizik za hromozomske poremećaje proverio preciznije."
+    },
+    {
+      "id": "p7a159d",
+      "tekst": "Da li treba da uradim Harmony test ako imam manje od 35 godina?"
+    },
+    {
+      "id": "p4352d3",
+      "tekst": "Stručna udruženja preporučuju da se test ponudi svakoj trudnici. Većina beba sa Daunovim sindromom rodi se kod majki mlađih od 35 godina, iako je rizik veći posle 35."
+    },
+    {
+      "id": "paadf8b",
+      "tekst": "Kako se pripremiti za vađenje krvi?"
+    },
+    {
+      "id": "pc358fb",
+      "tekst": "Nije potrebna posebna priprema. Ne morate biti našte, jer hrana, piće i doba dana ne utiču na genetski test. Pripremite poslednji nalaz ultrazvuka. Krv vadimo u našoj ordinaciji ili kod vas kući, a dolazak ne naplaćujemo."
+    },
+    {
+      "id": "p1ffd56",
+      "tekst": "Imam blizance. Mogu li da uradim test?"
+    },
+    {
+      "id": "pa5140e",
+      "tekst": "Da. Kod blizanačke trudnoće radi se Harmony Trio, za trizomije 21, 18 i 13. Umesto pola svake bebe utvrđuje se samo da li je prisutan Y hromozom [potvrditi]. Polne aneuploidije i DiGeorge mikrodelecija ne mogu se ispitati Harmony testom kod blizanaca."
+    },
+    {
+      "id": "p15997a",
+      "tekst": "Trudnoća je začeta vantelesnom oplodnjom. Da li je test moguć?"
+    },
+    {
+      "id": "p76c7db",
+      "tekst": "Da, i kod trudnoća začetih vantelesnom oplodnjom, uključujući one sa doniranom jajnom ćelijom."
+    },
+    {
+      "id": "peca4d8",
+      "tekst": "Primam heparin. Da li to utiče na test?"
+    },
+    {
+      "id": "p4c4ab7",
+      "tekst": "Test je moguće uraditi i uz terapiju heparinom."
+    },
+    {
+      "id": "pc1bb43",
+      "tekst": "Mogu li da saznam pol bebe?"
+    },
+    {
+      "id": "p42944a",
+      "tekst": "Da, pol bebe se određuje u paketima Kvartet i Plus. [potvrditi za paket Trio]"
+    },
+    {
+      "id": "pe9d4f3",
+      "tekst": "Da li dobar rezultat znači da je beba potpuno zdrava?"
+    },
+    {
+      "id": "p358b7c",
+      "tekst": "Ne u potpunosti. Test ispituje samo određene hromozomske poremećaje i postoji veoma mala mogućnost lažno negativnog rezultata. Zato redovni ultrazvučni pregledi ostaju važni."
+    },
+    {
+      "id": "p9bd5b4",
+      "tekst": "Harmony "
+    }
+  ]
+}

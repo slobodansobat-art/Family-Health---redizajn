@@ -1,0 +1,209 @@
+{
+  "_naziv": "O nama (telefon)",
+  "tekstovi": [
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "t2e52e7",
+      "tekst": "Kompanija u vlasništvu lekara."
+    },
+    {
+      "id": "t76fd24",
+      "tekst": "Pacijentima u Srbiji omogućavamo genetske analize i čuvanje matičnih ćelija u vodećim laboratorijama i bankama u Evropi. Sve ostalo, od vađenja krvi do tumačenja nalaza, organizujemo mi."
+    },
+    {
+      "id": "t2b9d41",
+      "tekst": "[fotografija dr Antovića]"
+    },
+    {
+      "id": "tb1c308",
+      "tekst": "dr Aleksandar Antović"
+    },
+    {
+      "id": "t2b6fe2",
+      "tekst": "Osnivač, specijalista interne medicine. Gostovao na RTS-u, N1, TV Prvoj, Euronews Srbija, RTV-u i Tanjugu."
+    },
+    {
+      "id": "t9fbf60",
+      "tekst": "Krv vadimo kod vas kući ili u ordinaciji. Analizira se tamo gde je najbolje."
+    },
+    {
+      "id": "t23cdde",
+      "tekst": "Ne pravimo kompromis oko laboratorije. Biramo partnere po kvalitetu, a logistiku, dozvole i transport preuzimamo mi."
+    },
+    {
+      "id": "t30f459",
+      "tekst": "Beograd"
+    },
+    {
+      "id": "t894f8b",
+      "tekst": "Tibingen, Nemačka"
+    },
+    {
+      "id": "t1e7761",
+      "tekst": "Velika Britanija"
+    },
+    {
+      "id": "t74c830",
+      "tekst": "· CeGaT, genetika tumora; Cenata (deo CeGaT grupe), Harmony test"
+    },
+    {
+      "id": "ta7414e",
+      "tekst": "Cells4Life, Velika Britanija"
+    },
+    {
+      "id": "te0281b",
+      "tekst": "· čuvanje matičnih ćelija, TotiCyte"
+    },
+    {
+      "id": "t4a6ba0",
+      "tekst": "U medijima"
+    },
+    {
+      "id": "te205fd",
+      "tekst": "Dr Aleksandar Antović o genetskim analizama i matičnim ćelijama u emisijama nacionalnih televizija."
+    },
+    {
+      "id": "t83c482",
+      "tekst": "[kadar iz emisije]"
+    },
+    {
+      "id": "t243653",
+      "tekst": "RTS"
+    },
+    {
+      "id": "tf3aadc",
+      "tekst": "[naziv emisije i teme: dodati]"
+    },
+    {
+      "id": "t37542a",
+      "tekst": "[datum i link ka snimku: dodati]"
+    },
+    {
+      "id": "t86bc43",
+      "tekst": "N1"
+    },
+    {
+      "id": "tae15f8",
+      "tekst": "TV Prva"
+    },
+    {
+      "id": "tc90276",
+      "tekst": "Euronews Srbija"
+    },
+    {
+      "id": "tad2d89",
+      "tekst": "RTV"
+    },
+    {
+      "id": "t4f2db1",
+      "tekst": "Tanjug"
+    },
+    {
+      "id": "td87534",
+      "tekst": "Prvi razgovor je besplatan, bez obzira na to šta vas zanima."
+    },
+    {
+      "id": "t87a6dc",
+      "tekst": "Kontakt i ordinacija"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    }
+  ]
+}

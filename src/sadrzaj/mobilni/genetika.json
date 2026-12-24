@@ -1,0 +1,321 @@
+{
+  "_naziv": "Ostala genetika (telefon)",
+  "tekstovi": [
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "t3c694c",
+      "tekst": "Genetika za planiranje porodice, plodnost i prevenciju."
+    },
+    {
+      "id": "t81075c",
+      "tekst": "Krenite od situacije u kojoj ste. Pre svake analize imate besplatnu konsultaciju, da ne radite ništa što vam ne treba."
+    },
+    {
+      "id": "td6df83",
+      "tekst": "Šta od ovoga važi za vas?"
+    },
+    {
+      "id": "td5e2a0",
+      "tekst": "Uzorak:"
+    },
+    {
+      "id": "t265c55",
+      "tekst": "Rezultat:"
+    },
+    {
+      "id": "ta45de6",
+      "tekst": "Besplatne konsultacije"
+    },
+    {
+      "id": "t3a4d3e",
+      "tekst": "Tražite onkogenetiku, prenatalni test ili matične ćelije?"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "pee86d2",
+      "tekst": "Planiramo trudnoću"
+    },
+    {
+      "id": "p7b4953",
+      "tekst": "Pre trudnoće: da li ste nosioci?"
+    },
+    {
+      "id": "p708967",
+      "tekst": "Zdravi roditelji mogu da nose istu recesivnu mutaciju i da je prenesu detetu. Panel proverava oba partnera pre trudnoće, a nalaz prati detaljno genetsko savetovanje."
+    },
+    {
+      "id": "p972023",
+      "tekst": "Panel za planiranje porodice"
+    },
+    {
+      "id": "p2fea8c",
+      "tekst": "1.944 recesivna gena"
+    },
+    {
+      "id": "p739a96",
+      "tekst": "Posebno cistična fibroza i spinalna mišićna atrofija (SMA). Preporučuje se kod srodnih partnera, partnera istog porekla ili kada u porodici postoji bolest."
+    },
+    {
+      "id": "p565511",
+      "tekst": "krv oba partnera"
+    },
+    {
+      "id": "pb01ec1",
+      "tekst": "3–4 nedelje"
+    },
+    {
+      "id": "p823873",
+      "tekst": "Teško ostvarujemo trudnoću"
+    },
+    {
+      "id": "pcdf6d9",
+      "tekst": "Genetski uzroci neplodnosti"
+    },
+    {
+      "id": "p6d3ebc",
+      "tekst": "Kada se uzrok ne vidi standardnim pregledima, genetski panel može da ga pronađe. Izbor panela zavisi od anamneze, a kod muškarca i od spermograma."
+    },
+    {
+      "id": "p7175c4",
+      "tekst": "Paneli plodnosti za žene"
+    },
+    {
+      "id": "p2f062c",
+      "tekst": "4 panela, do 132 gena"
+    },
+    {
+      "id": "p3dbd14",
+      "tekst": "Prevremena insuficijencija jajnika, nerazvijeni jajnici, ponovljeni spontani pobačaji i potpuni panel."
+    },
+    {
+      "id": "p0f1097",
+      "tekst": "Paneli plodnosti za muškarce"
+    },
+    {
+      "id": "p94d24b",
+      "tekst": "6 panela, do 167 gena"
+    },
+    {
+      "id": "pe68efd",
+      "tekst": "Azoospermija, oligozoospermija, astenozoospermija, teratozoospermija i potpuni panel."
+    },
+    {
+      "id": "pb77ce7",
+      "tekst": "3 panela"
+    },
+    {
+      "id": "p23e639",
+      "tekst": "Kongenitalna hipotireoza, hipogonadotropni hipogonadizam (i Kalmanov sindrom), deficit hormona hipofize."
+    },
+    {
+      "id": "p099a45",
+      "tekst": "Radimo vantelesnu oplodnju"
+    },
+    {
+      "id": "pe52944",
+      "tekst": "Genetika embriona pre transfera"
+    },
+    {
+      "id": "p66abc6",
+      "tekst": "Kod vantelesne oplodnje embrioni se mogu proveriti pre vraćanja u matericu, kako bi se izbegli oni sa hromozomskim odstupanjima."
+    },
+    {
+      "id": "p518724",
+      "tekst": "broj hromozoma embriona"
+    },
+    {
+      "id": "pbde2e0",
+      "tekst": "Za parove u postupku vantelesne oplodnje. Udeo embriona sa odstupanjima raste sa godinama majke."
+    },
+    {
+      "id": "p0ebade",
+      "tekst": "biopsija embriona"
+    },
+    {
+      "id": "p2b80ef",
+      "tekst": "poznata promena u porodici"
+    },
+    {
+      "id": "pf75c47",
+      "tekst": "Kada jedan ili oba partnera nose poznatu hromozomsku ili genetsku promenu, embrioni se proveravaju baš na nju."
+    },
+    {
+      "id": "p67bdc6",
+      "tekst": "Ultrazvuk je pokazao odstupanje"
+    },
+    {
+      "id": "p475252",
+      "tekst": "Prenatalni trio egzom"
+    },
+    {
+      "id": "pe34597",
+      "tekst": "Kada ultrazvuk pokaže strukturnu promenu kod bebe, analiza egzoma oba roditelja i bebe traži genetski uzrok."
+    },
+    {
+      "id": "p05cdb9",
+      "tekst": "Prenatalni trio egzom (ExomeXtra)"
+    },
+    {
+      "id": "p0b5b23",
+      "tekst": "oko 23.000 gena"
+    },
+    {
+      "id": "pc3820e",
+      "tekst": "Egzomi oba roditelja i bebe, uz mitohondrijsku DNK, sa pokrivenošću 100×."
+    },
+    {
+      "id": "pd48b9c",
+      "tekst": "krv roditelja i plodova voda"
+    },
+    {
+      "id": "pb8ba5e",
+      "tekst": "Želim da znam svoje rizike"
+    },
+    {
+      "id": "p5e5fb7",
+      "tekst": "Preventivna genetika"
+    },
+    {
+      "id": "p8d94b4",
+      "tekst": "Paneli za nasledne rizike, da se prevencija i lečenje planiraju na vreme. Pre analize preporučujemo razgovor sa genetičarem."
+    },
+    {
+      "id": "p0b571f",
+      "tekst": "Preventivni paneli, 12 modula"
+    },
+    {
+      "id": "pabe65e",
+      "tekst": "mogu se kombinovati"
+    },
+    {
+      "id": "p78bf7a",
+      "tekst": "Tumori, kardiovaskularne bolesti, tromboze, gvožđe i bakar, hiperholesterolemija, oči, maligna hipertermija, metabolizam lekova, dijabetes, urođene greške metabolizma, bubrezi i ACMG panel."
+    },
+    {
+      "id": "p1a1da4",
+      "tekst": "Farmakogenomika"
+    },
+    {
+      "id": "p67e3ba",
+      "tekst": "geni i lekovi"
+    },
+    {
+      "id": "p8e8bf2",
+      "tekst": "Pokazuje kako vaši geni utiču na delovanje i razgradnju lekova, na primer lekova protiv bolova, antidepresiva i lekova protiv zgrušavanja krvi. Na osnovu nalaza lekar lakše bira lek i dozu koji vama odgovaraju. Radi se jednom, a nalaz važi celog života."
+    },
+    {
+      "id": "p8140ca",
+      "tekst": "Sumnja na genetsku bolest"
+    },
+    {
+      "id": "p18b75c",
+      "tekst": "Opšta genetika i sekvenciranje egzoma"
+    },
+    {
+      "id": "p732923",
+      "tekst": "Kada lekar sumnja na genetsku bolest, a ciljani testovi ne daju odgovor, analiza celog egzoma pregleda sve gene koji kodiraju proteine."
+    },
+    {
+      "id": "pac42aa",
+      "tekst": "Sekvenciranje celog egzoma"
+    }
+  ]
+}

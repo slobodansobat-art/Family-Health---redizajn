@@ -17,10 +17,13 @@ const pagination = {
 };
 const permalink = (data) => `/onkogenetika/analize/${data.analiza.slug}/`;
 const telo = "analiza";
+const MOB = { "cancer-precision": "precision", "cancer-essential": "essential", "cancer-detect": "detect", "mrd-pracenje": "mrd", "cancer-advice": "advice" };
 const zaglavlje = { tema: "tamna", oblast: "onko", nazad: "/onkogenetika/analize/" };
 const donjaTraka = { tekst: "Zakažite konsultacije", link: "#kontakt" };
 const skripte = ["stranice/analiza.js"];
 const eleventyComputed = {
+  // Ekran za telefon (src/mobilni); nova analiza bez svog ekrana koristi zajednički sadržaj
+  mob: (data) => MOB[(data.analiza || {}).slug] || "",
   // SEO iz analiza.stranica.seo; ako ga nema: naziv i kratak opis analize
   seo: (data) => {
     const a = data.analiza || {};

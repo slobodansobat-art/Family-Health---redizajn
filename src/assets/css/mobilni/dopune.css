@@ -1,0 +1,19 @@
+/* Ručne dopune za telefon (ne diraju se pri uvozu sa kanvasa) */
+.mob > div { width: auto !important; }
+.mob nav[aria-label="Brzi kontakt"] { padding-bottom: calc(18px + env(safe-area-inset-bottom)) !important; }
+/* Meni preko celog ekrana */
+#mobilni-meni { position: fixed; inset: 0; z-index: 60; overflow-y: auto; overscroll-behavior: contain; background: #FFFFFF; }
+.meni-otvoren { overflow: hidden; }
+/* Blog: zajednički sadržaj, a zaglavlje, futer i donja traka sa telefona */
+.mob__deo { min-height: 0 !important; overflow: visible !important; }
+.mob__traka { position: sticky; bottom: 0; z-index: 40; }
+.mob :is(h1, h2, h3, blockquote) { text-wrap: pretty; }
+/* Tablet uspravno (600–959px): ekran sa telefona, uvećan i u sredini */
+@media (min-width: 600px) {
+  .mob > div { max-width: none !important; }
+  [data-mob="pocetna"] .fh-blob.m22 { height: 336px; }
+  [data-mob="pocetna"] .fh-blob.m23 { height: 320px; }
+}
+/* Poruke o grešci u formama */
+.mob .polje__greska { display: block; margin-top: 6px; font: 500 14px/1.4 'IBM Plex Sans', system-ui, sans-serif; color: #B3261E; }
+.mob [aria-invalid="true"] { border-color: #B3261E !important; }

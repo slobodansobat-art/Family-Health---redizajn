@@ -1,0 +1,689 @@
+{
+  "_naziv": "Cancer Precision (telefon)",
+  "tekstovi": [
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "t16e62c",
+      "tekst": "Analiza tumora za izbor ciljane terapije"
+    },
+    {
+      "id": "t6aa93d",
+      "tekst": "Cancer Precision"
+    },
+    {
+      "id": "tdce68d",
+      "tekst": "Poredimo genetski zapis tumora i zdravog tkiva i za svaku važnu promenu navodimo da li postoji ciljani lek ili klinička studija."
+    },
+    {
+      "id": "t42ab11",
+      "tekst": "Uzorak"
+    },
+    {
+      "id": "tfedfe1",
+      "tekst": "Tkivo tumora i krv"
+    },
+    {
+      "id": "t0a87a6",
+      "tekst": "Rezultat"
+    },
+    {
+      "id": "t031b54",
+      "tekst": "Za 4 do 6 nedelja"
+    },
+    {
+      "id": "t7376bf",
+      "tekst": "Zakažite besplatne konsultacije"
+    },
+    {
+      "id": "t8c103f",
+      "tekst": "Prvi razgovor sa lekarom je besplatan"
+    },
+    {
+      "id": "t6684ab",
+      "tekst": "Nije potrebna nova biopsija"
+    },
+    {
+      "id": "t61fd76",
+      "tekst": "Javljamo vam se istog radnog dana"
+    },
+    {
+      "id": "t4f21ae",
+      "tekst": "Za pacijente"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t9ff224",
+      "tekst": "Šta analiza pokazuje"
+    },
+    {
+      "id": "t71b260",
+      "tekst": "Svaki tumor nastaje zbog promena u genima, i te promene se razlikuju od pacijenta do pacijenta, čak i kod iste dijagnoze."
+    },
+    {
+      "id": "tc0f92a",
+      "tekst": "Dva uzorka"
+    },
+    {
+      "id": "tfaed3f",
+      "tekst": "Tkivo tumora"
+    },
+    {
+      "id": "td063af",
+      "tekst": "iz patologije"
+    },
+    {
+      "id": "t7d00b7",
+      "tekst": "Krv, kao zdravo"
+    },
+    {
+      "id": "tc44dbd",
+      "tekst": "tkivo za poređenje"
+    },
+    {
+      "id": "ta7c93d",
+      "tekst": "Poređenje genetskog zapisa"
+    },
+    {
+      "id": "t2652d1",
+      "tekst": "Tumor"
+    },
+    {
+      "id": "t97e81c",
+      "tekst": "Zdravo tkivo"
+    },
+    {
+      "id": "tfd46bd",
+      "tekst": "samo u tumoru"
+    },
+    {
+      "id": "t0b7037",
+      "tekst": "u oba: nasleđeno"
+    },
+    {
+      "id": "t17bb22",
+      "tekst": "Šta izveštaj pokazuje"
+    },
+    {
+      "id": "tde6a4f",
+      "tekst": "Ciljani lekovi"
+    },
+    {
+      "id": "t87e4cb",
+      "tekst": "i studije"
+    },
+    {
+      "id": "te49592",
+      "tekst": "TMB, MSI, HRD"
+    },
+    {
+      "id": "tb78761",
+      "tekst": "imunoterapija"
+    },
+    {
+      "id": "tf093ca",
+      "tekst": "Nasledni"
+    },
+    {
+      "id": "t6729d7",
+      "tekst": "rizik"
+    },
+    {
+      "id": "td7f09f",
+      "tekst": "Zato se uz tkivo tumora uzima i krv: poređenjem se vidi šta je promena samo u tumoru, a šta je nasleđeno."
+    },
+    {
+      "id": "t6f6c2c",
+      "tekst": "Detaljnije objašnjenje"
+    },
+    {
+      "id": "tce3431",
+      "tekst": "Cancer Precision čita stotine gena povezanih sa tumorima i poredi ih sa zdravim tkivom iz krvi. Tako se tačno vidi koje promene ima tumor, a koje su nasleđene."
+    },
+    {
+      "id": "t96474a",
+      "tekst": "Za svaku promenu izveštaj navodi da li postoji lek koji je cilja. Vaš onkolog tako dobija osnovu za izbor terapije koja odgovara baš vašem tumoru."
+    },
+    {
+      "id": "t629a29",
+      "tekst": "Kada se preporučuje"
+    },
+    {
+      "id": "t10c3b1",
+      "tekst": "Kada onkolog bira terapiju posle dijagnoze ili razmatra ciljanu terapiju i imunoterapiju"
+    },
+    {
+      "id": "t294dd0",
+      "tekst": "Kada dosadašnja terapija ne daje očekivani odgovor"
+    },
+    {
+      "id": "tadf918",
+      "tekst": "Kod retkih tumora, sa malo standardnih opcija"
+    },
+    {
+      "id": "t0333fb",
+      "tekst": "Šta analiza može da vam donese"
+    },
+    {
+      "id": "t005cfe",
+      "tekst": "Više genetskih informacija"
+    },
+    {
+      "id": "t1b0e13",
+      "tekst": "Analiza 781 gena povezanih sa tumorima i genskih fuzija u više od 30 gena, važnih za izbor ciljane terapije."
+    },
+    {
+      "id": "tf9627b",
+      "tekst": "Bolje razumevanje tumora"
+    },
+    {
+      "id": "te6a291",
+      "tekst": "Poređenjem tumora i zdravog tkiva razlikuju se promene nastale u tumoru od onih koje su nasleđene."
+    },
+    {
+      "id": "tcb4561",
+      "tekst": "Podrška izboru lečenja"
+    },
+    {
+      "id": "tfcdf5e",
+      "tekst": "TMB, MSI i HRD pomažu onkologu da proceni da li bi imunoterapija ili PARP inhibitori mogli da deluju."
+    },
+    {
+      "id": "t260355",
+      "tekst": "Šta je potrebno od vas"
+    },
+    {
+      "id": "tf93d73",
+      "tekst": "Vi donosite"
+    },
+    {
+      "id": "t596efb",
+      "tekst": "Patohistološki nalaz i otpusnu listu"
+    },
+    {
+      "id": "te96534",
+      "tekst": "Tkivo tumora, koje čuva patologija bolnice. Kažemo vam tačno šta da tražite."
+    },
+    {
+      "id": "tbc0cc0",
+      "tekst": "Ostalo radimo mi"
+    },
+    {
+      "id": "te6c297",
+      "tekst": "Besplatan razgovor sa lekarom, uz procenu i cenu"
+    },
+    {
+      "id": "t660894",
+      "tekst": "Krv vadimo u ordinaciji ili kod vas kući, bez naplate dolaska"
+    },
+    {
+      "id": "t2ef3fd",
+      "tekst": "Uzorke šaljemo u laboratoriju u Nemačkoj"
+    },
+    {
+      "id": "t27a166",
+      "tekst": "Izveštaj za vas i vašeg onkologa, za 4 do 6 nedelja"
+    },
+    {
+      "id": "t661a89",
+      "tekst": "Koliko košta?"
+    },
+    {
+      "id": "t412570",
+      "tekst": "Zavisi od analize i dodataka koji imaju smisla za vaš slučaj. Tačnu cenu dobijate na besplatnim konsultacijama, pre nego što se za bilo šta odlučite."
+    },
+    {
+      "id": "td9c877",
+      "tekst": "Opcija: Double Best"
+    },
+    {
+      "id": "t975261",
+      "tekst": "Tkivo i krv zajedno"
+    },
+    {
+      "id": "tb874cb",
+      "tekst": "Uz analizu tkiva radi se i tečna biopsija iz krvi (Cancer Detect). Dobijate detaljan profil tumora i dodatni uvid iz krvi, a analiza krvi kasnije može da se ponavlja tokom lečenja."
+    },
+    {
+      "id": "t51443d",
+      "tekst": "Više o analizi iz krvi"
+    },
+    {
+      "id": "tc836c8",
+      "tekst": "Srodne analize"
+    },
+    {
+      "id": "tcb80e3",
+      "tekst": "Cancer Essential"
+    },
+    {
+      "id": "t156a0a",
+      "tekst": "Ciljani panel za određene tipove tumora"
+    },
+    {
+      "id": "t59e794",
+      "tekst": "Cancer Detect"
+    },
+    {
+      "id": "tb59e25",
+      "tekst": "Tečna biopsija, iz krvi"
+    },
+    {
+      "id": "t113405",
+      "tekst": "MRD praćenje"
+    },
+    {
+      "id": "t5846dc",
+      "tekst": "Praćenje posle lečenja"
+    },
+    {
+      "id": "td5029e",
+      "tekst": "Cancer Advice"
+    },
+    {
+      "id": "ta6f92d",
+      "tekst": "Konzilijum nemačkih onkologa"
+    },
+    {
+      "id": "t4acc9c",
+      "tekst": "Tehnički podaci"
+    },
+    {
+      "id": "t3b21d2",
+      "tekst": "Sveobuhvatna NGS analiza solidnih tumora uz poređenje tumorskog i normalnog tkiva, koje pouzdano razdvaja somatske od germinativnih varijanti."
+    },
+    {
+      "id": "tb8da6d",
+      "tekst": "Panel"
+    },
+    {
+      "id": "t415b93",
+      "tekst": "781 gen povezan sa razvojem i lečenjem solidnih tumora"
+    },
+    {
+      "id": "t4df7e3",
+      "tekst": "Fuzije"
+    },
+    {
+      "id": "t9375cc",
+      "tekst": "Terapijski relevantne genske fuzije u više od 30 gena"
+    },
+    {
+      "id": "t207a6f",
+      "tekst": "Promene"
+    },
+    {
+      "id": "t709979",
+      "tekst": "SNV, insercije i delecije, translokacije, CNV"
+    },
+    {
+      "id": "t86a74a",
+      "tekst": "Biomarkeri"
+    },
+    {
+      "id": "tffcc4d",
+      "tekst": "TMB, MSI i HRD, za procenu imunoterapije i PARP inhibitora"
+    },
+    {
+      "id": "t199863",
+      "tekst": "Onkogene infekcije"
+    },
+    {
+      "id": "t3cf049",
+      "tekst": "HPV, EBV, MCV, CMV, H. pylori, HBV"
+    },
+    {
+      "id": "t0d3334",
+      "tekst": "Metoda"
+    },
+    {
+      "id": "teb0174",
+      "tekst": "NGS, tumor–normal; dubina 500–1.000×"
+    },
+    {
+      "id": "t4fc6ad",
+      "tekst": "Senzitivnost i specifičnost"
+    },
+    {
+      "id": "tc2ddcb",
+      "tekst": "> 97,6% / > 99,9%"
+    },
+    {
+      "id": "t9a91af",
+      "tekst": "Dodatno, po dogovoru"
+    },
+    {
+      "id": "t45253f",
+      "tekst": "RNA analiza fuzionih transkripata, ekspresija gena, multiplex imunofluorescencija"
+    },
+    {
+      "id": "t1878e3",
+      "tekst": "Vreme izrade"
+    },
+    {
+      "id": "t763928",
+      "tekst": "4–6 nedelja od prijema uzorka u laboratoriju"
+    },
+    {
+      "id": "ta39e4c",
+      "tekst": "Tumorsko tkivo:"
+    },
+    {
+      "id": "t7f012b",
+      "tekst": "uzorak iz patologije, sa najmanje 20% tumorskih ćelija"
+    },
+    {
+      "id": "tf76074",
+      "tekst": "Normalno tkivo:"
+    },
+    {
+      "id": "t4aec02",
+      "tekst": "krv u EDTA epruveti od 3,0 ml"
+    },
+    {
+      "id": "tc54888",
+      "tekst": "Uz uzorak: patohistološki nalaz i popunjen uputni obrazac"
+    },
+    {
+      "id": "t91e37a",
+      "tekst": "Uzorak iz patologije donosi pacijent. Transport u laboratoriju organizuje Family Health."
+    },
+    {
+      "id": "t7bc70b",
+      "tekst": "Medicinski izveštaj sadrži"
+    },
+    {
+      "id": "tf6d8ac",
+      "tekst": "Varijante sa potencijalnim terapijskim značajem"
+    },
+    {
+      "id": "tb2dbc7",
+      "tekst": "Pregled terapijskih opcija, uključujući lekove sa EMA/FDA odobrenjem"
+    },
+    {
+      "id": "tc98414",
+      "tekst": "TMB, MSI i HRD, značajne za imunoterapiju i PARP inhibitore"
+    },
+    {
+      "id": "t7c3436",
+      "tekst": "Klinički relevantne nasledne i odabrane farmakogenetske varijante"
+    },
+    {
+      "id": "t5cfbfc",
+      "tekst": "Opcija: tumačenje konzilijuma nemačkih onkologa (Cancer Advice)"
+    },
+    {
+      "id": "tfaa665",
+      "tekst": "Uputite pacijenta"
+    },
+    {
+      "id": "t88cd8f",
+      "tekst": "Direktna linija za lekare,"
+    },
+    {
+      "id": "t4f0da3",
+      "tekst": "radnim danom od 8 do 16 h"
+    },
+    {
+      "id": "tf0a687",
+      "tekst": "{telefonLekari}"
+    },
+    {
+      "id": "t5c9908",
+      "tekst": "Prvi razgovor je besplatan."
+    },
+    {
+      "id": "tef495f",
+      "tekst": "Ostavite broj i lekar vam se javlja istog radnog dana. Ponesite nalaze koje imate."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5b68bb",
+      "tekst": "Pitate za:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t505e8c",
+      "tekst": "Javljate se kao"
+    },
+    {
+      "id": "tef5841",
+      "tekst": "Pacijent"
+    },
+    {
+      "id": "t19c430",
+      "tekst": "Član porodice"
+    },
+    {
+      "id": "t73e271",
+      "tekst": "Lekar"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "p9ee819",
+      "tekst": "Konsultacije"
+    },
+    {
+      "id": "p1111f9",
+      "tekst": "Besplatno"
+    },
+    {
+      "id": "p9ec2d2",
+      "tekst": "Prvo razgovaramo o nalazu"
+    },
+    {
+      "id": "pac466f",
+      "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu."
+    },
+    {
+      "id": "pe80a99",
+      "tekst": "Bez obaveze"
+    },
+    {
+      "id": "p884825",
+      "tekst": "Javljamo se istog radnog dana"
+    },
+    {
+      "id": "p892982",
+      "tekst": "Tkivo iz bolnice"
+    },
+    {
+      "id": "pf2b19b",
+      "tekst": "Donosite ga vi"
+    },
+    {
+      "id": "pc7bea1",
+      "tekst": "Tkivo već postoji u patologiji"
+    },
+    {
+      "id": "pf050f2",
+      "tekst": "Uzorak tumora čuva patologija bolnice u kojoj je rađena biopsija ili operacija. Preuzimate ga vi i donosite nama, a mi vam kažemo tačno šta da tražite."
+    },
+    {
+      "id": "p6684ab",
+      "tekst": "Nije potrebna nova biopsija"
+    },
+    {
+      "id": "p1bb163",
+      "tekst": "Uz uzorak: patohistološki nalaz"
+    },
+    {
+      "id": "pd28bf0",
+      "tekst": "Vađenje krvi"
+    },
+    {
+      "id": "p168ebd",
+      "tekst": "U ordinaciji ili kod kuće"
+    },
+    {
+      "id": "p4c9ca7",
+      "tekst": "Jedna epruveta krvi"
+    },
+    {
+      "id": "pfd350f",
+      "tekst": "Krv služi kao zdravo tkivo za poređenje. Vadimo je u našoj ordinaciji ili kod vas kući, a uzorci zatim putuju u laboratoriju u Nemačkoj."
+    },
+    {
+      "id": "p65872d",
+      "tekst": "Jedna EDTA epruveta, 3,0 ml"
+    },
+    {
+      "id": "pf7bd7c",
+      "tekst": "Dolazak na kućnu adresu ne naplaćujemo"
+    },
+    {
+      "id": "pf01373",
+      "tekst": "Izveštaj"
+    },
+    {
+      "id": "pdb81ed",
+      "tekst": "Za 4–6 nedelja"
+    },
+    {
+      "id": "pa1fba8",
+      "tekst": "Izveštaj za vas i vašeg onkologa"
+    },
+    {
+      "id": "pad4a86",
+      "tekst": "Izveštaj dobijate vi i vaš onkolog. Po želji ga tumači i konzilijum nemačkih onkologa, koji predlaže terapiju zajedno sa vašim lekarom."
+    },
+    {
+      "id": "p41477f",
+      "tekst": "Ciljani lekovi i studije za relevantne promene"
+    },
+    {
+      "id": "p5af79d",
+      "tekst": "Po želji: Cancer Advice konzilijum"
+    },
+    {
+      "id": "p009de8",
+      "tekst": "Za pacijente i porodicu"
+    },
+    {
+      "id": "p1f6005",
+      "tekst": "Za lekare"
+    }
+  ]
+}

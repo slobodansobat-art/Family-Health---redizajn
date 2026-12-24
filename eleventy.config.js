@@ -16,6 +16,9 @@ import fs from "node:fs";
 import path from "node:path";
 import markdownIt from "markdown-it";
 import { onkoMreza } from "./scripts/onko-mreza.js";
+import { formatirajEvre } from "./scripts/evri.js";
+import { nacrtaj, okvir } from "./scripts/mobilni/crtaj.js";
+export { formatirajEvre };
 
 const md = markdownIt({ html: false, linkify: true, typographer: false });
 
@@ -39,6 +42,8 @@ function sidraNaslova(biblioteka) {
   });
 }
 
+// Stavke mobilnog menija (za oznaku "Ovde ste")
+const MENI_OBLASTI = Object.fromEntries(["pocetna", "trudnoca", "harmony", "symphony", "maticne", "skola", "onko", "analize", "precision", "neo", "lekari", "onama", "genetika", "blog", "kontakt"].map((k) => [k, k]));
 const MESECI = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"];
 
 export default function (eleventyConfig) {
@@ -110,6 +115,11 @@ export default function (eleventyConfig) {
   // --- Kratki kodovi --------------------------------------------------------
   // Animirana mreža (onkogenetika). Upotreba: {% onkoMreza "naziv", 1 %}
   eleventyConfig.addShortcode("onkoMreza", (seme = "fh", brzina = 1) => onkoMreza(seme, brzina));
+  // Mobilni ekrani (src/mobilni): {% set m = mob | mobilni(kljuc, onko) %} -> m.telo, m.podaci
+  eleventyConfig.addWatchTarget("src/mobilni/");
+  eleventyConfig.addFilter("mobilni", (kljuc) => nacrtaj(kljuc));
+  eleventyConfig.addFilter("mobilniMeni", (kljuc, onko) => nacrtaj(onko ? "meni-onko" : "meni", { kljuc, oblasti: MENI_OBLASTI }).telo);
+  eleventyConfig.addFilter("mobilniOkvir", () => okvir());
   // Godina za futer.
   eleventyConfig.addShortcode("godina", () => String(new Date().getFullYear()));
 
@@ -143,14 +153,6 @@ export default function (eleventyConfig) {
 // Pomoćne funkcije
 // -----------------------------------------------------------------------------
 
-export function formatirajEvre(iznos) {
-  const broj = Number(iznos);
-  if (!isFinite(broj)) return String(iznos ?? "");
-  const zaokruzen = Math.round(broj * 100) / 100;
-  const [ceo, dec] = zaokruzen.toFixed(2).split(".");
-  const saTackama = ceo.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-  return (dec === "00" ? saTackama : `${saTackama},${dec}`) + " €";
-}
 
 // Fontovi se drže na samom sajtu (bez Google Fonts), zbog brzine i privatnosti.
 // Kopiraju se iz node_modules/@fontsource u src/assets/fonti.

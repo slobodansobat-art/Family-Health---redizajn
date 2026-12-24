@@ -2519,18 +2519,16 @@ collections:
                 widget: text
               - name: tekstMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: vadjenje
                 label: Vađenje
                 required: false
                 widget: string
               - name: vadjenjeMobilni
                 label: Vađenje (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: dugmeTekst
                 label: Dugme Tekst
                 required: false
@@ -2637,18 +2635,16 @@ collections:
                     widget: text
                   - name: tekstMobilni
                     label: Tekst (telefon)
+                    widget: hidden
                     required: false
-                    widget: text
-                    hint: Kraći tekst koji se prikazuje na telefonu.
               - name: izvor
                 label: Izvor
                 required: false
                 widget: text
               - name: izvorMobilni
                 label: Izvor (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: dijagram
                 label: Dijagram
                 required: false
@@ -2701,18 +2697,16 @@ collections:
                 widget: string
               - name: naslovMobilni
                 label: Naslov (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: uvod
                 label: Uvod
                 required: false
                 widget: text
               - name: uvodMobilni
                 label: Uvod (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: izabranPaket
                 label: Izabran Paket
                 required: false
@@ -2740,9 +2734,8 @@ collections:
                     widget: string
                   - name: opisMobilni
                     label: Opis (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: oznaka
                     label: Oznaka
                     required: false
@@ -2862,9 +2855,8 @@ collections:
                     widget: text
                   - name: tekstMobilni
                     label: Tekst (telefon)
+                    widget: hidden
                     required: false
-                    widget: text
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: cinjenice
                     label: Činjenice
                     required: false
@@ -2972,9 +2964,8 @@ collections:
                 widget: text
               - name: uvodMobilni
                 label: Uvod (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: napomenaMd
                 label: Napomena
                 required: false
@@ -3270,9 +3261,8 @@ collections:
                   - rich_text
               - name: tekstMdMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: dugmeGlavno
                 label: Dugme glavno
                 required: false
@@ -3374,9 +3364,8 @@ collections:
                   - rich_text
               - name: tekstMdMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: dugmeGlavno
                 label: Dugme glavno
                 required: false
@@ -3478,9 +3467,8 @@ collections:
                   - rich_text
               - name: tekstMdMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: dugmeGlavno
                 label: Dugme glavno
                 required: false
@@ -3537,9 +3525,8 @@ collections:
                         widget: text
                       - name: tekstMobilni
                         label: Tekst (telefon)
+                        widget: hidden
                         required: false
-                        widget: string
-                        hint: Kraći tekst koji se prikazuje na telefonu.
       - name: hvala
         label: Hvala (posle slanja forme)
         file: src/sadrzaj/stranice/hvala.json
@@ -3587,9 +3574,8 @@ collections:
                   - rich_text
               - name: tekstMdMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: dugmeGlavno
                 label: Dugme glavno
                 required: false
@@ -3646,9 +3632,8 @@ collections:
                         widget: string
                       - name: tekstMobilni
                         label: Tekst (telefon)
+                        widget: hidden
                         required: false
-                        widget: string
-                        hint: Kraći tekst koji se prikazuje na telefonu.
       - name: kontakt
         label: Kontakt
         file: src/sadrzaj/stranice/kontakt.json
@@ -4783,9 +4768,8 @@ collections:
                 widget: string
               - name: pretragaPlaceholderMobilni
                 label: Pretraga placeholder (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
           - name: katalog
             label: Katalog
             required: false
@@ -5417,25 +5401,8 @@ collections:
                     widget: string
                   - name: cipoviMobilni
                     label: Čipovi (telefon)
+                    widget: hidden
                     required: false
-                    widget: list
-                    label_singular: stavku
-                    collapsed: true
-                    summary: "{{fields.tekst}}"
-                    fields:
-                      - name: tekst
-                        label: Tekst
-                        required: false
-                        widget: string
-                      - name: link
-                        label: Link
-                        required: false
-                        widget: string
-                      - name: premium
-                        label: Premium
-                        required: false
-                        widget: boolean
-                    hint: Kraći tekst koji se prikazuje na telefonu.
               - name: trudnoca
                 label: Trudnoća
                 required: false
@@ -5516,56 +5483,12 @@ collections:
                     widget: string
                   - name: linkoviMobilni
                     label: Linkovi (telefon)
+                    widget: hidden
                     required: false
-                    widget: list
-                    label_singular: stavku
-                    collapsed: true
-                    summary: "{{fields.tekst}}"
-                    fields:
-                      - name: tekst
-                        label: Tekst
-                        required: false
-                        widget: string
-                      - name: link
-                        label: Link
-                        required: false
-                        widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
           - name: vremenskaLinijaMobilni
             label: Vremenska linija (telefon)
+            widget: hidden
             required: false
-            widget: object
-            collapsed: true
-            fields:
-              - name: naslov
-                label: Naslov
-                required: false
-                widget: string
-              - name: stavke
-                label: Stavke
-                required: false
-                widget: list
-                label_singular: stavku
-                collapsed: true
-                summary: "{{fields.period}}"
-                fields:
-                  - name: period
-                    label: Period
-                    required: false
-                    widget: string
-                  - name: naslov
-                    label: Naslov
-                    required: false
-                    widget: string
-                  - name: tekst
-                    label: Tekst
-                    required: false
-                    widget: string
-                  - name: prazanKrug
-                    label: Prazan krug
-                    required: false
-                    widget: boolean
-            hint: Kraći tekst koji se prikazuje na telefonu.
           - name: partneri
             label: Partneri
             required: false
@@ -5652,9 +5575,8 @@ collections:
                     widget: string
                   - name: tekstMobilni
                     label: Tekst (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: link
                     label: Link
                     required: false
@@ -5787,9 +5709,8 @@ collections:
                 widget: string
               - name: napomenaMobilni
                 label: Napomena (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
           - name: odeljci
             label: Odeljci
             required: false
@@ -6649,9 +6570,8 @@ collections:
                   - rich_text
               - name: tekstMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: napomenaMobilniMd
                 label: Napomena mobilni
                 required: false
@@ -6767,9 +6687,8 @@ collections:
                     widget: string
                   - name: opisMobilni
                     label: Opis (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: rezultat
                     label: Rezultat
                     required: false
@@ -6821,9 +6740,8 @@ collections:
                 widget: string
               - name: bezIzboraMobilni
                 label: Bez izbora (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: bezIzboraDugme
                 label: Bez izbora Dugme
                 required: false
@@ -7108,18 +7026,16 @@ collections:
                 widget: string
               - name: naslovMobilni
                 label: Naslov (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: uvod
                 label: Uvod
                 required: false
                 widget: text
               - name: uvodMobilni
                 label: Uvod (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: stavke
                 label: Stavke
                 required: false
@@ -7159,9 +7075,8 @@ collections:
                     widget: string
                   - name: tekstMobilni
                     label: Tekst (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: cena
                     label: Cena
                     required: false
@@ -7178,18 +7093,16 @@ collections:
                     widget: string
                   - name: rateTekstMobilni
                     label: Rate Tekst (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: isticanje
                     label: Isticanje
                     required: false
                     widget: string
                   - name: isticanjeMobilni
                     label: Isticanje (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: popust
                     label: Popust
                     required: false
@@ -7201,18 +7114,16 @@ collections:
                     widget: string
                   - name: popustTekstMobilni
                     label: Popust Tekst (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: napomena
                     label: Napomena
                     required: false
                     widget: text
                   - name: napomenaMobilni
                     label: Napomena (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
                   - name: dugme
                     label: Dugme
                     required: false
@@ -7243,9 +7154,8 @@ collections:
                 widget: text
               - name: tekstMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: maticneMd
                 label: Matične
                 required: false
@@ -7343,18 +7253,16 @@ collections:
                 widget: string
               - name: naslovMobilni
                 label: Naslov (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: tekst
                 label: Tekst
                 required: false
                 widget: string
               - name: tekstMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: forma
                 label: Forma
                 required: false
@@ -8077,9 +7985,8 @@ collections:
                 widget: text
               - name: tekstMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: text
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: izborOznaka
                 label: Izbor Oznaka
                 required: false
@@ -8260,9 +8167,8 @@ collections:
                     widget: text
                   - name: tekstMobilni
                     label: Tekst (telefon)
+                    widget: hidden
                     required: false
-                    widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
           - name: prijava
             label: Prijava
             required: false
@@ -8279,18 +8185,16 @@ collections:
                 widget: string
               - name: tekstMobilni
                 label: Tekst (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: napomena
                 label: Napomena
                 required: false
                 widget: text
               - name: napomenaMobilni
                 label: Napomena (telefon)
+                widget: hidden
                 required: false
-                widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
               - name: poljeIme
                 label: Polje ime
                 required: false
@@ -8402,6 +8306,761 @@ collections:
                     label: Odgovor
                     required: false
                     widget: text
+  - name: mobilni
+    label: Telefon (tekstovi ekrana)
+    editor:
+      preview: false
+    files:
+      - name: advice
+        label: Cancer Advice (telefon)
+        file: src/sadrzaj/mobilni/advice.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: analize
+        label: Sve analize (telefon)
+        file: src/sadrzaj/mobilni/analize.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: blog
+        label: "Blog: zaglavlje i futer (telefon)"
+        file: src/sadrzaj/mobilni/blog.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: detect
+        label: Cancer Detect (telefon)
+        file: src/sadrzaj/mobilni/detect.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: essential
+        label: Cancer Essential (telefon)
+        file: src/sadrzaj/mobilni/essential.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: genetika
+        label: Ostala genetika (telefon)
+        file: src/sadrzaj/mobilni/genetika.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: greska
+        label: Stranica ne postoji (404) (telefon)
+        file: src/sadrzaj/mobilni/greska.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: harmony
+        label: Harmony (telefon)
+        file: src/sadrzaj/mobilni/harmony.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: hvala-lekari
+        label: Hvala, uput lekara (telefon)
+        file: src/sadrzaj/mobilni/hvala-lekari.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: hvala-maticne
+        label: Hvala, matične ćelije (telefon)
+        file: src/sadrzaj/mobilni/hvala-maticne.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: hvala-prodajna
+        label: Hvala, prodajna stranica (telefon)
+        file: src/sadrzaj/mobilni/hvala-prodajna.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: hvala-skola
+        label: Hvala, škola (telefon)
+        file: src/sadrzaj/mobilni/hvala-skola.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: hvala-trudnoca
+        label: Hvala, trudnoća (telefon)
+        file: src/sadrzaj/mobilni/hvala-trudnoca.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: hvala
+        label: Hvala (telefon)
+        file: src/sadrzaj/mobilni/hvala.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: kontakt
+        label: Kontakt (telefon)
+        file: src/sadrzaj/mobilni/kontakt.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: lekari
+        label: Za lekare (telefon)
+        file: src/sadrzaj/mobilni/lekari.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: maticne
+        label: Matične ćelije (telefon)
+        file: src/sadrzaj/mobilni/maticne.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: meni-onko
+        label: Meni, onkogenetika na vrhu (telefon)
+        file: src/sadrzaj/mobilni/meni-onko.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: meni
+        label: Meni, trudnoća na vrhu (telefon)
+        file: src/sadrzaj/mobilni/meni.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: mrd
+        label: MRD praćenje (telefon)
+        file: src/sadrzaj/mobilni/mrd.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: neo
+        label: Cancer Neo (telefon)
+        file: src/sadrzaj/mobilni/neo.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: onama
+        label: O nama (telefon)
+        file: src/sadrzaj/mobilni/onama.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: onko
+        label: Onkogenetika (telefon)
+        file: src/sadrzaj/mobilni/onko.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: pocetna
+        label: Početna (telefon)
+        file: src/sadrzaj/mobilni/pocetna.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: precision
+        label: Cancer Precision (telefon)
+        file: src/sadrzaj/mobilni/precision.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: privatnost
+        label: Politika privatnosti (telefon)
+        file: src/sadrzaj/mobilni/privatnost.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: prodajna
+        label: "Prodajna stranica: matične ćelije (telefon)"
+        file: src/sadrzaj/mobilni/prodajna.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: skola
+        label: Škola Zdravo mama (telefon)
+        file: src/sadrzaj/mobilni/skola.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: symphony
+        label: Symphony (telefon)
+        file: src/sadrzaj/mobilni/symphony.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
+      - name: trudnoca
+        label: Trudnoća i beba (telefon)
+        file: src/sadrzaj/mobilni/trudnoca.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            widget: hidden
+            required: false
+          - name: tekstovi
+            label: Tekstovi, redom kako idu na ekranu
+            label_singular: tekst
+            widget: list
+            collapsed: true
+            summary: "{{fields.tekst}}"
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            hint: "Oznake u zagradama, npr. {cenaTrio} ili {telefon}, ostavite kako jesu: cene se menjaju na stranicama Trudnoća, Matične ćelije i Prodajna, a telefoni u Podešavanjima."
+            fields:
+              - name: id
+                label: Oznaka
+                widget: hidden
+              - name: tekst
+                label: Tekst
+                widget: text
   - name: analize
     label: Onko analize
     label_singular: analizu

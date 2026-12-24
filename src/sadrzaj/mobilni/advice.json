@@ -1,0 +1,617 @@
+{
+  "_naziv": "Cancer Advice (telefon)",
+  "tekstovi": [
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "t00b8c7",
+      "tekst": "Konzilijum nemačkih onkologa za vaš slučaj"
+    },
+    {
+      "id": "td5029e",
+      "tekst": "Cancer Advice"
+    },
+    {
+      "id": "t317c15",
+      "tekst": "Onkolozi laboratorije CeGaT pregledaju vaše nalaze, razgovaraju sa vama preko video poziva i pišu preporuku za sledeći korak."
+    },
+    {
+      "id": "t5bc9b1",
+      "tekst": "Potrebno"
+    },
+    {
+      "id": "t834a7a",
+      "tekst": "Nalazi koje već imate"
+    },
+    {
+      "id": "tf01373",
+      "tekst": "Izveštaj"
+    },
+    {
+      "id": "tfc8e71",
+      "tekst": "Za 2 nedelje, na engleskom"
+    },
+    {
+      "id": "t7376bf",
+      "tekst": "Zakažite besplatne konsultacije"
+    },
+    {
+      "id": "t8c103f",
+      "tekst": "Prvi razgovor sa lekarom je besplatan"
+    },
+    {
+      "id": "t36baf5",
+      "tekst": "Novi uzorak nije potreban"
+    },
+    {
+      "id": "td0a653",
+      "tekst": "Naš lekar vodi razgovor i prevodi"
+    },
+    {
+      "id": "t4f21ae",
+      "tekst": "Za pacijente"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "tf09752",
+      "tekst": "Šta je konzilijum"
+    },
+    {
+      "id": "t66e289",
+      "tekst": "Kada se čini da su mogućnosti lečenja ograničene, korisno je dodatno stručno mišljenje. Cancer Advice je konzilijum nemačkih onkologa koji pregleda sve vaše nalaze i dosadašnje lečenje."
+    },
+    {
+      "id": "tfe57db",
+      "tekst": "Vaši nalazi"
+    },
+    {
+      "id": "t42cc4a",
+      "tekst": "Patohistološki"
+    },
+    {
+      "id": "ta6977a",
+      "tekst": "nalaz"
+    },
+    {
+      "id": "tc73db8",
+      "tekst": "Genetske"
+    },
+    {
+      "id": "t508713",
+      "tekst": "analize"
+    },
+    {
+      "id": "t9bda42",
+      "tekst": "Dosadašnje"
+    },
+    {
+      "id": "tfccf9b",
+      "tekst": "terapije"
+    },
+    {
+      "id": "tcab1c9",
+      "tekst": "Razgovor sa konzilijumom"
+    },
+    {
+      "id": "t41c1d4",
+      "tekst": "Nemački onkolozi,"
+    },
+    {
+      "id": "tb6cf94",
+      "tekst": "laboratorija CeGaT"
+    },
+    {
+      "id": "ted702c",
+      "tekst": "Video poziv uz prevod"
+    },
+    {
+      "id": "t64c129",
+      "tekst": "Mogućnosti koje se razmatraju"
+    },
+    {
+      "id": "tc3631d",
+      "tekst": "Standardne"
+    },
+    {
+      "id": "t197ef9",
+      "tekst": "Van odobrene"
+    },
+    {
+      "id": "tb5db64",
+      "tekst": "indikacije"
+    },
+    {
+      "id": "t0e4e00",
+      "tekst": "Kliničke"
+    },
+    {
+      "id": "tc8f31c",
+      "tekst": "studije"
+    },
+    {
+      "id": "t9d67af",
+      "tekst": "Pisani izveštaj za vas i vašeg onkologa"
+    },
+    {
+      "id": "te0f5d3",
+      "tekst": "Konzilijum razmatra tri vrste mogućnosti: standardne terapije, lekove van odobrene indikacije i kliničke studije koje odgovaraju vašem slučaju."
+    },
+    {
+      "id": "t6f6c2c",
+      "tekst": "Detaljnije objašnjenje"
+    },
+    {
+      "id": "t703f76",
+      "tekst": "Sa lekarima konzilijuma razgovarate preko video poziva. Razgovor je na engleskom, a vodi ga naš lekar, koji vam ujedno i prevodi."
+    },
+    {
+      "id": "t924c1a",
+      "tekst": "Za dve nedelje dobijate pisani izveštaj sa mogućnostima za sledeći korak. Izveštaj je podrška vašem onkologu: odluku o terapiji i dalje donosi lekar koji vas leči."
+    },
+    {
+      "id": "tc9be2c",
+      "tekst": "Kada ima smisla"
+    },
+    {
+      "id": "tc0ebed",
+      "tekst": "Kada standardna terapija nije dala očekivani rezultat"
+    },
+    {
+      "id": "t4dbbca",
+      "tekst": "Kada je bolest uznapredovala ili se vratila"
+    },
+    {
+      "id": "tc5f83a",
+      "tekst": "Kada su standardne mogućnosti lečenja ograničene"
+    },
+    {
+      "id": "tea2412",
+      "tekst": "Kada postoje genetske promene koje mogu da ukažu na dodatne opcije"
+    },
+    {
+      "id": "t382601",
+      "tekst": "Šta konzilijum radi za vas"
+    },
+    {
+      "id": "t4ba27e",
+      "tekst": "Individualna preporuka"
+    },
+    {
+      "id": "t8d466f",
+      "tekst": "Analiza svih dostupnih podataka o tumoru i dosadašnjem lečenju, sa obrazloženjem svake preporuke."
+    },
+    {
+      "id": "t2265cf",
+      "tekst": "Naučni dokazi"
+    },
+    {
+      "id": "t9a2916",
+      "tekst": "Za lekove van odobrene indikacije prilažu se podaci iz studija i stručne literature."
+    },
+    {
+      "id": "te90a55",
+      "tekst": "Kliničke studije"
+    },
+    {
+      "id": "tb88066",
+      "tekst": "Pretraga aktivnih kliničkih studija koje bi mogle da odgovaraju vašem slučaju."
+    },
+    {
+      "id": "t260355",
+      "tekst": "Šta je potrebno od vas"
+    },
+    {
+      "id": "tf93d73",
+      "tekst": "Vi donosite"
+    },
+    {
+      "id": "t963fb6",
+      "tekst": "Nalaze koje već imate. Novi uzorak nije potreban."
+    },
+    {
+      "id": "tbc0cc0",
+      "tekst": "Ostalo radimo mi"
+    },
+    {
+      "id": "te6c297",
+      "tekst": "Besplatan razgovor sa lekarom, uz procenu i cenu"
+    },
+    {
+      "id": "t44ebe9",
+      "tekst": "Nalaze pripremamo za konzilijum, vi ništa ne šaljete"
+    },
+    {
+      "id": "tf430f7",
+      "tekst": "Video poziv sa nemačkim onkolozima vodi i prevodi naš lekar"
+    },
+    {
+      "id": "t74bc44",
+      "tekst": "Pisani izveštaj za 2 nedelje, na engleskom"
+    },
+    {
+      "id": "t661a89",
+      "tekst": "Koliko košta?"
+    },
+    {
+      "id": "t412570",
+      "tekst": "Zavisi od analize i dodataka koji imaju smisla za vaš slučaj. Tačnu cenu dobijate na besplatnim konsultacijama, pre nego što se za bilo šta odlučite."
+    },
+    {
+      "id": "tc836c8",
+      "tekst": "Srodne analize"
+    },
+    {
+      "id": "t6aa93d",
+      "tekst": "Cancer Precision"
+    },
+    {
+      "id": "t1cab97",
+      "tekst": "Analiza tkiva tumora, 781 gen"
+    },
+    {
+      "id": "t59e794",
+      "tekst": "Cancer Detect"
+    },
+    {
+      "id": "tb59e25",
+      "tekst": "Tečna biopsija, iz krvi"
+    },
+    {
+      "id": "t113405",
+      "tekst": "MRD praćenje"
+    },
+    {
+      "id": "t5846dc",
+      "tekst": "Praćenje posle lečenja"
+    },
+    {
+      "id": "t75ea23",
+      "tekst": "Šta konzilijum radi"
+    },
+    {
+      "id": "t700cec",
+      "tekst": "Individualna terapijska preporuka na osnovu svih dostupnih podataka o tumoru i dosadašnjem lečenju pacijenta."
+    },
+    {
+      "id": "t745ea8",
+      "tekst": "Ulazni podaci"
+    },
+    {
+      "id": "t77ced3",
+      "tekst": "Rezultati molekularnih analiza, imunohistohemija, prethodne terapije"
+    },
+    {
+      "id": "tc6244b",
+      "tekst": "Terapijske opcije"
+    },
+    {
+      "id": "td7768b",
+      "tekst": "Standardne terapije (in-label), primena van odobrene indikacije (off-label) i kliničke studije"
+    },
+    {
+      "id": "t248fc4",
+      "tekst": "Naučna osnova"
+    },
+    {
+      "id": "t319755",
+      "tekst": "Za off-label opcije: podaci iz studija i stručne literature"
+    },
+    {
+      "id": "t7755db",
+      "tekst": "Pretraga aktivnih studija koje odgovaraju pacijentu"
+    },
+    {
+      "id": "t300091",
+      "tekst": "Razgovor"
+    },
+    {
+      "id": "t904385",
+      "tekst": "Video poziv sa pacijentom, na engleskom; razgovor vodi i prevodi lekar Family Health"
+    },
+    {
+      "id": "t40ae71",
+      "tekst": "Šta je potrebno"
+    },
+    {
+      "id": "td74151",
+      "tekst": "Novi uzorak:"
+    },
+    {
+      "id": "t079bea",
+      "tekst": "nije potreban"
+    },
+    {
+      "id": "t331f59",
+      "tekst": "Nalazi:"
+    },
+    {
+      "id": "tc0de5e",
+      "tekst": "patohistološki nalaz, rezultati molekularnih analiza i imunohistohemije, podaci o dosadašnjim terapijama"
+    },
+    {
+      "id": "t6cb338",
+      "tekst": "Pacijent ništa ne šalje laboratoriji. Potrebno je samo da ima svoje nalaze."
+    },
+    {
+      "id": "td4095f",
+      "tekst": "Izveštaj konzilijuma sadrži"
+    },
+    {
+      "id": "t1fa86a",
+      "tekst": "Pregled terapijskih mogućnosti u tri kategorije"
+    },
+    {
+      "id": "tfb656c",
+      "tekst": "Obrazloženje svake preporuke"
+    },
+    {
+      "id": "t0b6620",
+      "tekst": "Naučne dokaze za primenu van odobrene indikacije"
+    },
+    {
+      "id": "t3e70e5",
+      "tekst": "Odgovarajuće aktivne kliničke studije"
+    },
+    {
+      "id": "tfaa665",
+      "tekst": "Uputite pacijenta"
+    },
+    {
+      "id": "t88cd8f",
+      "tekst": "Direktna linija za lekare,"
+    },
+    {
+      "id": "t4f0da3",
+      "tekst": "radnim danom od 8 do 16 h"
+    },
+    {
+      "id": "tf0a687",
+      "tekst": "{telefonLekari}"
+    },
+    {
+      "id": "t5c9908",
+      "tekst": "Prvi razgovor je besplatan."
+    },
+    {
+      "id": "tef495f",
+      "tekst": "Ostavite broj i lekar vam se javlja istog radnog dana. Ponesite nalaze koje imate."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5b68bb",
+      "tekst": "Pitate za:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t505e8c",
+      "tekst": "Javljate se kao"
+    },
+    {
+      "id": "tef5841",
+      "tekst": "Pacijent"
+    },
+    {
+      "id": "t19c430",
+      "tekst": "Član porodice"
+    },
+    {
+      "id": "t73e271",
+      "tekst": "Lekar"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "p90da64",
+      "tekst": "vidljivo na snimanju"
+    },
+    {
+      "id": "p65d033",
+      "tekst": "MRD otkriva"
+    },
+    {
+      "id": "p0b7596",
+      "tekst": "meseci ranije"
+    },
+    {
+      "id": "p9ee819",
+      "tekst": "Konsultacije"
+    },
+    {
+      "id": "p1111f9",
+      "tekst": "Besplatno"
+    },
+    {
+      "id": "pd1e181",
+      "tekst": "Prvo razgovaramo o nalazima"
+    },
+    {
+      "id": "pa457a6",
+      "tekst": "Zakažite konsultacije i ponesite nalaze koje imate. Naš lekar procenjuje da li konzilijum ima smisla i predlaže cenu."
+    },
+    {
+      "id": "pe80a99",
+      "tekst": "Bez obaveze"
+    },
+    {
+      "id": "p36baf5",
+      "tekst": "Novi uzorak nije potreban"
+    },
+    {
+      "id": "p278daa",
+      "tekst": "Video poziv"
+    },
+    {
+      "id": "pf51ea4",
+      "tekst": "Naš lekar prevodi"
+    },
+    {
+      "id": "pcab1c9",
+      "tekst": "Razgovor sa konzilijumom"
+    },
+    {
+      "id": "p7268c6",
+      "tekst": "Sa nemačkim onkolozima razgovarate preko video poziva. Razgovor je na engleskom, a naš lekar ga vodi i prevodi."
+    },
+    {
+      "id": "p967764",
+      "tekst": "Na engleskom, uz prevod"
+    },
+    {
+      "id": "ped7e68",
+      "tekst": "Nalaze ne šaljete sami"
+    },
+    {
+      "id": "pf01373",
+      "tekst": "Izveštaj"
+    },
+    {
+      "id": "pce5042",
+      "tekst": "Za 2 nedelje"
+    },
+    {
+      "id": "pecb71d",
+      "tekst": "Preporuka za vašeg onkologa"
+    },
+    {
+      "id": "pa0d331",
+      "tekst": "Pisani izveštaj, na engleskom, dobijate vi i vaš onkolog. Sadrži moguće terapije, obrazloženje i odgovarajuće kliničke studije."
+    },
+    {
+      "id": "pf89cdb",
+      "tekst": "Standardne i dodatne opcije"
+    },
+    {
+      "id": "p35947c",
+      "tekst": "Kliničke studije za vaš slučaj"
+    },
+    {
+      "id": "p009de8",
+      "tekst": "Za pacijente i porodicu"
+    },
+    {
+      "id": "p1f6005",
+      "tekst": "Za lekare"
+    }
+  ]
+}

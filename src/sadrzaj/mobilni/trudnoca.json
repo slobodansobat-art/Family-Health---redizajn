@@ -1,0 +1,693 @@
+{
+  "_naziv": "Trudnoća i beba (telefon)",
+  "tekstovi": [
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t20f587",
+      "tekst": "Sve za trudnoću i bebu, na jednom mestu."
+    },
+    {
+      "id": "t55f753",
+      "tekst": "U kojoj ste nedelji trudnoće?"
+    },
+    {
+      "id": "tc175bb",
+      "tekst": "Sada je za vas važno"
+    },
+    {
+      "id": "t7ab88c",
+      "tekst": "Prenatalni test: važan odgovor iz jedne epruvete krvi"
+    },
+    {
+      "id": "td187ed",
+      "tekst": "Dolazimo kod vas, besplatno"
+    },
+    {
+      "id": "t734111",
+      "tekst": "Krv vadimo na vašoj adresi, u celoj Srbiji. Možete i u našu ordinaciju."
+    },
+    {
+      "id": "t0e0e70",
+      "tekst": "Rezultat za 3 do 5 radnih dana"
+    },
+    {
+      "id": "t1f92ea",
+      "tekst": "Računa se od prijema uzorka u laboratoriju."
+    },
+    {
+      "id": "t32afee",
+      "tekst": "Bez rizika za bebu"
+    },
+    {
+      "id": "t2e7ddc",
+      "tekst": "Uzima se samo vaša krv, već od 10. nedelje."
+    },
+    {
+      "id": "te0673f",
+      "tekst": "Hajde da izaberemo zajedno."
+    },
+    {
+      "id": "td65dbb",
+      "tekst": "Četiri kratka pitanja i znaćete koji test je za vas."
+    },
+    {
+      "id": "tb91fbb",
+      "tekst": "Krenimo"
+    },
+    {
+      "id": "t478512",
+      "tekst": "← Nazad"
+    },
+    {
+      "id": "t31598a",
+      "tekst": "{{ vKorak }} od 4"
+    },
+    {
+      "id": "t2642c3",
+      "tekst": "Povišen rizik nije dijagnoza. Idemo polako, korak po korak."
+    },
+    {
+      "id": "tde5b3b",
+      "tekst": "Na koji hromozom se sumnja?"
+    },
+    {
+      "id": "t73395e",
+      "tekst": "Možete izabrati više. Kombinovani test računa rizik za 13, 18 i 21. Ostale izaberite ako je odstupanje pokazao ultrazvuk ili drugi nalaz."
+    },
+    {
+      "id": "t404ac6",
+      "tekst": "Dalje"
+    },
+    {
+      "id": "t35d0b9",
+      "tekst": "Za vas predlažemo"
+    },
+    {
+      "id": "t6755e6",
+      "tekst": "Cena"
+    },
+    {
+      "id": "t31a9ea",
+      "tekst": "ili 3 rate po {{ vd.rate }}, bez kamate"
+    },
+    {
+      "id": "t5d7663",
+      "tekst": "Rezultat za"
+    },
+    {
+      "id": "t4a5f41",
+      "tekst": "iz uzorka vaše krvi"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "t4fabdf",
+      "tekst": "Druga opcija: {{ vd.altName }}, {{ vd.altPrice }}"
+    },
+    {
+      "id": "t94fb32",
+      "tekst": "Počnite ispočetka"
+    },
+    {
+      "id": "t341f3f",
+      "tekst": "Preporuka je informativna i zasniva se na opštim smernicama za prenatalni skrining. Konačan izbor donosite sa svojim ginekologom, a razgovor sa našim lekarom je besplatan."
+    },
+    {
+      "id": "tc32c59",
+      "tekst": "Rezultat za {{ p.tat }}. Može i 3 rate po {{ p.rate }}, bez kamate, uz sve Banca Intesa kartice."
+    },
+    {
+      "id": "t5a10ba",
+      "tekst": "Zakažite {{ p.full }}"
+    },
+    {
+      "id": "tba6f89",
+      "tekst": "Sve o testu {{ p.fam }}"
+    },
+    {
+      "id": "teb9ccd",
+      "tekst": "3 rate bez kamate za svaki test,"
+    },
+    {
+      "id": "td01377",
+      "tekst": "uz Banca Intesa kartice."
+    },
+    {
+      "id": "t9c868d",
+      "tekst": "Kombinovani (double) test se radi uvek."
+    },
+    {
+      "id": "tb19878",
+      "tekst": "Prenatalni test ga dopunjuje, ali ne zamenjuje."
+    },
+    {
+      "id": "t7e485d",
+      "tekst": "Matične ćelije: prilika samo na porođaju"
+    },
+    {
+      "id": "t80818f",
+      "tekst": "Krv iz pupčanika može da se sačuva samo tada. Prikupljanje je bezbolno, u svim porodilištima u Srbiji."
+    },
+    {
+      "id": "t3aae43",
+      "tekst": "12 rata po {rataMaticne}"
+    },
+    {
+      "id": "t0e7a66",
+      "tekst": "Bez kamate, uz Banca Intesa kartice. Ukupno {cenaMaticne} za 20 godina čuvanja."
+    },
+    {
+      "id": "t82eb58",
+      "tekst": "Paket plaćate tek kad stigne sertifikat"
+    },
+    {
+      "id": "t3bcea8",
+      "tekst": "Uz prenatalni test kod nas"
+    },
+    {
+      "id": "t4ceec5",
+      "tekst": "štedite {popustPrenatalni}"
+    },
+    {
+      "id": "td48f0c",
+      "tekst": ": {cenaMaticnePopust}, ili 12 rata po {rataMaticnePopust}"
+    },
+    {
+      "id": "t2de80b",
+      "tekst": "Šta je u ceni, a šta se plaća posebno"
+    },
+    {
+      "id": "t0795a9",
+      "tekst": "U ceni su prikupljanje, transport, obrada i čuvanje 20 godina u banci Cells4Life. Posebno se plaćaju set {cenaSet} i državna taksa. TotiCyte obrada je +{cenaToti}."
+    },
+    {
+      "id": "t8f6e2d",
+      "tekst": "Izračunajte svoju cenu"
+    },
+    {
+      "id": "t0c0949",
+      "tekst": "Zdravo mama, besplatna škola za trudnice"
+    },
+    {
+      "id": "t68c4ce",
+      "tekst": "Osam predavača odgovara na pitanja koja i vi imate: porođaj, anestezija, ishrana, nega bebe."
+    },
+    {
+      "id": "tf3f464",
+      "tekst": "Online, od kuće, četvrtkom od 14 do 16 h"
+    },
+    {
+      "id": "t532ff4",
+      "tekst": "Vaučer za"
+    },
+    {
+      "id": "t4e67b3",
+      "tekst": "besplatan ultrazvuk"
+    },
+    {
+      "id": "ta82404",
+      "tekst": "posle sva četiri termina"
+    },
+    {
+      "id": "tbaf601",
+      "tekst": "Prijavite se besplatno"
+    },
+    {
+      "id": "t806647",
+      "tekst": "Pogledajte teme i predavače"
+    },
+    {
+      "id": "t9e3c0a",
+      "tekst": "Kompanija u vlasništvu lekara"
+    },
+    {
+      "id": "te50ca7",
+      "tekst": "„Kao otac troje dece, želim da vam pomognem da donesete odluku koja će vašem detetu biti podrška ceo život.”"
+    },
+    {
+      "id": "tb1c308",
+      "tekst": "dr Aleksandar Antović"
+    },
+    {
+      "id": "tdb0713",
+      "tekst": ", specijalista interne medicine"
+    },
+    {
+      "id": "t9c1b5c",
+      "tekst": "Gostovao je na RTS-u, N1, TV Prvoj, Euronews Srbija, RTV-u i Tanjugu."
+    },
+    {
+      "id": "t8e57bc",
+      "tekst": "Pogledajte nastupe"
+    },
+    {
+      "id": "tcfc888",
+      "tekst": "Ostavite broj. Zovemo istog radnog dana."
+    },
+    {
+      "id": "t4d38a2",
+      "tekst": "Razgovor je besplatan. Odgovaramo na sva pitanja i pomažemo vam da izaberete."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t84e11c",
+      "tekst": "Izabrali ste:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t815a84",
+      "tekst": "Šta vas zanima"
+    },
+    {
+      "id": "t7cae7f",
+      "tekst": "Prenatalni testovi"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t4a8a7c",
+      "tekst": "Oba"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "pa36d6f",
+      "tekst": "Prenatalni test, uz kombinovani test"
+    },
+    {
+      "id": "p6eacaa",
+      "tekst": "Radi se od 10. nedelje."
+    },
+    {
+      "id": "pd5d418",
+      "tekst": "Možete ga uraditi već sada."
+    },
+    {
+      "id": "p0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "pd72abf",
+      "tekst": "Besplatna, online."
+    },
+    {
+      "id": "p7cd5a1",
+      "tekst": "Odluka o matičnim ćelijama"
+    },
+    {
+      "id": "pc77444",
+      "tekst": "Najkasnije do 38. nedelje."
+    },
+    {
+      "id": "pdc1d02",
+      "tekst": "Pozovite nas danas: {telefon}"
+    },
+    {
+      "id": "p3c5d06",
+      "tekst": "I sada možemo da organizujemo matične ćelije."
+    },
+    {
+      "id": "p24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "pe644f1",
+      "tekst": "Trio"
+    },
+    {
+      "id": "p9973b2",
+      "tekst": "3 trizomije"
+    },
+    {
+      "id": "p5aefa4",
+      "tekst": "Trizomije 13, 18 i 21. Može i kod blizanaca."
+    },
+    {
+      "id": "p3ffda0",
+      "tekst": "Kvartet"
+    },
+    {
+      "id": "p3753d8",
+      "tekst": "+ polni hromozomi"
+    },
+    {
+      "id": "p5fc703",
+      "tekst": "Trizomije 13, 18 i 21 i polni hromozomi."
+    },
+    {
+      "id": "p32ba78",
+      "tekst": "Plus"
+    },
+    {
+      "id": "pb16409",
+      "tekst": "Kvartet i DiGeorge mikrodelecija."
+    },
+    {
+      "id": "pf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "p9ebe8d",
+      "tekst": "Svih 46 hromozoma"
+    },
+    {
+      "id": "peb08a5",
+      "tekst": "Svi hromozomi i sve mikrodelecije i mikroduplikacije veće od 1 Mb."
+    },
+    {
+      "id": "p9bd5b4",
+      "tekst": "Harmony "
+    },
+    {
+      "id": "pf6a61b",
+      "tekst": "5 radnih dana"
+    },
+    {
+      "id": "pbbe40f",
+      "tekst": "3 radna dana"
+    },
+    {
+      "id": "p56f4ff",
+      "tekst": "Koliko beba stiže?"
+    },
+    {
+      "id": "p6518c6",
+      "tekst": "Jedna beba"
+    },
+    {
+      "id": "pa68df4",
+      "tekst": "Blizanci"
+    },
+    {
+      "id": "pf02eea",
+      "tekst": "Koliko imate godina?"
+    },
+    {
+      "id": "pb1ed4f",
+      "tekst": "Do 34"
+    },
+    {
+      "id": "p7bbf08",
+      "tekst": "35 ili više"
+    },
+    {
+      "id": "pe5504b",
+      "tekst": "Šta je pokazao kombinovani (double) test ili ultrazvuk?"
+    },
+    {
+      "id": "p93a7d4",
+      "tekst": "Uredan"
+    },
+    {
+      "id": "p8c6f71",
+      "tekst": "Povišen rizik ili odstupanje"
+    },
+    {
+      "id": "pf13bd6",
+      "tekst": "Još ga nisam radila"
+    },
+    {
+      "id": "p07249f",
+      "tekst": "I za kraj, šta vam je najvažnije?"
+    },
+    {
+      "id": "p642ec5",
+      "tekst": "Najširi pregled"
+    },
+    {
+      "id": "p4fd1c5",
+      "tekst": "Najbrži rezultat"
+    },
+    {
+      "id": "p4639da",
+      "tekst": "Najpovoljnija cena"
+    },
+    {
+      "id": "p801e3a",
+      "tekst": "Lepo, jedna beba."
+    },
+    {
+      "id": "pb5d394",
+      "tekst": "Blizanci! Za njih biramo između dva testa."
+    },
+    {
+      "id": "p4064f6",
+      "tekst": "Hvala, zapisali smo."
+    },
+    {
+      "id": "pd3b1dc",
+      "tekst": "Hvala. Godine su samo jedan od podataka."
+    },
+    {
+      "id": "pd45f22",
+      "tekst": "Lepa vest."
+    },
+    {
+      "id": "p1a964a",
+      "tekst": "U redu je. Samo ga nemojte preskočiti, prenatalni test ga ne zamenjuje."
+    },
+    {
+      "id": "p6eb157",
+      "tekst": "Hvala što ste to podelili sa nama."
+    },
+    {
+      "id": "pda364d",
+      "tekst": "Prvo ono najlepše."
+    },
+    {
+      "id": "p04aa3a",
+      "tekst": "hromozome "
+    },
+    {
+      "id": "p292aaa",
+      "tekst": "hromozom "
+    },
+    {
+      "id": "pb2c3c1",
+      "tekst": " O daljim koracima odlučuje vaš ginekolog: nekada se odmah preporučuje dijagnostički test. Razgovor sa našim lekarom je besplatan."
+    },
+    {
+      "id": "p7ddd7e",
+      "tekst": "Kod blizanaca Harmony Trio proverava samo hromozome 13, 18 i 21, pa za "
+    },
+    {
+      "id": "pa7d2b6",
+      "tekst": " dolazi u obzir samo Symphony."
+    },
+    {
+      "id": "p93b335",
+      "tekst": "Harmony ne proverava "
+    },
+    {
+      "id": "p87521b",
+      "tekst": ", a Symphony pregleda sve hromozome. Zato je ovde Symphony jedini test iz krvi koji dolazi u obzir."
+    },
+    {
+      "id": "pf5ef14",
+      "tekst": " Rezultat stiže za 3 radna dana. Ako želite pregled svih hromozoma, druga opcija je Symphony."
+    },
+    {
+      "id": "pe789f5",
+      "tekst": "Kod sumnje na trizomiju 21 kod blizanaca preporučujemo Harmony Trio: to je ciljani test za trizomije 21, 18 i 13."
+    },
+    {
+      "id": "pe977b2",
+      "tekst": "Kod sumnje na trizomiju 21 preporučujemo Harmony: to je ciljani test za trizomije 21, 18 i 13. Paket Plus uz to proverava polne hromozome i DiGeorge sindrom."
+    },
+    {
+      "id": "p14116e",
+      "tekst": "Symphony pregleda sve hromozome, pa daje najviše informacija. "
+    },
+    {
+      "id": "p1e06cf",
+      "tekst": "Harmony Plus proverava i trizomije 13, 18 i 21 i polne hromozome, po nižoj ceni."
+    },
+    {
+      "id": "pa41818",
+      "tekst": "Harmony Kvartet proverava i polne hromozome, po nižoj ceni."
+    },
+    {
+      "id": "p5cbc3a",
+      "tekst": "Kada je povišen rizik za trizomiju "
+    },
+    {
+      "id": "p4bb43d",
+      "tekst": ", Symphony daje najviše informacija jer pregleda sve hromozome. Harmony Plus takođe proverava "
+    },
+    {
+      "id": "p90d184",
+      "tekst": "te trizomije"
+    },
+    {
+      "id": "p2bc793",
+      "tekst": "tu trizomiju"
+    },
+    {
+      "id": "pf5e853",
+      "tekst": ", po nižoj ceni."
+    },
+    {
+      "id": "pd3b6b2",
+      "tekst": "Kod blizanačke trudnoće rade se Harmony Trio ili Symphony. Harmony Trio proverava tri najčešće trizomije, po najpovoljnijoj ceni i sa rezultatom za 3 radna dana."
+    },
+    {
+      "id": "pd6070d",
+      "tekst": "Kod blizanačke trudnoće rade se Harmony Trio ili Symphony. Symphony pregleda sve hromozome, pa daje najviše informacija za obe bebe."
+    },
+    {
+      "id": "pf99dae",
+      "tekst": "Kada kombinovani test ili ultrazvuk pokaže odstupanje, najviše informacija daje pregled svih hromozoma. O daljim koracima odlučuje vaš ginekolog: nekada se odmah preporučuje dijagnostički test. Razgovor sa našim lekarom je besplatan."
+    },
+    {
+      "id": "p6b3b04",
+      "tekst": "Symphony je najširi prenatalni test iz krvi koji radimo: pregleda svih 46 hromozoma i sve mikrodelecije i mikroduplikacije veće od 1 Mb."
+    },
+    {
+      "id": "p43e3f9",
+      "tekst": "Posle 35. godine raste verovatnoća hromozomskih promena, pa preporučujemo pregled svih hromozoma. Rezultat stiže za 5 radnih dana."
+    },
+    {
+      "id": "p35b2ba",
+      "tekst": "Harmony Plus pokriva tri najčešće trizomije, polne hromozome i DiGeorge sindrom, po nižoj ceni od Symphony testa. Najpovoljniji je Harmony Trio, ali on proverava samo tri najčešće trizomije."
+    },
+    {
+      "id": "p6db341",
+      "tekst": "Harmony Kvartet proverava tri najčešće trizomije i polne hromozome i otkriva pol bebe. Najpovoljniji je Harmony Trio, ali on proverava samo tri najčešće trizomije."
+    },
+    {
+      "id": "pa659d8",
+      "tekst": "Harmony daje rezultat za 3 radna dana. Plus je najširi Harmony paket: uz trizomije i polne hromozome proverava i DiGeorge sindrom."
+    },
+    {
+      "id": "p505296",
+      "tekst": "Test možete uraditi od 10. nedelje, za "
+    },
+    {
+      "id": "p447ec1",
+      "tekst": "Ne znam"
+    },
+    {
+      "id": "p08f578",
+      "tekst": "Drugi hromozom"
+    }
+  ]
+}

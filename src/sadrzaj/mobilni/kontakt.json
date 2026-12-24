@@ -1,0 +1,253 @@
+{
+  "_naziv": "Kontakt (telefon)",
+  "tekstovi": [
+    {
+      "id": "t0e3f8d",
+      "tekst": "Tu smo za vas."
+    },
+    {
+      "id": "ta4c5bf",
+      "tekst": "Prvi razgovor je besplatan. Odgovaramo istog radnog dana."
+    },
+    {
+      "id": "t803960",
+      "tekst": "Pozovite, radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t21480b",
+      "tekst": "Pozovite ili pišite na Viber"
+    },
+    {
+      "id": "t040264",
+      "tekst": "{mobilni}"
+    },
+    {
+      "id": "t8a0dc1",
+      "tekst": "Pišite"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "tcfc888",
+      "tekst": "Ostavite broj. Zovemo istog radnog dana."
+    },
+    {
+      "id": "ta518e5",
+      "tekst": "O čemu se radi?"
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "t15bf10",
+      "tekst": "Ordinacija"
+    },
+    {
+      "id": "ta7c21e",
+      "tekst": "U ordinaciji su konsultacije i vađenje krvi. Ako vam je lakše, krv vadimo i kod vas kući, bilo gde u Srbiji, a dolazak ne naplaćujemo."
+    },
+    {
+      "id": "t744955",
+      "tekst": "Radnim danom"
+    },
+    {
+      "id": "t753264",
+      "tekst": "8–16 h"
+    },
+    {
+      "id": "tfd5a09",
+      "tekst": "Subotom"
+    },
+    {
+      "id": "t2ea556",
+      "tekst": "[potvrditi]"
+    },
+    {
+      "id": "ta3db99",
+      "tekst": "Vađenje krvi kod kuće"
+    },
+    {
+      "id": "t3d9e53",
+      "tekst": "Cela Srbija"
+    },
+    {
+      "id": "tbaaacd",
+      "tekst": "Parking"
+    },
+    {
+      "id": "t6a1213",
+      "tekst": "Statična slika mape, bez kolačića [slika: dodati]"
+    },
+    {
+      "id": "t1c1b9b",
+      "tekst": "Vladimira Popovića 6 · Otvorite u mapama →"
+    },
+    {
+      "id": "t7a999f",
+      "tekst": "Lekar ste?"
+    },
+    {
+      "id": "t0428ea",
+      "tekst": "Direktna linija i uput za lekare"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "pb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "p5b8f10",
+      "tekst": "Lekar vas zove, predlaže analizu koja ima smisla za vaš slučaj i javlja okvirnu cenu."
+    },
+    {
+      "id": "p591e86",
+      "tekst": "Prenatalni test"
+    },
+    {
+      "id": "pc72cca",
+      "tekst": "Pripremite nedelju trudnoće i poslednji ultrazvuk. Dogovaramo termin u ordinaciji ili kod vas kući."
+    },
+    {
+      "id": "pa61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "p196f74",
+      "tekst": "Pripremite termin porođaja, da set na vreme bude kod vas."
+    },
+    {
+      "id": "pfe5b61",
+      "tekst": "Nešto drugo"
+    },
+    {
+      "id": "pa5fd0e",
+      "tekst": "Zovemo vas i povezujemo sa pravom osobom."
+    },
+    {
+      "id": "p00b89a",
+      "tekst": "Niste sigurni? Izaberite „Nešto drugo”."
+    }
+  ]
+}

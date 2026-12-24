@@ -1,0 +1,593 @@
+{
+  "_naziv": "Cancer Neo (telefon)",
+  "tekstovi": [
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "t621ea8",
+      "tekst": "Cancer Neo · Premium"
+    },
+    {
+      "id": "t834d0b",
+      "tekst": "Terapija dizajnirana prema genetskom zapisu"
+    },
+    {
+      "id": "t18e51d",
+      "tekst": "vašeg"
+    },
+    {
+      "id": "tb5f06a",
+      "tekst": "tumora."
+    },
+    {
+      "id": "t507c03",
+      "tekst": "KLMDVTRAY"
+    },
+    {
+      "id": "t790086",
+      "tekst": "SPLEGHIVF"
+    },
+    {
+      "id": "t702323",
+      "tekst": "RYFNEQWLA"
+    },
+    {
+      "id": "tcdd628",
+      "tekst": "GLTDKIHAM"
+    },
+    {
+      "id": "tcb30a5",
+      "tekst": "YVSEPLRKA"
+    },
+    {
+      "id": "tead78c",
+      "tekst": "FAQNWTRLV"
+    },
+    {
+      "id": "t723f63",
+      "tekst": "Izabrani peptidi"
+    },
+    {
+      "id": "t8776e6",
+      "tekst": "Ćelija tumora"
+    },
+    {
+      "id": "t8f47da",
+      "tekst": "Uči imuni sistem da prepozna promene koje postoje samo u ćelijama vašeg tumora."
+    },
+    {
+      "id": "t0ba49a",
+      "tekst": "Zakažite razgovor sa lekarom"
+    },
+    {
+      "id": "te83d64",
+      "tekst": "Da li je za mene?"
+    },
+    {
+      "id": "t8c103f",
+      "tekst": "Prvi razgovor sa lekarom je besplatan"
+    },
+    {
+      "id": "t1d86b6",
+      "tekst": "Uz lečenje koje vodi vaš onkolog"
+    },
+    {
+      "id": "t771825",
+      "tekst": "Analiza za 4 do 6 nedelja, u Nemačkoj"
+    },
+    {
+      "id": "t4aefa9",
+      "tekst": "Zašto je drugačija"
+    },
+    {
+      "id": "tc98a52",
+      "tekst": "Nijedna dva tumora nisu ista. Zato se ni terapija ne ponavlja."
+    },
+    {
+      "id": "t96a3be",
+      "tekst": "01"
+    },
+    {
+      "id": "tcaa6df",
+      "tekst": "Samo za jednog pacijenta"
+    },
+    {
+      "id": "t91ae1b",
+      "tekst": "Dizajnira se prema mutacijama pronađenim baš u vašem tumoru. Gotova verzija ne postoji."
+    },
+    {
+      "id": "ta2ef40",
+      "tekst": "02"
+    },
+    {
+      "id": "tc56361",
+      "tekst": "Ceo egzom, ne panel"
+    },
+    {
+      "id": "te8b102",
+      "tekst": "Pregledamo oko 20.000 gena tumora i zdravog tkiva, da pronađemo sve što imuni sistem može da prepozna."
+    },
+    {
+      "id": "te45ee7",
+      "tekst": "03"
+    },
+    {
+      "id": "t468b4a",
+      "tekst": "Uz lečenje, ne umesto njega"
+    },
+    {
+      "id": "tf4c8fc",
+      "tekst": "Dopunjuje lečenje koje vodi vaš onkolog. Svaki sledeći korak dogovaramo sa njim."
+    },
+    {
+      "id": "ta80ae0",
+      "tekst": "Kako deluje"
+    },
+    {
+      "id": "t82f3e0",
+      "tekst": "Pokazuje imunom sistemu šta tačno da traži."
+    },
+    {
+      "id": "td76b99",
+      "tekst": "neoantigeni, samo na tumoru"
+    },
+    {
+      "id": "t87d505",
+      "tekst": "Pronalazimo neoantigene"
+    },
+    {
+      "id": "t7e68b3",
+      "tekst": "Poređenjem tumora i zdravog tkiva izdvajamo promene koje postoje samo na ćelijama tumora."
+    },
+    {
+      "id": "t9371cc",
+      "tekst": "peptidi iz terapije"
+    },
+    {
+      "id": "t03f90a",
+      "tekst": "T ćelije uče metu"
+    },
+    {
+      "id": "t8fde21",
+      "tekst": "Terapija uči imuni sistem"
+    },
+    {
+      "id": "t274884",
+      "tekst": "Peptidi iz terapije predstavljaju te promene T ćelijama, koje uče da ih prepoznaju."
+    },
+    {
+      "id": "t67e3f5",
+      "tekst": "imuni odgovor usmeren na tumor"
+    },
+    {
+      "id": "tf4d5d0",
+      "tekst": "Imuni sistem prepoznaje tumor"
+    },
+    {
+      "id": "tef63e6",
+      "tekst": "T ćelije traže istu metu na ćelijama tumora i usmeravaju imuni odgovor na njih."
+    },
+    {
+      "id": "t93d971",
+      "tekst": "Od uzorka do terapije"
+    },
+    {
+      "id": "tefa1f8",
+      "tekst": "Vodi vas jedan koordinator, koji vam se javlja posle svakog koraka. [ime koordinatora: dodati]"
+    },
+    {
+      "id": "tc4ca42",
+      "tekst": "1"
+    },
+    {
+      "id": "t0e4912",
+      "tekst": "Razgovor sa lekarom"
+    },
+    {
+      "id": "t1111f9",
+      "tekst": "Besplatno"
+    },
+    {
+      "id": "tb8e4bb",
+      "tekst": "Lekar pregleda dijagnozu i dosadašnje lečenje i procenjuje da li je Cancer Neo realna opcija. Razgovaramo i sa vašim onkologom."
+    },
+    {
+      "id": "tc81e72",
+      "tekst": "2"
+    },
+    {
+      "id": "t42ab11",
+      "tekst": "Uzorak"
+    },
+    {
+      "id": "tdced45",
+      "tekst": "Iz patologije i krv"
+    },
+    {
+      "id": "tfd71ce",
+      "tekst": "Uzorak tumora preuzimate iz patologije i donosite nama; objasnićemo vam tačno šta da tražite. Krv vadimo u ordinaciji ili kod vas kući."
+    },
+    {
+      "id": "teccbc8",
+      "tekst": "3"
+    },
+    {
+      "id": "tc50fa9",
+      "tekst": "Sekvenciranje egzoma"
+    },
+    {
+      "id": "t49e459",
+      "tekst": "4–6 nedelja"
+    },
+    {
+      "id": "t50a9fe",
+      "tekst": "U laboratoriji CeGaT u Nemačkoj sekvencira se egzom tumora i zdravog tkiva i određuje HLA tip, koji pokazuje šta vaš imuni sistem može da prepozna."
+    },
+    {
+      "id": "ta87ff6",
+      "tekst": "4"
+    },
+    {
+      "id": "te99855",
+      "tekst": "Izbor neoantigena"
+    },
+    {
+      "id": "t94b57b",
+      "tekst": "Bioinformatička analiza"
+    },
+    {
+      "id": "tbdb63d",
+      "tekst": "Biraju se promene sa najvećom verovatnoćom imunog odgovora i za njih se dizajniraju peptidi."
+    },
+    {
+      "id": "te4da3b",
+      "tekst": "5"
+    },
+    {
+      "id": "tc9965e",
+      "tekst": "Izrada i primena terapije"
+    },
+    {
+      "id": "t0f4bcc",
+      "tekst": "U dogovoru sa onkologom"
+    },
+    {
+      "id": "t73c532",
+      "tekst": "Peptidi se izrađuju u Nemačkoj, prema izveštaju, a terapija se primenjuje u dogovoru sa vašim onkologom."
+    },
+    {
+      "id": "ta66ec3",
+      "tekst": "Da li je za vas"
+    },
+    {
+      "id": "tccc4ec",
+      "tekst": "Tri pitanja pre razgovora."
+    },
+    {
+      "id": "t71f01b",
+      "tekst": "Odgovori vam pomažu da znate šta da očekujete. Konačnu procenu uvek daju lekari."
+    },
+    {
+      "id": "td95ce7",
+      "tekst": "Da"
+    },
+    {
+      "id": "t4dec99",
+      "tekst": "Ne"
+    },
+    {
+      "id": "tf4debe",
+      "tekst": "Ovo nije medicinska procena i ne čuvamo vaše odgovore."
+    },
+    {
+      "id": "tfc31ba",
+      "tekst": "Šta dobijate"
+    },
+    {
+      "id": "t33400c",
+      "tekst": "Lični koordinator tokom celog procesa"
+    },
+    {
+      "id": "tc2b654",
+      "tekst": "Razgovor sa lekarom pre i posle analize"
+    },
+    {
+      "id": "t2df294",
+      "tekst": "Vađenje krvi i slanje uzoraka u laboratoriju"
+    },
+    {
+      "id": "tbfc07d",
+      "tekst": "Sekvenciranje egzoma i HLA tipizacija"
+    },
+    {
+      "id": "t481149",
+      "tekst": "Izveštaj sa izabranim neoantigenima i dizajnom peptida"
+    },
+    {
+      "id": "t692aae",
+      "tekst": "Razgovor sa vašim onkologom o rezultatima"
+    },
+    {
+      "id": "t2da6f3",
+      "tekst": "Pre nego što odlučite"
+    },
+    {
+      "id": "t2789d6",
+      "tekst": "Prvi razgovor je sa lekarom, i besplatan je."
+    },
+    {
+      "id": "t769de0",
+      "tekst": "Ostavite broj i lekar vas zove istog radnog dana."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t505e8c",
+      "tekst": "Javljate se kao"
+    },
+    {
+      "id": "tef5841",
+      "tekst": "Pacijent"
+    },
+    {
+      "id": "t19c430",
+      "tekst": "Član porodice"
+    },
+    {
+      "id": "t73e271",
+      "tekst": "Lekar"
+    },
+    {
+      "id": "t695cc1",
+      "tekst": "Postoji li sačuvan uzorak tumora?"
+    },
+    {
+      "id": "t447ec1",
+      "tekst": "Ne znam"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t1e3271",
+      "tekst": "Zakažite razgovor"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "p093d4f",
+      "tekst": "Imate dijagnozu solidnog tumora (na primer pluća, debelog creva, dojke, kože)?"
+    },
+    {
+      "id": "pa0e9a3",
+      "tekst": "Postoji sačuvan uzorak tumora iz biopsije ili operacije?"
+    },
+    {
+      "id": "pbb1e48",
+      "tekst": "Vaš onkolog zna da razmatrate personalizovanu peptidnu terapiju?"
+    },
+    {
+      "id": "p9d3b41",
+      "tekst": "Vaš rezultat"
+    },
+    {
+      "id": "pa8b58d",
+      "tekst": "Odgovorite na sva tri pitanja."
+    },
+    {
+      "id": "p6b561e",
+      "tekst": "Ostalo je još "
+    },
+    {
+      "id": "p84394c",
+      "tekst": " pitanje."
+    },
+    {
+      "id": "p048916",
+      "tekst": " pitanja."
+    },
+    {
+      "id": "pa731ff",
+      "tekst": "Mogući kandidat"
+    },
+    {
+      "id": "p03fa07",
+      "tekst": "Cancer Neo bi mogao da bude opcija za vas."
+    },
+    {
+      "id": "pa4a502",
+      "tekst": "Sledeći korak je razgovor sa našim lekarom, koji pregleda nalaz patologije i dosadašnje lečenje, pa zajedno sa vašim onkologom procenjuje da li analiza ima smisla."
+    },
+    {
+      "id": "p332e0b",
+      "tekst": "Razgovarajmo"
+    },
+    {
+      "id": "p355366",
+      "tekst": "Cancer Neo je namenjen solidnim tumorima."
+    },
+    {
+      "id": "p1f52ec",
+      "tekst": "Za druge vrste bolesti postoje druge analize. Pozovite nas, pa vam lekar predlaže šta ima smisla u vašem slučaju."
+    },
+    {
+      "id": "p1cf676",
+      "tekst": "Bez tkiva tumora terapija se ne može dizajnirati."
+    },
+    {
+      "id": "p4e1076",
+      "tekst": "Ponekad tkivo postoji, a pacijent to ne zna: čuva ga patologija bolnice. Proveravamo to umesto vas, a ako ga nema, razgovaramo o drugim mogućnostima."
+    },
+    {
+      "id": "p05a38c",
+      "tekst": "Pre sledećeg koraka"
+    },
+    {
+      "id": "p531561",
+      "tekst": "Važno je da onkolog bude uključen."
+    },
+    {
+      "id": "padccc7",
+      "tekst": "Terapija se primenjuje uz lečenje koje vodi onkolog. Možemo da mu pošaljemo sve informacije, ili da razgovaramo zajedno."
+    },
+    {
+      "id": "p432879",
+      "tekst": "Da li peptidna terapija zamenjuje hemioterapiju ili imunoterapiju?"
+    },
+    {
+      "id": "pb087de",
+      "tekst": "Ne. Personalizovana peptidna terapija dopunjuje lečenje koje vodi vaš onkolog i ne zamenjuje standardnu terapiju."
+    },
+    {
+      "id": "p93580c",
+      "tekst": "Za koje tumore je Cancer Neo?"
+    },
+    {
+      "id": "pa836c0",
+      "tekst": "Za solidne tumore kod kojih postoji dovoljno tumorskog tkiva za analizu. Da li je za vas, procenjuje lekar na prvom razgovoru. [indikacije: potvrditi]"
+    },
+    {
+      "id": "p69e915",
+      "tekst": "Šta ako nemam sačuvano tkivo?"
+    },
+    {
+      "id": "pd6f3b9",
+      "tekst": "Tkivo iz biopsije ili operacije obično čuva patologija bolnice. Proveravamo to umesto vas. Ako tkiva nema, lekar predlaže druge mogućnosti."
+    },
+    {
+      "id": "p726eb6",
+      "tekst": "Koliko traje ceo proces?"
+    },
+    {
+      "id": "p03354d",
+      "tekst": "Analiza i izbor neoantigena traju 4 do 6 nedelja od prijema uzorka. Rok za izradu terapije dogovaramo posle izveštaja. [potvrditi]"
+    },
+    {
+      "id": "pa1f68b",
+      "tekst": "Kako se peptidna terapija podnosi?"
+    },
+    {
+      "id": "p3558f5",
+      "tekst": "Ko izrađuje terapiju?"
+    },
+    {
+      "id": "pce8c25",
+      "tekst": "Peptidi se izrađuju u Nemačkoj, prema izveštaju analize. Terapija se primenjuje u dogovoru sa vašim onkologom, a ceo tok organizuje vaš koordinator."
+    }
+  ]
+}

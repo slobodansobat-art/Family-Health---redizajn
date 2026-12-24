@@ -1,0 +1,537 @@
+{
+  "_naziv": "Za lekare (telefon)",
+  "tekstovi": [
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "t30358e",
+      "tekst": "/ Za lekare"
+    },
+    {
+      "id": "t26404e",
+      "tekst": "Za onkologe, hirurge i patologe"
+    },
+    {
+      "id": "t88b856",
+      "tekst": "Vi postavljate indikaciju. Mi preuzimamo sve ostalo."
+    },
+    {
+      "id": "t5b0520",
+      "tekst": "Slanje uzorka, papirologiju i razgovor sa pacijentom vodimo mi, od uzorka do izveštaja sa predlogom ciljane terapije."
+    },
+    {
+      "id": "tfaa665",
+      "tekst": "Uputite pacijenta"
+    },
+    {
+      "id": "t3bd193",
+      "tekst": "Direktna linija"
+    },
+    {
+      "id": "tf0a687",
+      "tekst": "{telefonLekari}"
+    },
+    {
+      "id": "t8c59dc",
+      "tekst": "Laboratorija"
+    },
+    {
+      "id": "t981496",
+      "tekst": "CeGaT, Tibingen, Nemačka"
+    },
+    {
+      "id": "t0a87a6",
+      "tekst": "Rezultat"
+    },
+    {
+      "id": "tf4e7aa",
+      "tekst": "3 do 6 nedelja"
+    },
+    {
+      "id": "t42ab11",
+      "tekst": "Uzorak"
+    },
+    {
+      "id": "td751bc",
+      "tekst": "Iz patologije, donosi ga pacijent"
+    },
+    {
+      "id": "tf01373",
+      "tekst": "Izveštaj"
+    },
+    {
+      "id": "tae1ee1",
+      "tekst": "Stiže vama i pacijentu"
+    },
+    {
+      "id": "t8bc6a0",
+      "tekst": "Vaš deo su dva koraka. Sve između je naše."
+    },
+    {
+      "id": "t612960",
+      "tekst": "Indikacija"
+    },
+    {
+      "id": "tfcab29",
+      "tekst": "Vi"
+    },
+    {
+      "id": "t8d66dd",
+      "tekst": "Uput ili poziv, uz kratku anamnezu i patohistološki nalaz"
+    },
+    {
+      "id": "tce1e61",
+      "tekst": "Mi"
+    },
+    {
+      "id": "t420034",
+      "tekst": "Zovemo pacijenta, besplatna procena i cena, pre bilo kakve obaveze"
+    },
+    {
+      "id": "t471bf8",
+      "tekst": "Pacijent donosi uzorak iz patologije, a krv vadimo mi, u ordinaciji ili kod pacijenta kući"
+    },
+    {
+      "id": "tbab8e6",
+      "tekst": "Analiza"
+    },
+    {
+      "id": "t8de814",
+      "tekst": "Transport u laboratoriju CeGaT u Tibingenu i sekvenciranje, 3 do 6 nedelja"
+    },
+    {
+      "id": "t2e4289",
+      "tekst": "Varijante, TMB, MSI i predlog terapije šaljemo vama i pacijentu"
+    },
+    {
+      "id": "t6071d3",
+      "tekst": "Odluka"
+    },
+    {
+      "id": "t8c0aeb",
+      "tekst": "Odluka o terapiji, na osnovu izveštaja"
+    },
+    {
+      "id": "tf9737a",
+      "tekst": "Po potrebi, drugo mišljenje konzilijuma nemačkih onkologa"
+    },
+    {
+      "id": "tdf2cb9",
+      "tekst": "Šta preuzimamo od vas"
+    },
+    {
+      "id": "t36acd3",
+      "tekst": "Razgovor sa pacijentom"
+    },
+    {
+      "id": "t6627f3",
+      "tekst": "Objašnjavamo analizu, cenu i proceduru, pa vi u ambulanti ne trošite vreme na to."
+    },
+    {
+      "id": "t9e10b9",
+      "tekst": "Papirologija"
+    },
+    {
+      "id": "t03b632",
+      "tekst": "Dozvole i dokumentacija za slanje uzorka u laboratoriju u inostranstvu."
+    },
+    {
+      "id": "tf88ab9",
+      "tekst": "Slanje uzorka"
+    },
+    {
+      "id": "t345c8e",
+      "tekst": "Od naše ordinacije do laboratorije u Nemačkoj, uz praćenje statusa do izveštaja."
+    },
+    {
+      "id": "tc0a005",
+      "tekst": "Pomoć pri izboru analize"
+    },
+    {
+      "id": "t46488c",
+      "tekst": "Za konkretnog pacijenta, telefonom, pre nego što izdate uput."
+    },
+    {
+      "id": "t7e36a4",
+      "tekst": "Tumačenje izveštaja"
+    },
+    {
+      "id": "t310ec8",
+      "tekst": "Konsultacija o nalazu, a po potrebi i mišljenje konzilijuma nemačkih onkologa."
+    },
+    {
+      "id": "t10a41b",
+      "tekst": "Stručni materijali"
+    },
+    {
+      "id": "t8b4a99",
+      "tekst": "Spiskovi gena u panelima, uputstva za uzorak i primeri izveštaja. [edukacije za lekare: potvrditi]"
+    },
+    {
+      "id": "t16a0ec",
+      "tekst": "Koja analiza, za koju indikaciju"
+    },
+    {
+      "id": "ta52efa",
+      "tekst": "Uznapredovali solidni tumor, izbor ciljane terapije"
+    },
+    {
+      "id": "tee49fa",
+      "tekst": "Cancer Precision · tkivo i krv · 4–6 nedelja"
+    },
+    {
+      "id": "ta9c251",
+      "tekst": "Poznat tip tumora, ciljano pitanje"
+    },
+    {
+      "id": "t0d3273",
+      "tekst": "Cancer Essential · tkivo · 3–4 nedelje"
+    },
+    {
+      "id": "te61aa4",
+      "tekst": "Analiza samo iz krvi"
+    },
+    {
+      "id": "t44158e",
+      "tekst": "Cancer Detect · krv, 3 × 8,5 ml · 4–6 nedelja"
+    },
+    {
+      "id": "t15d4d4",
+      "tekst": "Praćenje posle operacije ili terapije"
+    },
+    {
+      "id": "t54c1a9",
+      "tekst": "MRD praćenje · tkivo i krv, zatim krv · kontrole na 3–6 meseci"
+    },
+    {
+      "id": "t0ee3ce",
+      "tekst": "Kandidat za personalizovanu peptidnu terapiju"
+    },
+    {
+      "id": "tf1c4da",
+      "tekst": "Cancer Neo · tkivo i krv · 4–6 nedelja"
+    },
+    {
+      "id": "t08f118",
+      "tekst": "Postojeći nalaz, potrebno tumačenje"
+    },
+    {
+      "id": "tf5d518",
+      "tekst": "Cancer Advice · postojeći nalazi · 2 nedelje"
+    },
+    {
+      "id": "t86b4f4",
+      "tekst": "Šta je potrebno od uzorka"
+    },
+    {
+      "id": "t6e5fbb",
+      "tekst": "Tkivo tumora:"
+    },
+    {
+      "id": "tfb70ca",
+      "tekst": "iz patologije, sa najmanje 20% tumorskih ćelija. Donosi ga pacijent."
+    },
+    {
+      "id": "tb9306c",
+      "tekst": "Krv, kao zdravo tkivo:"
+    },
+    {
+      "id": "td5357c",
+      "tekst": "EDTA epruveta od 3,0 ml. Vadimo je mi."
+    },
+    {
+      "id": "t78f399",
+      "tekst": "Tečna biopsija:"
+    },
+    {
+      "id": "t977b7f",
+      "tekst": "3 epruvete za cfDNA, po 8,5 ml krvi."
+    },
+    {
+      "id": "te71100",
+      "tekst": "Izveštaj, Cancer Precision"
+    },
+    {
+      "id": "t9516bc",
+      "tekst": "Primer, ne pravi izveštaj"
+    },
+    {
+      "id": "t4a8089",
+      "tekst": "Varijante od terapijskog značaja"
+    },
+    {
+      "id": "t78f034",
+      "tekst": "Gen, varijanta"
+    },
+    {
+      "id": "t003217",
+      "tekst": "Udeo (VAF)"
+    },
+    {
+      "id": "t9456de",
+      "tekst": "Ciljana terapija"
+    },
+    {
+      "id": "tac7c1f",
+      "tekst": "EGFR p.L858R"
+    },
+    {
+      "id": "t218db1",
+      "tekst": "34%"
+    },
+    {
+      "id": "t7bb630",
+      "tekst": "osimertinib"
+    },
+    {
+      "id": "t54b739",
+      "tekst": "PIK3CA p.H1047R"
+    },
+    {
+      "id": "tcdceec",
+      "tekst": "12%"
+    },
+    {
+      "id": "t4e70f2",
+      "tekst": "kliničke studije"
+    },
+    {
+      "id": "t1ca085",
+      "tekst": "TMB"
+    },
+    {
+      "id": "t31b77a",
+      "tekst": "4 mut/Mb"
+    },
+    {
+      "id": "t8726e3",
+      "tekst": "MSI"
+    },
+    {
+      "id": "t0c6059",
+      "tekst": "stabilan"
+    },
+    {
+      "id": "t2fae3a",
+      "tekst": "HRD"
+    },
+    {
+      "id": "t76913b",
+      "tekst": "negativan"
+    },
+    {
+      "id": "teadc67",
+      "tekst": "Uz izveštaj, po potrebi, i mišljenje konzilijuma onkologa (Cancer Advice)."
+    },
+    {
+      "id": "t6202a4",
+      "tekst": "Za ginekologe"
+    },
+    {
+      "id": "t8bb2ff",
+      "tekst": "Prenatalni testovi i matične ćelije, uz vas."
+    },
+    {
+      "id": "t6e9da2",
+      "tekst": "Pacijentkinja dobija test iz krvi bez rizika za trudnoću, a vi nalaz koji tumačite uz ultrazvuk. Prenatalni test dopunjuje kombinovani (double) test, ali ga ne zamenjuje."
+    },
+    {
+      "id": "t054a0f",
+      "tekst": "Harmony test"
+    },
+    {
+      "id": "te9ed87",
+      "tekst": "Symphony test"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t23bdd8",
+      "tekst": "Krv vadimo u ordinaciji ili kod pacijentkinje kući, bez naplate dolaska"
+    },
+    {
+      "id": "t93c576",
+      "tekst": "Uz saglasnost pacijentkinje, nalaz šaljemo i vama [način dostave: potvrditi]"
+    },
+    {
+      "id": "t5ff337",
+      "tekst": "Kod povišenog rizika naš lekar je dostupan za razgovor o nalazu, uz genetsko savetovanje"
+    },
+    {
+      "id": "td945ec",
+      "tekst": "Direktna linija za ginekologe"
+    },
+    {
+      "id": "t9ee2a0",
+      "tekst": "{telefonGinekolozi}"
+    },
+    {
+      "id": "t2499d4",
+      "tekst": "Uputite pacijenta."
+    },
+    {
+      "id": "tb66d65",
+      "tekst": "Mi zovemo pacijenta, dogovaramo uzorak i javljamo vam se kad izveštaj stigne."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t80da63",
+      "tekst": "Ime lekara"
+    },
+    {
+      "id": "t0a3b4d",
+      "tekst": "Ustanova"
+    },
+    {
+      "id": "t6eee05",
+      "tekst": "Vaš telefon"
+    },
+    {
+      "id": "t64a6e6",
+      "tekst": "Nisam siguran, predložite"
+    },
+    {
+      "id": "t6aa93d",
+      "tekst": "Cancer Precision"
+    },
+    {
+      "id": "tcb80e3",
+      "tekst": "Cancer Essential"
+    },
+    {
+      "id": "t59e794",
+      "tekst": "Cancer Detect"
+    },
+    {
+      "id": "t113405",
+      "tekst": "MRD praćenje"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "td5029e",
+      "tekst": "Cancer Advice"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "taadf4c",
+      "tekst": "Ime pacijenta"
+    },
+    {
+      "id": "te5f05e",
+      "tekst": "Telefon pacijenta"
+    },
+    {
+      "id": "t2cb2ab",
+      "tekst": "Pacijent je saglasan da ga Family Health kontaktira."
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "tdce183",
+      "tekst": "Pošaljite uput"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "td7fce7",
+      "tekst": "Uputite"
+    }
+  ]
+}

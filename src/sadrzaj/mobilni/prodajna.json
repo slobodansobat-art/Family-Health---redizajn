@@ -1,0 +1,413 @@
+{
+  "_naziv": "Prodajna stranica: matične ćelije (telefon)",
+  "tekstovi": [
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t69329d",
+      "tekst": "Sačuvajte mogućnost za budućnost svog deteta."
+    },
+    {
+      "id": "taca4d3",
+      "tekst": "20 godina čuvanja matičnih ćelija"
+    },
+    {
+      "id": "t118b05",
+      "tekst": "{cenaAkcija}"
+    },
+    {
+      "id": "t2adf33",
+      "tekst": "umesto"
+    },
+    {
+      "id": "t13b520",
+      "tekst": "{cenaMaticne}"
+    },
+    {
+      "id": "t4f2915",
+      "tekst": "{ustedaAkcija}"
+    },
+    {
+      "id": "t47b0ac",
+      "tekst": "Zakažite besplatnu konsultaciju"
+    },
+    {
+      "id": "t074a33",
+      "tekst": "Prikupljanje u svim porodilištima u Srbiji"
+    },
+    {
+      "id": "ta90249",
+      "tekst": "Ne naplaćujemo ako uzorak nije podoban"
+    },
+    {
+      "id": "tab4d84",
+      "tekst": "Mogućnost plaćanja na rate*"
+    },
+    {
+      "id": "t52f8e8",
+      "tekst": "Jedna prilika koja se ne ponavlja"
+    },
+    {
+      "id": "ta7aa88",
+      "tekst": "Krv iz pupčanika sadrži matične ćelije koje se koriste u lečenju određenih bolesti krvi, imunog sistema i metabolizma. Može da se prikupi samo na porođaju."
+    },
+    {
+      "id": "ta69a3b",
+      "tekst": "Tokom trudnoće"
+    },
+    {
+      "id": "tc711f0",
+      "tekst": "Informišete se i dogovarate"
+    },
+    {
+      "id": "taad6d6",
+      "tekst": "Porođaj"
+    },
+    {
+      "id": "t03bccf",
+      "tekst": "Jedini trenutak za prikupljanje"
+    },
+    {
+      "id": "tb8ffec",
+      "tekst": "Posle porođaja"
+    },
+    {
+      "id": "tb41c3c",
+      "tekst": "Uzorak više nije moguće prikupiti"
+    },
+    {
+      "id": "tfadd0d",
+      "tekst": "Zašto Family Health"
+    },
+    {
+      "id": "te2675c",
+      "tekst": "Lekar uz vas"
+    },
+    {
+      "id": "td90b41",
+      "tekst": "sa iskustvom u primeni matičnih ćelija"
+    },
+    {
+      "id": "t0a3fde",
+      "tekst": "Do 3× više"
+    },
+    {
+      "id": "t3b1d9a",
+      "tekst": "sačuvanih ćelija, uz TotiCyte obradu"
+    },
+    {
+      "id": "t4a241c",
+      "tekst": "5 delova"
+    },
+    {
+      "id": "tc3da08",
+      "tekst": "pa se odmrzava samo koliko treba"
+    },
+    {
+      "id": "t255e13",
+      "tekst": "2 lokacije"
+    },
+    {
+      "id": "t79a8d4",
+      "tekst": "banka Cells4Life, uz britansku licencu HTA"
+    },
+    {
+      "id": "t00d65a",
+      "tekst": "[potvrditi: ime i opis lekara, da li je TotiCyte uključen u {cenaAkcija}, broj odeljaka]"
+    },
+    {
+      "id": "t19ab61",
+      "tekst": "1988."
+    },
+    {
+      "id": "t856abe",
+      "tekst": "Ćelije iz pupčanika njegove sestre spasile su mu život."
+    },
+    {
+      "id": "tab0d39",
+      "tekst": "Metju Ferou je bio prvi čovek kome su presađene matične ćelije iz pupčanika, u Parizu. Danas ima svoju porodicu."
+    },
+    {
+      "id": "t9ca9ba",
+      "tekst": "„To što sam donor matičnih ćelija iz pupčane vrpce mom bratu, sastavni je deo mog identiteta.”"
+    },
+    {
+      "id": "tbd82fd",
+      "tekst": "Doroti, sestra i prvi donor"
+    },
+    {
+      "id": "t63adb1",
+      "tekst": "Pročitajte celu priču"
+    },
+    {
+      "id": "t879911",
+      "tekst": "Vi samo ponesete set u porodilište"
+    },
+    {
+      "id": "t473432",
+      "tekst": "Sve ostalo organizujemo mi, u pet koraka."
+    },
+    {
+      "id": "t92c162",
+      "tekst": "Priprema pre porođaja"
+    },
+    {
+      "id": "t9159fe",
+      "tekst": "Kontaktirate nas, dobijate sve informacije i set za prikupljanje i transport uzorka."
+    },
+    {
+      "id": "tfe4458",
+      "tekst": "Prikupljanje na porođaju"
+    },
+    {
+      "id": "t8068bf",
+      "tekst": "Posle rođenja bebe i presecanja pupčane vrpce, zdravstveno osoblje prikuplja krv iz pupčanika. Ne ometa porođaj i nije bolno za mamu i bebu."
+    },
+    {
+      "id": "tbd6796",
+      "tekst": "Transport do laboratorije"
+    },
+    {
+      "id": "t7c2b9c",
+      "tekst": "Uzorak se, prema dogovorenoj proceduri, transportuje do laboratorije."
+    },
+    {
+      "id": "tb80ec7",
+      "tekst": "Obrada i kontrola kvaliteta"
+    },
+    {
+      "id": "t31d3c2",
+      "tekst": "Uzorak prolazi laboratorijsku obradu i provere. Dobijate informacije o rezultatima i podobnosti uzorka za čuvanje."
+    },
+    {
+      "id": "t1fdf7e",
+      "tekst": "Dugoročno čuvanje na –196 °C"
+    },
+    {
+      "id": "tb5a1c0",
+      "tekst": "Uzorak koji ispunjava kriterijume priprema se za kriogeno čuvanje na –196 °C."
+    },
+    {
+      "id": "t519c6b",
+      "tekst": "Ako uzorak nije podoban, ne plaćate"
+    },
+    {
+      "id": "tf47e5f",
+      "tekst": "Svaki uzorak prolazi obradu i kontrolu kvaliteta. Ako ne ispunjava kriterijume za čuvanje, uslugu ne naplaćujemo, a vi dobijate rezultat obrade."
+    },
+    {
+      "id": "t2d9d63",
+      "tekst": "[potvrditi da formulacija odgovara važećem ugovoru i pravilima naplate]"
+    },
+    {
+      "id": "t829728",
+      "tekst": "Besplatna konsultacija sa lekarom"
+    },
+    {
+      "id": "t338644",
+      "tekst": "Prikupljanje u porodilištu"
+    },
+    {
+      "id": "te203d9",
+      "tekst": "Čuvanje 20 godina na –196 °C"
+    },
+    {
+      "id": "te67687",
+      "tekst": "Sertifikat o sačuvanom uzorku"
+    },
+    {
+      "id": "t383251",
+      "tekst": "Dostupni su i paketi od 25, 30 i 50 godina."
+    },
+    {
+      "id": "t6d1ccb",
+      "tekst": "* Uslovi ponude i plaćanja na rate: [potvrditi]. Set za prikupljanje ({cenaSet}) i državna taksa za iznošenje uzorka: [potvrditi da li su uključeni u ponudu]."
+    },
+    {
+      "id": "t699efa",
+      "tekst": "Najčešća pitanja"
+    },
+    {
+      "id": "tb2875e",
+      "tekst": "Da li se uzorak može prikupiti i kod carskog reza?"
+    },
+    {
+      "id": "t8bcd2b",
+      "tekst": "Da. Prikupljanje je moguće i kod prirodnog porođaja i kod carskog reza."
+    },
+    {
+      "id": "t27f410",
+      "tekst": "Da li je prikupljanje bolno za mamu ili bebu?"
+    },
+    {
+      "id": "tcc7719",
+      "tekst": "Ne. Krv se prikuplja iz pupčane vrpce posle njenog presecanja, a ne direktno sa bebe. Postupak ne ometa porođaj. [tekst odobriti sa medicinskim timom]"
+    },
+    {
+      "id": "t0d5cea",
+      "tekst": "Da li je prikupljanje moguće uz odloženo presecanje pupčanika?"
+    },
+    {
+      "id": "t67bbb5",
+      "tekst": "Da, ali odloženo presecanje smanjuje količinu krvi koja ostaje za uzorak. TotiCyte obrada omogućava obradu i manjih uzoraka, a o tome se dogovarate sa lekarom pre porođaja. [potvrditi sa medicinskim timom]"
+    },
+    {
+      "id": "tb347b6",
+      "tekst": "Više o odloženom presecanju"
+    },
+    {
+      "id": "t511e4c",
+      "tekst": "Da li se uzorak može koristiti za drugog člana porodice?"
+    },
+    {
+      "id": "tc5a9c1",
+      "tekst": "U određenim slučajevima može, uz medicinsku procenu i proveru kompatibilnosti."
+    },
+    {
+      "id": "td495fa",
+      "tekst": "Još pitanja"
+    },
+    {
+      "id": "t4b2a64",
+      "tekst": "Šta ako uzorak ne ispunjava kriterijume?"
+    },
+    {
+      "id": "tcb3d28",
+      "tekst": "Usluga se ne naplaćuje, a vi dobijate informaciju o rezultatu obrade."
+    },
+    {
+      "id": "t3abf41",
+      "tekst": "Gde se uzorak čuva?"
+    },
+    {
+      "id": "tef3a73",
+      "tekst": "U banci matičnih ćelija Cells4Life u Velikoj Britaniji."
+    },
+    {
+      "id": "t9dcfea",
+      "tekst": "Na kojoj temperaturi se uzorak čuva?"
+    },
+    {
+      "id": "t8a6d11",
+      "tekst": "Na –196 °C."
+    },
+    {
+      "id": "t6428d4",
+      "tekst": "Koliko dugo traje čuvanje?"
+    },
+    {
+      "id": "t89d8de",
+      "tekst": "Zavisi od paketa: 20, 25, 30 ili 50 godina. Posebna ponuda na ovoj stranici odnosi se na paket od 20 godina."
+    },
+    {
+      "id": "ta954b7",
+      "tekst": "Pročitajte više"
+    },
+    {
+      "id": "tb8d2df",
+      "tekst": "Matične ćelije · 6 min"
+    },
+    {
+      "id": "t755897",
+      "tekst": "Kako sam spasila život svom bratu: Priča prvog donora matičnih ćelija čija transplantacija je promenila istoriju medicine"
+    },
+    {
+      "id": "ta3aef7",
+      "tekst": "Pročitajte"
+    },
+    {
+      "id": "t709cdc",
+      "tekst": "Matične ćelije · 3 min"
+    },
+    {
+      "id": "te075e9",
+      "tekst": "TotiCyte i čuvanje matičnih ćelija"
+    },
+    {
+      "id": "t3539c8",
+      "tekst": "Trudnoća · 3 min"
+    },
+    {
+      "id": "te191b9",
+      "tekst": "Odlaganje presecanja pupčanika"
+    },
+    {
+      "id": "t2e1f1c",
+      "tekst": "Odluku donesite mirno, uz prave informacije."
+    },
+    {
+      "id": "tdfd568",
+      "tekst": "Zovemo istog radnog dana. Razgovor je besplatan i ne obavezuje vas."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t5e8bfd",
+      "tekst": "Termin porođaja (nije obavezno)"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te89a1d",
+      "tekst": "Vladimira Popovića 6, Novi Beograd. Radnim danima 8–16 h"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "t253332",
+      "tekst": "© 2026 Family Health · [pravni naziv, PIB, MB, rešenje Ministarstva zdravlja: dodati] ·"
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "p00739f",
+      "tekst": " · još "
+    },
+    {
+      "id": "p72768f",
+      "tekst": " dan"
+    },
+    {
+      "id": "pc9fbc5",
+      "tekst": " dana"
+    },
+    {
+      "id": "pf7863b",
+      "tekst": "važi do "
+    },
+    {
+      "id": "p6afab0",
+      "tekst": "Posebna ponuda"
+    }
+  ]
+}

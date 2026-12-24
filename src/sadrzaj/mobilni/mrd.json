@@ -1,0 +1,597 @@
+{
+  "_naziv": "MRD praćenje (telefon)",
+  "tekstovi": [
+    {
+      "id": "tb7ed50",
+      "tekst": "Onkogenetika"
+    },
+    {
+      "id": "t2c647a",
+      "tekst": "Sve analize"
+    },
+    {
+      "id": "tde1845",
+      "tekst": "Praćenje bolesti posle lečenja, iz krvi"
+    },
+    {
+      "id": "t113405",
+      "tekst": "MRD praćenje"
+    },
+    {
+      "id": "tb27aff",
+      "tekst": "Iz tkiva tumora pravimo genetski otisak, a zatim u krvi pratimo baš te promene. Povratak bolesti otkriva se pre standardnih metoda."
+    },
+    {
+      "id": "t42ab11",
+      "tekst": "Uzorak"
+    },
+    {
+      "id": "t5dddf3",
+      "tekst": "Prvo tkivo i krv, zatim samo krv"
+    },
+    {
+      "id": "tb4d315",
+      "tekst": "Kontrole"
+    },
+    {
+      "id": "td4db0d",
+      "tekst": "Na 3 do 6 meseci"
+    },
+    {
+      "id": "t7376bf",
+      "tekst": "Zakažite besplatne konsultacije"
+    },
+    {
+      "id": "t8c103f",
+      "tekst": "Prvi razgovor sa lekarom je besplatan"
+    },
+    {
+      "id": "ta8a300",
+      "tekst": "Za svaku kontrolu dovoljna je krv"
+    },
+    {
+      "id": "t61fd76",
+      "tekst": "Javljamo vam se istog radnog dana"
+    },
+    {
+      "id": "t4f21ae",
+      "tekst": "Za pacijente"
+    },
+    {
+      "id": "t1f6005",
+      "tekst": "Za lekare"
+    },
+    {
+      "id": "t9ff224",
+      "tekst": "Šta analiza pokazuje"
+    },
+    {
+      "id": "t83d918",
+      "tekst": "Završetak lečenja ne znači uvek da su nestale sve tumorske ćelije. Ponekad ostanu veoma male količine koje standardni pregledi još ne mogu da vide."
+    },
+    {
+      "id": "t2652d1",
+      "tekst": "Tumor"
+    },
+    {
+      "id": "t5f159f",
+      "tekst": "Zdravo tkivo, iz krvi"
+    },
+    {
+      "id": "tc06ee9",
+      "tekst": "samo u tumoru: deo otiska"
+    },
+    {
+      "id": "tf8f559",
+      "tekst": "u oba tkiva: ne prati se"
+    },
+    {
+      "id": "t389bf8",
+      "tekst": "Otisak čine samo promene kojih nema u zdravom tkivu. Te iste promene se posle traže u krvi, na svakoj kontroli."
+    },
+    {
+      "id": "t6f6c2c",
+      "tekst": "Detaljnije objašnjenje"
+    },
+    {
+      "id": "t8c6779",
+      "tekst": "MRD praćenje prvo iz tkiva tumora pravi genetski otisak: skup promena koje ima samo vaš tumor. Posle toga se u uzorcima krvi proverava da li se te promene pojavljuju."
+    },
+    {
+      "id": "t11a771",
+      "tekst": "Rezultati svih kontrola prikazuju se zajedno, pa vaš onkolog vidi kako se nalaz menja kroz vreme. Povratak bolesti otkriva se pre standardnih metoda, i nekoliko meseci pre nego što se vidi na skeneru ili magnetnoj rezonanci."
+    },
+    {
+      "id": "t629a29",
+      "tekst": "Kada se preporučuje"
+    },
+    {
+      "id": "tc1e7b0",
+      "tekst": "Posle operacije ili završene terapije, kao dodatak redovnim kontrolama"
+    },
+    {
+      "id": "td1db55",
+      "tekst": "Tokom lečenja, za praćenje odgovora na terapiju"
+    },
+    {
+      "id": "t6d258c",
+      "tekst": "Kada lekar želi da prati bolest bez ponovne biopsije"
+    },
+    {
+      "id": "t0333fb",
+      "tekst": "Šta analiza može da vam donese"
+    },
+    {
+      "id": "t3a80d7",
+      "tekst": "Visoka osetljivost"
+    },
+    {
+      "id": "t1e2cd6",
+      "tekst": "Tumorska DNK se pronalazi u krvi i kada čini samo 0,02% uzorka."
+    },
+    {
+      "id": "tf39e87",
+      "tekst": "Samo uzorak krvi"
+    },
+    {
+      "id": "t154e1c",
+      "tekst": "Posle prvog koraka, za svaku kontrolu dovoljan je uzorak krvi, bez ponovne biopsije."
+    },
+    {
+      "id": "t400367",
+      "tekst": "Ranije otkrivanje"
+    },
+    {
+      "id": "t5efc8c",
+      "tekst": "Povratak bolesti se otkriva pre standardnih metoda, i nekoliko meseci pre snimanja."
+    },
+    {
+      "id": "t260355",
+      "tekst": "Šta je potrebno od vas"
+    },
+    {
+      "id": "tf93d73",
+      "tekst": "Vi donosite"
+    },
+    {
+      "id": "t596efb",
+      "tekst": "Patohistološki nalaz i otpusnu listu"
+    },
+    {
+      "id": "te96534",
+      "tekst": "Tkivo tumora, koje čuva patologija bolnice. Kažemo vam tačno šta da tražite."
+    },
+    {
+      "id": "tbc0cc0",
+      "tekst": "Ostalo radimo mi"
+    },
+    {
+      "id": "te6c297",
+      "tekst": "Besplatan razgovor sa lekarom, uz procenu i cenu"
+    },
+    {
+      "id": "te6c808",
+      "tekst": "Krv za otisak i za svaku kontrolu vadimo u ordinaciji ili kod vas kući"
+    },
+    {
+      "id": "t2ef3fd",
+      "tekst": "Uzorke šaljemo u laboratoriju u Nemačkoj"
+    },
+    {
+      "id": "t6ee548",
+      "tekst": "Kontrole na 3 do 6 meseci, sa grafičkim prikazom svih rezultata"
+    },
+    {
+      "id": "t661a89",
+      "tekst": "Koliko košta?"
+    },
+    {
+      "id": "t412570",
+      "tekst": "Zavisi od analize i dodataka koji imaju smisla za vaš slučaj. Tačnu cenu dobijate na besplatnim konsultacijama, pre nego što se za bilo šta odlučite."
+    },
+    {
+      "id": "tc836c8",
+      "tekst": "Srodne analize"
+    },
+    {
+      "id": "t59e794",
+      "tekst": "Cancer Detect"
+    },
+    {
+      "id": "tb59e25",
+      "tekst": "Tečna biopsija, iz krvi"
+    },
+    {
+      "id": "t6aa93d",
+      "tekst": "Cancer Precision"
+    },
+    {
+      "id": "t1cab97",
+      "tekst": "Analiza tkiva tumora, 781 gen"
+    },
+    {
+      "id": "td5029e",
+      "tekst": "Cancer Advice"
+    },
+    {
+      "id": "ta6f92d",
+      "tekst": "Konzilijum nemačkih onkologa"
+    },
+    {
+      "id": "t4acc9c",
+      "tekst": "Tehnički podaci"
+    },
+    {
+      "id": "t409429",
+      "tekst": "Tkivno informisana (tissue-informed) analiza minimalne rezidualne bolesti, zasnovana na sekvenciranju celog genoma (WGS) i longitudinalnom praćenju cirkulišuće tumorske DNK (ctDNA)."
+    },
+    {
+      "id": "t75b5cc",
+      "tekst": "1. Otisak tumora"
+    },
+    {
+      "id": "td59c84",
+      "tekst": "Paralelni WGS tumorskog i normalnog tkiva; somatske, tumor-specifične varijante, bez germinalnih"
+    },
+    {
+      "id": "t9b90f6",
+      "tekst": "2. Praćenje"
+    },
+    {
+      "id": "t6e1be3",
+      "tekst": "Tečna biopsija: iste varijante se traže u narednim uzorcima krvi"
+    },
+    {
+      "id": "t562ecb",
+      "tekst": "Osetljivost"
+    },
+    {
+      "id": "tfeb1ef",
+      "tekst": "Do 0,02% tumorskog sadržaja (200 ppm)"
+    },
+    {
+      "id": "t05f272",
+      "tekst": "Rano otkrivanje"
+    },
+    {
+      "id": "t429dd6",
+      "tekst": "Molekularni recidiv vidljiv i nekoliko meseci pre nego što se prikaže na standardnim snimanjima"
+    },
+    {
+      "id": "td9180f",
+      "tekst": "Prikaz"
+    },
+    {
+      "id": "t0a4827",
+      "tekst": "Kvantifikacija ctDNA i grafički prikaz kroz vreme"
+    },
+    {
+      "id": "tc9fe89",
+      "tekst": "Na 3 do 6 meseci, samo uzorak krvi"
+    },
+    {
+      "id": "taf9c2a",
+      "tekst": "Namenjeno"
+    },
+    {
+      "id": "t524233",
+      "tekst": "Solidni tumori koji u krv ispuštaju merljivu količinu ctDNA"
+    },
+    {
+      "id": "tb3d748",
+      "tekst": "Za otisak:"
+    },
+    {
+      "id": "t3a6249",
+      "tekst": "tumorsko tkivo iz patologije, sa najmanje 20% tumorskih ćelija, i krv"
+    },
+    {
+      "id": "t965f5f",
+      "tekst": "Za svaku kontrolu:"
+    },
+    {
+      "id": "t3b8622",
+      "tekst": "samo uzorak krvi"
+    },
+    {
+      "id": "t0b9c78",
+      "tekst": "Uz prvi uzorak: patohistološki nalaz i popunjen uputni obrazac"
+    },
+    {
+      "id": "t91e37a",
+      "tekst": "Uzorak iz patologije donosi pacijent. Transport u laboratoriju organizuje Family Health."
+    },
+    {
+      "id": "t7bc70b",
+      "tekst": "Medicinski izveštaj sadrži"
+    },
+    {
+      "id": "tcfe933",
+      "tekst": "Da li je tumorska DNK pronađena u krvi i u kojoj količini"
+    },
+    {
+      "id": "t8adadb",
+      "tekst": "Grafički prikaz svih dosadašnjih kontrola"
+    },
+    {
+      "id": "t7b965a",
+      "tekst": "Poređenje sa prethodnim nalazom"
+    },
+    {
+      "id": "tfaa665",
+      "tekst": "Uputite pacijenta"
+    },
+    {
+      "id": "t88cd8f",
+      "tekst": "Direktna linija za lekare,"
+    },
+    {
+      "id": "t4f0da3",
+      "tekst": "radnim danom od 8 do 16 h"
+    },
+    {
+      "id": "tf0a687",
+      "tekst": "{telefonLekari}"
+    },
+    {
+      "id": "t5c9908",
+      "tekst": "Prvi razgovor je besplatan."
+    },
+    {
+      "id": "tef495f",
+      "tekst": "Ostavite broj i lekar vam se javlja istog radnog dana. Ponesite nalaze koje imate."
+    },
+    {
+      "id": "t6a5977",
+      "tekst": "Ne popunjavajte ovo polje:"
+    },
+    {
+      "id": "t5b68bb",
+      "tekst": "Pitate za:"
+    },
+    {
+      "id": "t5fa1f9",
+      "tekst": "Ime i prezime"
+    },
+    {
+      "id": "t0975cf",
+      "tekst": "Telefon"
+    },
+    {
+      "id": "t505e8c",
+      "tekst": "Javljate se kao"
+    },
+    {
+      "id": "tef5841",
+      "tekst": "Pacijent"
+    },
+    {
+      "id": "t19c430",
+      "tekst": "Član porodice"
+    },
+    {
+      "id": "t73e271",
+      "tekst": "Lekar"
+    },
+    {
+      "id": "t6b85bb",
+      "tekst": "Saglasan/na sam da Family Health obrađuje moje podatke radi odgovora na upit."
+    },
+    {
+      "id": "tf387c4",
+      "tekst": "Politika privatnosti"
+    },
+    {
+      "id": "t9891e8",
+      "tekst": "[tekst saglasnosti: potvrditi sa pravnikom]"
+    },
+    {
+      "id": "t4cf627",
+      "tekst": "Pozovite me"
+    },
+    {
+      "id": "te5278c",
+      "tekst": "Radije pišete? Javite se na Viber"
+    },
+    {
+      "id": "te2c436",
+      "tekst": "Vladimira Popovića 6, Novi Beograd"
+    },
+    {
+      "id": "tc6bd00",
+      "tekst": "Radnim danima 8–16 h"
+    },
+    {
+      "id": "tb2e91f",
+      "tekst": "{telefon}"
+    },
+    {
+      "id": "t12a6d4",
+      "tekst": "{email}"
+    },
+    {
+      "id": "ta46b54",
+      "tekst": "Pregled"
+    },
+    {
+      "id": "tc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
+      "id": "t4927c9",
+      "tekst": "Trudnoća i beba"
+    },
+    {
+      "id": "t24505c",
+      "tekst": "Harmony"
+    },
+    {
+      "id": "tf842c0",
+      "tekst": "Symphony"
+    },
+    {
+      "id": "ta61e24",
+      "tekst": "Matične ćelije"
+    },
+    {
+      "id": "t0c203f",
+      "tekst": "Škola Zdravo mama"
+    },
+    {
+      "id": "ta42574",
+      "tekst": "Family Health"
+    },
+    {
+      "id": "taa5516",
+      "tekst": "O nama"
+    },
+    {
+      "id": "tc23683",
+      "tekst": "Ostala genetika"
+    },
+    {
+      "id": "tbe8df1",
+      "tekst": "Blog"
+    },
+    {
+      "id": "t92316d",
+      "tekst": "Kontakt"
+    },
+    {
+      "id": "t669f89",
+      "tekst": "© 2026 Family Health"
+    },
+    {
+      "id": "t26d221",
+      "tekst": "Sadržaj sajta je informativan i ne zamenjuje savet lekara."
+    },
+    {
+      "id": "t1d19cc",
+      "tekst": "Pozovite"
+    },
+    {
+      "id": "tf1791f",
+      "tekst": "Viber"
+    },
+    {
+      "id": "tbe1271",
+      "tekst": "Zakažite"
+    },
+    {
+      "id": "p90da64",
+      "tekst": "vidljivo na snimanju"
+    },
+    {
+      "id": "p65d033",
+      "tekst": "MRD otkriva"
+    },
+    {
+      "id": "p0b7596",
+      "tekst": "meseci ranije"
+    },
+    {
+      "id": "p9ee819",
+      "tekst": "Konsultacije"
+    },
+    {
+      "id": "p1111f9",
+      "tekst": "Besplatno"
+    },
+    {
+      "id": "p9ec2d2",
+      "tekst": "Prvo razgovaramo o nalazu"
+    },
+    {
+      "id": "pac466f",
+      "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu."
+    },
+    {
+      "id": "pe80a99",
+      "tekst": "Bez obaveze"
+    },
+    {
+      "id": "p884825",
+      "tekst": "Javljamo se istog radnog dana"
+    },
+    {
+      "id": "p892982",
+      "tekst": "Tkivo iz bolnice"
+    },
+    {
+      "id": "pf2b19b",
+      "tekst": "Donosite ga vi"
+    },
+    {
+      "id": "pc7bea1",
+      "tekst": "Tkivo već postoji u patologiji"
+    },
+    {
+      "id": "pf050f2",
+      "tekst": "Uzorak tumora čuva patologija bolnice u kojoj je rađena biopsija ili operacija. Preuzimate ga vi i donosite nama, a mi vam kažemo tačno šta da tražite."
+    },
+    {
+      "id": "p6684ab",
+      "tekst": "Nije potrebna nova biopsija"
+    },
+    {
+      "id": "p1bb163",
+      "tekst": "Uz uzorak: patohistološki nalaz"
+    },
+    {
+      "id": "pd28bf0",
+      "tekst": "Vađenje krvi"
+    },
+    {
+      "id": "p168ebd",
+      "tekst": "U ordinaciji ili kod kuće"
+    },
+    {
+      "id": "pded40c",
+      "tekst": "Krv za otisak i za svaku kontrolu"
+    },
+    {
+      "id": "pbfa113",
+      "tekst": "Uz tkivo, za otisak je potrebna i krv. Na svakoj sledećoj kontroli dovoljan je samo uzorak krvi, bez biopsije."
+    },
+    {
+      "id": "p1be649",
+      "tekst": "Bez ponovne biopsije"
+    },
+    {
+      "id": "pf7bd7c",
+      "tekst": "Dolazak na kućnu adresu ne naplaćujemo"
+    },
+    {
+      "id": "pb4d315",
+      "tekst": "Kontrole"
+    },
+    {
+      "id": "pb0a9e3",
+      "tekst": "Na 3–6 meseci"
+    },
+    {
+      "id": "pb8c65c",
+      "tekst": "Rezultati kroz vreme"
+    },
+    {
+      "id": "pc0cf19",
+      "tekst": "Posle svake kontrole izveštaj dobijate vi i vaš onkolog. Rezultati se prikazuju grafički, pa se vidi kako se nalaz menja."
+    },
+    {
+      "id": "pbca8eb",
+      "tekst": "Grafički prikaz svih kontrola"
+    },
+    {
+      "id": "pf39e87",
+      "tekst": "Samo uzorak krvi"
+    },
+    {
+      "id": "p009de8",
+      "tekst": "Za pacijente i porodicu"
+    },
+    {
+      "id": "p1f6005",
+      "tekst": "Za lekare"
+    }
+  ]
+}
