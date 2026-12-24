@@ -22,7 +22,7 @@
     <div class="symphony-kariogram__slika" id="symphony-slika" role="img" aria-label="{{ izabran.naziv }}: {{ izabran.sazetak }}" data-kariogram-slika>
       {%- for c in d.hromozomi %}
       <div class="symphony-hromozom{% if c.oznaka in izabran.hromozomi %} je-pokriven{% endif %}{% if c.oznaka in izabran.oznaceni %} je-oznacen{% endif %}" data-hromozom="{{ c.oznaka }}" style="--duzina: {{ c.duzina }}">
-        <span class="symphony-hromozom__par"><span></span><span></span><span class="symphony-hromozom__traka"></span></span>
+        <span class="symphony-hromozom__par"><span></span>{% if c.oznaka != "X" and c.oznaka != "Y" %}<span></span>{% endif %}<span class="symphony-hromozom__traka"></span></span>
         <span class="symphony-hromozom__broj">{{ c.oznaka }}</span>
       </div>
       {%- endfor %}

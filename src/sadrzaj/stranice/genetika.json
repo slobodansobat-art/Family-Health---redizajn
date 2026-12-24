@@ -21,7 +21,7 @@
         "naslov": "Pre trudnoće: da li ste nosioci?",
         "uvod": "Zdravi roditelji mogu da nose istu recesivnu mutaciju i da je prenesu detetu. Panel proverava oba partnera pre trudnoće, a nalaz prati detaljno genetsko savetovanje.",
         "testovi": [
-          { "naziv": "Panel za planiranje porodice", "oznaka": "1.944 recesivna gena", "opis": "Posebno cistična fibroza i spinalna mišićna atrofija (SMA). Preporučuje se kod srodnih partnera, istog porekla ili bolesti u porodici.", "uzorak": "krv oba partnera", "rezultat": "3–4 nedelje" }
+          { "naziv": "Panel za planiranje porodice", "oznaka": "1.944 recesivna gena", "opis": "Posebno cistična fibroza i spinalna mišićna atrofija (SMA). Preporučuje se kod srodnih partnera, partnera istog porekla ili kada u porodici postoji bolest.", "uzorak": "krv oba partnera", "rezultat": "3–4 nedelje" }
         ]
       },
       {

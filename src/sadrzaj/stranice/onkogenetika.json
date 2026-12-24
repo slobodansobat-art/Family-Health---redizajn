@@ -41,7 +41,7 @@
         "pitanje": "Koja ciljana terapija može da pomogne?",
         "analiza": "Cancer Precision ili Cancer Essential",
         "opis": "Poredimo tumorsko i zdravo tkivo i za svaku relevantnu promenu navodimo da li postoji ciljani lek ili klinička studija.",
-        "uzorak": "Uzorak tumora iz patologije i krv",
+        "uzorak": "Tkivo tumora, a za Precision i krv",
         "rezultat": "Za 3 do 6 nedelja, zavisno od analize",
         "dugme": {
           "tekst": "Sve o analizi Cancer Precision →",

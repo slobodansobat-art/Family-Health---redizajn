@@ -119,8 +119,8 @@
       "email": "Vaš mejl",
       "analiza": "Analiza",
       "analize": ["Nisam siguran, predložite", "Cancer Precision", "Cancer Essential", "Cancer Detect", "MRD praćenje", "Cancer Neo", "Cancer Advice", "Harmony", "Symphony", "Matične ćelije"],
-      "pacijent": "Kontakt pacijenta",
-      "pacijentPrimer": "Ime i telefon",
+      "pacijent": "Ime pacijenta",
+      "pacijentTelefon": "Telefon pacijenta",
       "saglasnostPacijenta": "Pacijent je saglasan da ga Family Health kontaktira.",
       "dugme": "Pošaljite uput"
     }

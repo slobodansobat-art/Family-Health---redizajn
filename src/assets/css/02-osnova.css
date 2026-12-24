@@ -6,6 +6,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* Donja traka na telefonu ne sme da pokrije polje koje je u fokusu */
+@media (max-width: 959px) { html { scroll-padding-block: 80px 96px; } }
 body {
   margin: 0;
   background: var(--bela);

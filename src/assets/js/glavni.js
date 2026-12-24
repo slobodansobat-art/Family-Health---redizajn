@@ -7,12 +7,57 @@
      pokreniKorake()          "stepper" (desktop) / harmonika (mobilni)
      pokreniTabove()          tabovi sa strelicama na tastaturi i #adresom
      pokreniFajlPolja()       ime izabranog fajla u formama
+     pokreniPorukeForme()     poruke o grešci na srpskom, ispod polja
    Skripte pojedinačnih stranica su u src/assets/js/stranice/.
    ========================================================================== */
 (function () {
   "use strict";
 
   var MOBILNI = window.matchMedia("(max-width: 959px)");
+
+  /* --- Poruke o grešci u formama --------------------------------------------
+     Umesto oblačića pregledača (na jeziku pregledača) ispod polja stoji kratka
+     poruka na srpskom. Bez JavaScript-a radi obična provera pregledača.
+     ------------------------------------------------------------------------ */
+  function porukaZaPolje(p) {
+    if (p.type === "checkbox") return "Označite da se slažete.";
+    if (p.type === "tel") return "Upišite broj telefona, bar 8 cifara.";
+    if (p.type === "email") return "Upišite ispravnu mejl adresu.";
+    return p.validity.valueMissing ? "Popunite ovo polje." : "Proverite ovo polje.";
+  }
+  function skloniPoruku(p) {
+    var g = p.id && document.getElementById(p.id + "-greska");
+    if (g) g.remove();
+    p.removeAttribute("aria-invalid");
+    if (p.getAttribute("aria-errormessage")) p.removeAttribute("aria-errormessage");
+  }
+  function pokreniPorukeForme() {
+    var prvo = null;
+    document.addEventListener("invalid", function (e) {
+      var p = e.target;
+      if (!p.id || !p.form || !p.form.classList.contains("forma") && !p.form.hasAttribute("data-netlify")) return;
+      e.preventDefault();
+      skloniPoruku(p);
+      var g = document.createElement("span");
+      g.className = "polje__greska";
+      g.id = p.id + "-greska";
+      g.textContent = porukaZaPolje(p);
+      var okvir = p.closest(".polje");
+      if (okvir) okvir.appendChild(g); else p.closest("label").insertAdjacentElement("afterend", g);
+      p.setAttribute("aria-invalid", "true");
+      p.setAttribute("aria-errormessage", g.id);
+      if (!prvo) {
+        prvo = p;
+        p.focus();
+        setTimeout(function () { prvo = null; }, 0);
+      }
+    }, true);
+    ["input", "change"].forEach(function (d) {
+      document.addEventListener(d, function (e) {
+        if (e.target.getAttribute && e.target.getAttribute("aria-invalid") && e.target.validity.valid) skloniPoruku(e.target);
+      });
+    });
+  }
 
   /* --- Padajući meni -------------------------------------------------------
      Miš: prelaz otvara, odlazak zatvara (posle kratke pauze). Klik na strelicu
@@ -253,6 +298,7 @@
     pokreniKorake();
     pokreniTabove();
     pokreniFajlPolja();
+    pokreniPorukeForme();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", pokreni);
   else pokreni();

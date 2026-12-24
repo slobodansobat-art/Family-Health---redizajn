@@ -22,7 +22,8 @@
       {{ polje("zl-tel", "telefon", f.telefon, tip="tel", autocomplete="tel", obavezno=true) }}
       {{ polje("zl-email", "email", f.email, tip="email", autocomplete="email", obavezno=true) }}
       {{ izbor("zl-an", "analiza", f.analiza, f.analize, "polje--ceo-red") }}
-      {{ polje("zl-pac", "pacijent", f.pacijent, placeholder=f.pacijentPrimer, klasa="polje--ceo-red") }}
+      {{ polje("zl-pac", "pacijent", f.pacijent, autocomplete="off", obavezno=true) }}
+      {{ polje("zl-ptel", "pacijent_telefon", f.pacijentTelefon, tip="tel", autocomplete="off", obavezno=true) }}
       <label for="zl-pok" class="saglasnost">
         <input id="zl-pok" name="saglasnost_pacijenta" type="checkbox" required>
         <span>{{ f.saglasnostPacijenta }}</span>

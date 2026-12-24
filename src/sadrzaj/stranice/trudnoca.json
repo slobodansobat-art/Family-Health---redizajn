@@ -19,7 +19,8 @@
     "ciljevi": {
       "testovi": { "tekst": "Prenatalni test, uz kombinovani test", "link": "#testovi" },
       "skola": { "tekst": "Škola Zdravo mama, besplatna", "link": "#skola" },
-      "maticne": { "tekst": "Odluka o matičnim ćelijama, do 38. nedelje", "link": "/maticne-celije/" }
+      "maticne": { "tekst": "Odluka o matičnim ćelijama, do 38. nedelje", "link": "/maticne-celije/" },
+      "poziv": { "tekst": "Pozovite nas danas: {telefon}", "link": "tel:" }
     },
     "poruke": {
       "preTesta": "U {n}. nedelji ste. Prenatalni test možete uraditi od 10. nedelje, dakle za {razlika}. Termin možete rezervisati već sada.",

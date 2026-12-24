@@ -90,15 +90,18 @@
     // Mobilni: "Sada je za vas važno" (+ kratka animacija pri promeni)
     function osveziCilj() {
       if (!ciljLink || !a.ciljevi) return;
-      var c = a.ciljevi[ciljZa(nedelja)];
+      // Posle 38. nedelje rok za set je prošao: umesto roka nudimo poziv
+      var hitno = nedelja >= 38 && a.ciljevi.poziv;
+      var c = hitno || a.ciljevi[ciljZa(nedelja)];
       if (!c) return;
-      if (ciljTekst.textContent !== c.tekst) {
-        ciljTekst.textContent = c.tekst;
+      var tekst = zameni(c.tekst, { telefon: podaci.telefon });
+      if (ciljTekst.textContent !== tekst) {
+        ciljTekst.textContent = tekst;
         ciljOkvir.classList.remove("pojava");
         void ciljOkvir.offsetWidth; // ponovo pokreni animaciju
         ciljOkvir.classList.add("pojava");
       }
-      ciljLink.setAttribute("href", c.link);
+      ciljLink.setAttribute("href", hitno ? "tel:" + String(podaci.telefon).replace(/^0/, "+381").replace(/\s/g, "") : c.link);
     }
 
     // Promena nedelje (iz dugmadi, kucanja ili potvrde unosa)

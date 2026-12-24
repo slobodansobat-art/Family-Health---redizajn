@@ -6542,6 +6542,20 @@ collections:
                         label: Link
                         required: false
                         widget: string
+                  - name: poziv
+                    label: Poziv
+                    required: false
+                    widget: object
+                    collapsed: true
+                    fields:
+                      - name: tekst
+                        label: Tekst
+                        required: false
+                        widget: string
+                      - name: link
+                        label: Link
+                        required: false
+                        widget: string
               - name: poruke
                 label: Poruke
                 required: false
@@ -7857,8 +7871,8 @@ collections:
                     label: Pacijent
                     required: false
                     widget: string
-                  - name: pacijentPrimer
-                    label: Pacijent primer
+                  - name: pacijentTelefon
+                    label: Pacijent telefon
                     required: false
                     widget: string
                   - name: saglasnostPacijenta
