@@ -39,7 +39,7 @@
     <ul class="analize-lista" id="analize-lista">
       {%- for a in analize %}
       {%- set imaStranicu = a.imaStranicu or a.posebanLink %}
-      <li class="analize-kartica{% if a.premium %} analize-kartica--premium{% endif %}" id="{{ a.slug }}" data-ciljevi="{{ a.ciljevi | join(' ') }}" data-tkivo="{{ 'da' if a.tkivo else 'ne' }}" data-krv="{{ 'da' if a.krv else 'ne' }}" style="--kasnjenje: {{ (loop.index0 * 40) }}ms">
+      <li class="analize-kartica{% if a.premium %} analize-kartica--premium{% endif %}" id="{{ a.slug }}" data-ciljevi="{{ a.ciljevi | join(' ') }}" data-tkivo="{{ 'da' if a.tkivo else 'ne' }}" data-krv="{{ 'da' if a.krv else 'ne' }}" data-pojmovi="{% for c in d.ciljevi %}{% if c.kod in a.ciljevi %}{{ c.naziv }} {% endif %}{% endfor %}{{ a.uzorak }} {{ a.pojmovi }}" style="--kasnjenje: {{ (loop.index0 * 40) }}ms">
         <div class="analize-kartica__glavno">
           <div class="analize-kartica__vrh">
             <h3 class="analize-kartica__naziv">{{ a.naziv }}</h3>

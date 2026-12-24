@@ -17,7 +17,7 @@
         { "tekst": "Tečna biopsija", "link": "/onkogenetika/analize/cancer-detect/", "oznaka": "" },
         { "tekst": "Da li se bolest vratila?", "link": "/onkogenetika/#situacija-3", "oznaka": "" },
         { "tekst": "Da li je rizik nasledan?", "link": "/onkogenetika/#situacija-4", "oznaka": "" },
-        { "tekst": "Personalizovana vakcina", "link": "/onkogenetika/cancer-neo/", "oznaka": "Premium" }
+        { "tekst": "Personalizovana peptidna terapija", "link": "/onkogenetika/cancer-neo/", "oznaka": "Premium" }
       ],
       "zaLekare": { "tekst": "Lekar ste? Uputstva za slanje uzorka", "link": "/za-lekare/" },
       "sklopljenoNadnaslov": "Onkogenetika",
@@ -25,7 +25,7 @@
       "cipoviMobilni": [
         { "tekst": "Ciljana terapija", "link": "/onkogenetika/analize/cancer-precision/", "premium": false },
         { "tekst": "Tečna biopsija", "link": "/onkogenetika/analize/cancer-detect/", "premium": false },
-        { "tekst": "Personalizovana vakcina", "link": "/onkogenetika/cancer-neo/", "premium": true },
+        { "tekst": "Personalizovana peptidna terapija", "link": "/onkogenetika/cancer-neo/", "premium": true },
         { "tekst": "Za lekare", "link": "/za-lekare/", "premium": false }
       ]
     },
@@ -38,17 +38,17 @@
       "napomena": "Plaćanje na rate bez kamate",
       "linijaNaslov": "Šta je važno, i kada",
       "linija": [
-        { "period": "10. nedelja", "tekst": "Prenatalni test Harmony ili Symphony, od 490 €", "link": "/trudnoca-i-beba/#testovi", "prazanKrug": false },
+        { "period": "10. nedelja", "tekst": "Prenatalni test Harmony ili Symphony, od 490 €", "link": "/trudnoca-i-beba/#testovi", "prazanKrug": false },
         { "period": "Drugi trimestar", "tekst": "Besplatna škola za trudnice", "link": "/skola-za-trudnice/", "prazanKrug": true },
-        { "period": "Do 38. nedelje", "tekst": "Odluka o matičnim ćelijama: 1.980 € ili 12 rata po 165 €", "link": "/maticne-celije/", "prazanKrug": false },
+        { "period": "Do 38. nedelje", "tekst": "Odluka o matičnim ćelijama: 1.980 € ili 12 rata po 165 €", "link": "/maticne-celije/", "prazanKrug": false },
         { "period": "Porođaj", "tekst": "Bezbolno prikupljanje krvi iz pupčanika", "link": "/maticne-celije/", "prazanKrug": false }
       ],
       "sklopljenoNadnaslov": "Trudnoća i beba",
       "sklopljenoNaslov": "Od 10. nedelje do prvog dana bebe",
       "linkoviMobilni": [
-        { "tekst": "Harmony, od 490 €", "link": "/trudnoca-i-beba/harmony/" },
+        { "tekst": "Harmony, od 490 €", "link": "/trudnoca-i-beba/harmony/" },
         { "tekst": "Symphony, svi hromozomi", "link": "/trudnoca-i-beba/symphony/" },
-        { "tekst": "Matične ćelije, 1.980 € ili 12 rata", "link": "/maticne-celije/" },
+        { "tekst": "Matične ćelije, 1.980 € ili 12 rata", "link": "/maticne-celije/" },
         { "tekst": "Škola Zdravo mama, besplatna", "link": "/skola-za-trudnice/" }
       ]
     }
@@ -99,7 +99,7 @@
       "telefon": "Telefon",
       "email": "Mejl adresa",
       "tema": "Šta vas zanima",
-      "teme": ["Onkogenetika", "Prenatalni testovi", "Matične ćelije", "Ostale genetske analize", "Škola za trudnice"],
+      "teme": ["Onkogenetika", "Prenatalni testovi", "Matične ćelije", "Ostala genetika", "Škola za trudnice"],
       "vreme": "Kada da vas pozovemo",
       "vremena": ["Pre podne", "Posle podne"],
       "posalji": "Pošaljite, javljamo se istog radnog dana"

@@ -1,13 +1,13 @@
 {
   "_naziv": "Prodajna stranica: čuvanje matičnih ćelija (kampanje)",
   "seo": {
-    "naslov": "Čuvanje matičnih ćelija iz krvi pupčanika, 20 godina za 1.380 € | Family Health",
-    "opis": "Sačuvajte matične ćelije iz krvi pupčanika u banci Cells4Life, uz TotiCyte obradu. Posebna ponuda: 20 godina čuvanja za 1.380 € umesto 1.980 €. Zakažite besplatnu konsultaciju."
+    "naslov": "Čuvanje matičnih ćelija iz krvi pupčanika, 20 godina za 1.380 € | Family Health",
+    "opis": "Sačuvajte matične ćelije iz krvi pupčanika u banci Cells4Life, uz TotiCyte obradu. Posebna ponuda: 20 godina čuvanja za 1.380 € umesto 1.980 €. Zakažite besplatnu konsultaciju."
   },
   "akcija": {
     "ukljuceno": true,
     "naziv": "Novogodišnja akcija",
-    "tekst": "20 godina čuvanja za 1.380 € umesto 1.980 €",
+    "tekst": "20 godina čuvanja za 1.380 € umesto 1.980 €",
     "vaziDo": "2027-01-31",
     "dugme": "Zakažite konsultaciju"
   },
@@ -22,9 +22,9 @@
     "ponuda": {
       "oznaka": "Posebna ponuda",
       "trajanje": "20 godina čuvanja",
-      "cena": "1.380 €",
-      "staraCena": "1.980 €",
-      "usteda": "Ušteda 600 €"
+      "cena": "1.380 €",
+      "staraCena": "1.980 €",
+      "usteda": "Ušteda 600 €"
     },
     "dugme": "Zakažite besplatnu konsultaciju",
     "iliPozovite": "ili pozovite",
@@ -121,7 +121,7 @@
         "ikona": "kap",
         "naslov": "TotiCyte tehnologija obrade",
         "tekst": "Obrada uklanja 99,5% crvenih krvnih zrnaca i sačuva i do tri puta više matičnih ćelija nego drugi sistemi obrade. Omogućava obradu i manjih uzoraka, na primer posle odloženog presecanja pupčanika.",
-        "napomena": "[potvrditi: da li je TotiCyte uključen u ponudu od 1.380 €]"
+        "napomena": "[potvrditi: da li je TotiCyte uključen u ponudu od 1.380 €]"
       },
       {
         "ikona": "odeljci",
@@ -149,9 +149,9 @@
     "tekst": "Ponuda važi za paket od 20 godina čuvanja. Dostupni su i paketi od 25, 30 i 50 godina.",
     "paket": "20 godina čuvanja matičnih ćelija",
     "oznaka": "Posebna ponuda",
-    "cena": "1.380 €",
-    "staraCena": "1.980 €",
-    "usteda": "Ušteda 600 €",
+    "cena": "1.380 €",
+    "staraCena": "1.980 €",
+    "usteda": "Ušteda 600 €",
     "rate": "Mogućnost plaćanja na rate*",
     "ukljuceno": [
       "Besplatna konsultacija sa lekarom",
@@ -162,7 +162,7 @@
       "Sertifikat o sačuvanom uzorku"
     ],
     "dugme": "Razgovarajte sa našim timom",
-    "fusnota": "* Uslovi ponude i plaćanja na rate: [potvrditi]. Set za prikupljanje (120 €) i državna taksa za iznošenje uzorka: [potvrditi da li su uključeni u ponudu]."
+    "fusnota": "* Uslovi ponude i plaćanja na rate: [potvrditi]. Set za prikupljanje (120 €) i državna taksa za iznošenje uzorka: [potvrditi da li su uključeni u ponudu]."
   },
   "citajte": {
     "naslov": "Pročitajte više",

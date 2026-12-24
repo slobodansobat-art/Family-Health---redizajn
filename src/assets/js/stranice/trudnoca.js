@@ -238,8 +238,8 @@
     if (odst) return { m: "Symphony", a: "Plus", r: "odstupanje" };
     if (pr === "sirok") return { m: "Symphony", a: "Plus", r: "najsiri" };
     if (st35 && pr === "brzina") return { m: "Symphony", a: "Plus", r: "posle35Brzina" };
-    if (st35) return { m: "Plus", a: "Symphony", r: "posle35" };
-    if (pr === "cena") return { m: "Kvartet", a: "Symphony", r: "cena" };
+    if (st35) return { m: "Plus", a: "Trio", r: "posle35" };
+    if (pr === "cena") return { m: "Kvartet", a: "Trio", r: "cena" };
     return { m: "Plus", a: "Symphony", r: "ostalo" };
   }
 
@@ -364,6 +364,13 @@
       // Paket označen u tabeli: ručni izbor, a ako ga nema, preporuka vodiča
       var ef = stanje.paket != null ? stanje.paket : (rec ? rec.m : null);
       dugmadPaketa.forEach(function (d) { d.setAttribute("aria-pressed", Number(d.getAttribute("data-paket")) === ef ? "true" : "false"); });
+      // Izabrani test stiže i u kontakt formu
+      var izbor = document.querySelector("[data-izabrani-test]");
+      if (izbor) {
+        var pk = ef != null && ef > -1 ? t.paketi[ef] : null;
+        var ime = !pk ? "" : pk.porodica === pk.naziv ? pk.naziv : pk.porodica + " " + pk.naziv;
+        izbor.hidden = !ime; izbor.querySelector("strong").textContent = ime; izbor.querySelector("input").value = ime;
+      }
       celije.forEach(function (c) { c.classList.toggle("je-izabrana", Number(c.getAttribute("data-kolona")) === ef); });
       oznakePaketa.forEach(function (o) {
         var i = Number(o.closest("[data-paket]").getAttribute("data-paket"));

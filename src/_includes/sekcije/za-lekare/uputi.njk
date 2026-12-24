@@ -16,7 +16,7 @@
       <a href="tel:{{ k.lekariLink }}" class="lekari-uputi__telefon">{{ k.lekari }}</a>
     </div>
 
-    {% call forma("za-lekare-uputi", "forma forma--bela lekari-uputi__forma") %}
+    {% call forma("za-lekare-uputi", "forma forma--bela lekari-uputi__forma", akcija="/za-lekare/hvala/") %}
       {{ polje("zl-dr", "lekar", f.imeLekara, autocomplete="name", obavezno=true) }}
       {{ polje("zl-ust", "ustanova", f.ustanova, autocomplete="organization") }}
       {{ polje("zl-tel", "telefon", f.telefon, tip="tel", autocomplete="tel", obavezno=true) }}

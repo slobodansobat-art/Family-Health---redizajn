@@ -19,6 +19,8 @@
       </div>
     </div>
     {% call forma("trudnoca-kontakt", "forma forma--bela trudnoca-kontakt__forma") %}
+      {#- Test izabran u vodiču ili tabeli (popunjava trudnoca.js) #}
+      <p class="polje--ceo-red trudnoca-kontakt__izbor" data-izabrani-test hidden>{{ f.izabrano }} <strong></strong><input type="hidden" name="test" value=""></p>
       {{ polje("tk-ime", "ime", f.ime, autocomplete="name", obavezno=true) }}
       {{ polje("tk-tel", "telefon", f.telefon, tip="tel", autocomplete="tel", obavezno=true) }}
       {{ polje("tk-email", "email", f.email, tip="email", autocomplete="email", obavezno=true, klasa="polje--ceo-red") }}

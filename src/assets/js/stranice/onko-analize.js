@@ -4,7 +4,8 @@
    Sve kartice su već u HTML-u. Ovde se samo sakrivaju one koje ne odgovaraju:
      - cilju      (dugmad data-cilj; kartica ima data-ciljevi="ter pra")
      - uzorku     (dugmad data-uzorak; kartica ima data-tkivo / data-krv)
-     - pretrazi   (naziv + opis, bez obzira na velika slova i kvačice)
+     - pretrazi   (naziv + opis + "pojmovi" iz JSON-a, bez obzira na velika
+                   slova, kvačice i padeže)
    Adresa #cilj-ter (bez, pra, nas, imu, tum) unapred bira cilj.
    Adresa #<slug> (npr. #mrd-pracenje) skroluje do te analize.
    Na vrhu fajla: animirani DNK lanac u heroju (canvas).
@@ -258,15 +259,25 @@
   kartice.forEach(function (k) {
     var naziv = k.querySelector(".analize-kartica__naziv");
     var opis = k.querySelector(".analize-kartica__opis");
-    k._tekst = normalizuj((naziv ? naziv.textContent : "") + " " + (opis ? opis.textContent : ""));
+    k._tekst = normalizuj((naziv ? naziv.textContent : "") + " " + (opis ? opis.textContent : "") + " " + (k.getAttribute("data-pojmovi") || ""));
     k._ciljevi = (k.getAttribute("data-ciljevi") || "").split(" ");
   });
+
+  // Svaka reč upita mora da se nađe u kartici. Duže reči se porede bez
+  // nastavka, pa "rak dojke" nalazi i "dojka", a "terapije" i "terapija".
+  function sadrziUpit(tekst, upit) {
+    var reci = tekst.split(/[^a-z0-9]+/);
+    return upit.split(/\s+/).every(function (r) {
+      var osnova = r.length > 4 ? r.slice(0, r.length - 1) : r;
+      return reci.some(function (t) { return t.indexOf(osnova) === 0; });
+    });
+  }
 
   function odgovara(k) {
     if (stanje.cilj !== "sve" && k._ciljevi.indexOf(stanje.cilj) === -1) return false;
     if (stanje.uzorak === "tkivo" && k.getAttribute("data-tkivo") !== "da") return false;
     if (stanje.uzorak === "krv" && k.getAttribute("data-krv") !== "da") return false;
-    if (stanje.upit && k._tekst.indexOf(stanje.upit) === -1) return false;
+    if (stanje.upit && !sadrziUpit(k._tekst, stanje.upit)) return false;
     return true;
   }
 

@@ -1,22 +1,40 @@
 /* ==========================================================================
    STRANICA: BLOG  (/blog/ i članci /blog/<slug>/)
    Sekcije: src/_includes/sekcije/blog/  ·  šablon članka: sekcije/blog/clanak-sablon.njk
-   Klase: blog-* (lista), clanak-* (članak), blog-baner (mesta za reklame)
+   Klase: blog-* (lista), clanak-* (članak), blog-baner (baneri)
    ========================================================================== */
 
-/* --- Mesto za baner (zajedničko za listu i članak) ------------------------ */
+/* --- Baner (zajednički za listu i članak): cela kartica je link ----------- */
 .blog-baner {
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
-  width: 100%; padding: 12px; text-align: center; color: var(--ljubicasta-650);
-  border: 2px dashed var(--ljubicasta-400); border-radius: var(--zaobljenje-malo);
-  background: repeating-linear-gradient(135deg, var(--ljubicasta-25) 0 14px, var(--ljubicasta-50) 14px 28px);
+  --bb-pozadina: var(--ljubicasta-50); --bb-naslov: var(--ljubicasta-800); --bb-dugme: var(--ljubicasta-600);
+  display: flex; overflow: hidden; background: var(--bb-pozadina); color: var(--tekst); text-decoration: none;
 }
-.blog-baner__oznaka { font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--tekst-blag); }
-.blog-baner__naslov { font-weight: 600; }
-.blog-baner__opis { font-size: 13px; }
-.blog-baner--siroki { height: 200px; }
-.blog-baner--uspravni { height: 360px; margin-top: 24px; }
-.blog-baner--srednji { height: 110px; max-width: 760px; margin-inline: auto; }
+.blog-baner--kajsija { --bb-pozadina: #FFF4EC; --bb-naslov: #1F2747; --bb-dugme: #33447A; }
+.blog-baner--mint { --bb-pozadina: #EEF7F5; --bb-naslov: #17463F; --bb-dugme: #1F7A6E; }
+.blog-baner__slika { flex: none; object-fit: cover; }
+.blog-baner__slika--logo { object-fit: contain; border-radius: 50%; background: var(--bela); }
+.blog-baner__telo { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.blog-baner__naslov { font-family: var(--font-naslov); font-weight: 400; line-height: 1.12; color: var(--bb-naslov); }
+.blog-baner__opis { font-size: 15px; line-height: 1.45; color: var(--tekst-blag); }
+.blog-baner__dugme {
+  flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px;
+  background: var(--bb-dugme); color: var(--bela); font-size: 15px; font-weight: 600; white-space: nowrap; transition: filter .2s ease;
+}
+.blog-baner:hover .blog-baner__dugme { filter: brightness(.88); }
+.blog-baner--siroki { align-items: center; gap: 32px; min-height: 180px; padding: 24px 40px; border-radius: 28px; }
+.blog-baner--siroki .blog-baner__slika { width: 132px; height: 132px; }
+.blog-baner--siroki .blog-baner__naslov { font-size: 34px; }
+.blog-baner--siroki .blog-baner__opis { font-size: 16px; }
+.blog-baner--red { align-items: center; min-height: 150px; padding-right: 26px; border-radius: 28px; max-width: 760px; margin-inline: auto; }
+.blog-baner--red .blog-baner__slika { align-self: stretch; width: 210px; height: auto; object-position: 50% 35%; }
+.blog-baner--red .blog-baner__telo { padding: 20px 12px 20px 26px; }
+.blog-baner--red .blog-baner__naslov { font-size: 27px; }
+.blog-baner--uspravni { flex-direction: column; margin-top: 24px; border-radius: 24px; }
+.blog-baner--uspravni .blog-baner__slika { width: 100%; height: 150px; }
+.blog-baner--uspravni .blog-baner__telo { padding: 18px 18px 12px; }
+.blog-baner--uspravni .blog-baner__naslov { font-size: 23px; }
+.blog-baner--uspravni .blog-baner__opis { font-size: 14px; }
+.blog-baner--uspravni .blog-baner__dugme { align-self: flex-start; margin: 0 18px 20px; }
 
 /* --- Istaknut članak ------------------------------------------------------ */
 .blog-istaknuto { padding-block: 56px 40px; }
@@ -184,8 +202,16 @@ a.blog-stavka__unutra:hover .blog-stavka__naslov { color: var(--ljubicasta-600);
   .blog-istaknuto__opis { font-size: 15px; }
 
   .blog-baner-omotac { padding-block: 14px 6px; }
-  .blog-baner--siroki { width: 320px; max-width: 100%; height: 100px; margin-inline: auto; gap: 2px; border-radius: 16px; }
-  .blog-baner--srednji { width: 300px; max-width: 100%; height: 250px; border-radius: 16px; }
+  .blog-baner--siroki { display: grid; grid-template-columns: 76px 1fr; gap: 12px 14px; align-items: start; min-height: 0; padding: 18px; border-radius: 24px; }
+  .blog-baner--siroki .blog-baner__slika { width: 76px; height: 76px; }
+  .blog-baner--siroki .blog-baner__naslov { font-size: 23px; }
+  .blog-baner--siroki .blog-baner__opis { font-size: 14px; }
+  .blog-baner--siroki .blog-baner__dugme { grid-column: 2; justify-self: start; }
+  .blog-baner--red { flex-direction: column; align-items: stretch; min-height: 0; padding-right: 0; border-radius: 24px; }
+  .blog-baner--red .blog-baner__slika { width: 100%; height: 150px; }
+  .blog-baner--red .blog-baner__telo { padding: 18px 18px 12px; }
+  .blog-baner--red .blog-baner__naslov { font-size: 25px; }
+  .blog-baner--red .blog-baner__dugme { align-self: flex-start; margin: 0 18px 18px; }
 
   .blog-lista { padding-block: 24px 36px; }
   .blog-lista__vrh { display: block; margin-bottom: 0; }

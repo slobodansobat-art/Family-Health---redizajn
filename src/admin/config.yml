@@ -835,23 +835,36 @@ collections:
             widget: object
             collapsed: true
             fields:
-              - name: oznaka
-                label: Oznaka
-                required: false
-                widget: string
               - name: naslov
                 label: Naslov
                 required: false
                 widget: string
-              - name: opis
-                label: Opis
+              - name: tekst
+                label: Tekst
                 required: false
                 widget: string
-              - name: opisMobilni
-                label: Opis (telefon)
+              - name: dugme
+                label: Dugme
                 required: false
                 widget: string
-                hint: Kraći tekst koji se prikazuje na telefonu.
+              - name: link
+                label: Link
+                required: false
+                widget: string
+              - name: slika
+                label: Slika
+                required: false
+                widget: image
+                choose_url: false
+                hint: Fotografija (JPG, PNG ili WebP). Dok je prazno, prikazuje se obojeno polje sa opisom.
+              - name: slikaOpis
+                label: Opis slike (za slepe i Google)
+                required: false
+                widget: string
+              - name: boja
+                label: Boja
+                required: false
+                widget: string
           - name: lista
             label: Lista
             required: false
@@ -923,16 +936,34 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
-                  - name: oznaka
-                    label: Oznaka
-                    required: false
-                    widget: string
                   - name: naslov
                     label: Naslov
                     required: false
                     widget: string
-                  - name: opis
-                    label: Opis
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: dugme
+                    label: Dugme
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+                  - name: slika
+                    label: Slika
+                    required: false
+                    widget: image
+                    choose_url: false
+                    hint: Fotografija (JPG, PNG ili WebP). Dok je prazno, prikazuje se obojeno polje sa opisom.
+                  - name: slikaOpis
+                    label: Opis slike (za slepe i Google)
+                    required: false
+                    widget: string
+                  - name: boja
+                    label: Boja
                     required: false
                     widget: string
               - name: banerIspodTeksta
@@ -941,23 +972,36 @@ collections:
                 widget: object
                 collapsed: true
                 fields:
-                  - name: oznaka
-                    label: Oznaka
-                    required: false
-                    widget: string
                   - name: naslov
                     label: Naslov
                     required: false
                     widget: string
-                  - name: opis
-                    label: Opis
+                  - name: tekst
+                    label: Tekst
                     required: false
                     widget: string
-                  - name: opisMobilni
-                    label: Opis (telefon)
+                  - name: dugme
+                    label: Dugme
                     required: false
                     widget: string
-                    hint: Kraći tekst koji se prikazuje na telefonu.
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+                  - name: slika
+                    label: Slika
+                    required: false
+                    widget: image
+                    choose_url: false
+                    hint: Fotografija (JPG, PNG ili WebP). Dok je prazno, prikazuje se obojeno polje sa opisom.
+                  - name: slikaOpis
+                    label: Opis slike (za slepe i Google)
+                    required: false
+                    widget: string
+                  - name: boja
+                    label: Boja
+                    required: false
+                    widget: string
           - name: kalkulator
             label: Kalkulator
             required: false
@@ -1034,7 +1078,7 @@ collections:
                     required: false
                     widget: string
       - name: cancer-neo
-        label: Cancer Neo (personalizovana vakcina)
+        label: Cancer Neo (personalizovana peptidna terapija)
         file: src/sadrzaj/stranice/cancer-neo.json
         fields:
           - name: _naziv
@@ -2185,7 +2229,7 @@ collections:
                 required: false
                 widget: string
       - name: genetika
-        label: Ostale genetske analize
+        label: Ostala genetika
         file: src/sadrzaj/stranice/genetika.json
         fields:
           - name: _naziv
@@ -3179,6 +3223,214 @@ collections:
                     label: Link
                     required: false
                     widget: string
+      - name: hvala-lekari
+        label: Hvala (posle uputa lekara)
+        file: src/sadrzaj/stranice/hvala-lekari.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            required: false
+            widget: hidden
+          - name: seo
+            label: SEO (pretraživači)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: opis
+                label: Opis
+                required: false
+                widget: string
+          - name: potvrda
+            label: Potvrda
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekstMd
+                label: Tekst
+                required: false
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                  - bulleted-list
+                  - numbered-list
+                editor_components: []
+                modes:
+                  - rich_text
+              - name: tekstMdMobilni
+                label: Tekst (telefon)
+                required: false
+                widget: text
+                hint: Kraći tekst koji se prikazuje na telefonu.
+              - name: dugmeGlavno
+                label: Dugme glavno
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+              - name: dugmeSporedno
+                label: Dugme sporedno
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+              - name: sledi
+                label: Sledi
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: koraci
+                    label: Koraci
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    collapsed: true
+                    summary: "{{fields.naslov}}"
+                    fields:
+                      - name: naslov
+                        label: Naslov
+                        required: false
+                        widget: string
+                      - name: tekst
+                        label: Tekst
+                        required: false
+                        widget: string
+      - name: hvala-maticne
+        label: Hvala (posle rezervacije matičnih ćelija)
+        file: src/sadrzaj/stranice/hvala-maticne.json
+        fields:
+          - name: _naziv
+            label: Naziv
+            required: false
+            widget: hidden
+          - name: seo
+            label: SEO (pretraživači)
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: opis
+                label: Opis
+                required: false
+                widget: string
+          - name: potvrda
+            label: Potvrda
+            required: false
+            widget: object
+            collapsed: true
+            fields:
+              - name: naslov
+                label: Naslov
+                required: false
+                widget: string
+              - name: tekstMd
+                label: Tekst
+                required: false
+                widget: markdown
+                buttons:
+                  - bold
+                  - italic
+                  - link
+                  - bulleted-list
+                  - numbered-list
+                editor_components: []
+                modes:
+                  - rich_text
+              - name: tekstMdMobilni
+                label: Tekst (telefon)
+                required: false
+                widget: string
+                hint: Kraći tekst koji se prikazuje na telefonu.
+              - name: dugmeGlavno
+                label: Dugme glavno
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+              - name: dugmeSporedno
+                label: Dugme sporedno
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: tekst
+                    label: Tekst
+                    required: false
+                    widget: string
+                  - name: link
+                    label: Link
+                    required: false
+                    widget: string
+              - name: sledi
+                label: Sledi
+                required: false
+                widget: object
+                collapsed: true
+                fields:
+                  - name: naslov
+                    label: Naslov
+                    required: false
+                    widget: string
+                  - name: koraci
+                    label: Koraci
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    collapsed: true
+                    summary: "{{fields.naslov}}"
+                    fields:
+                      - name: naslov
+                        label: Naslov
+                        required: false
+                        widget: string
+                      - name: tekst
+                        label: Tekst
+                        required: false
+                        widget: string
       - name: hvala-skola
         label: Hvala (posle prijave za školu Zdravo mama)
         file: src/sadrzaj/stranice/hvala-skola.json
@@ -3523,11 +3775,10 @@ collections:
                 label: Tema Oznaka
                 required: false
                 widget: string
-              - name: izabranaTema
-                label: Izabrana tema
+              - name: savetPocetni
+                label: Savet pocetni
                 required: false
-                widget: number
-                value_type: int
+                widget: string
               - name: teme
                 label: Teme
                 required: false
@@ -3874,6 +4125,10 @@ collections:
                     label: Tekst
                     required: false
                     widget: text
+                  - name: bezNapomene
+                    label: Bez napomene
+                    required: false
+                    widget: boolean
               - name: napomena
                 label: Napomena
                 required: false
@@ -7104,6 +7359,10 @@ collections:
                     label: Email
                     required: false
                     widget: string
+                  - name: izabrano
+                    label: Izabrano
+                    required: false
+                    widget: string
                   - name: tema
                     label: Tema
                     required: false
@@ -8154,6 +8413,10 @@ collections:
         required: false
         widget: string
         hint: Deo adrese stranice, npr. cancer-precision. Samo mala slova, brojevi i crtice.
+      - name: pojmovi
+        label: Pojmovi
+        required: false
+        widget: text
       - name: redosled
         label: Redosled
         required: false

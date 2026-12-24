@@ -27,8 +27,7 @@
 
   function primeni(animacija) {
     var izabrana = radio.filter(function (r) { return r.checked; })[0];
-    if (!izabrana) return;
-    var polje = izabrana.getAttribute("data-tema-polje");
+    var polje = izabrana ? izabrana.getAttribute("data-tema-polje") : "";
 
     saveti.forEach(function (s) {
       var vidljiv = s.getAttribute("data-savet") === polje;
@@ -47,5 +46,12 @@
   radio.forEach(function (r) {
     r.addEventListener("change", function () { primeni(true); });
   });
+  // Tema prema stranici sa koje je posetilac došao (samo sa ovog sajta)
+  if (!radio.some(function (r) { return r.checked; })) {
+    var odakle = "";
+    try { var u = new URL(document.referrer); if (u.host === location.host) odakle = u.pathname; } catch (e) { /* bez prethodne stranice */ }
+    var tema = /^\/(onkogenetika|za-lekare)/.test(odakle) ? "onko" : /^\/trudnoca-i-beba/.test(odakle) ? "nedelja" : /^\/(maticne-celije|cuvanje)/.test(odakle) ? "termin" : "";
+    radio.forEach(function (r) { if (tema && r.getAttribute("data-tema-polje") === tema) r.checked = true; });
+  }
   primeni(false);
 })();

@@ -1,6 +1,7 @@
 {
   "naziv": "MRD praćenje",
   "slug": "mrd-pracenje",
+  "pojmovi": "povratak recidiv kontrola posle operacije",
   "redosled": 50,
   "premium": false,
   "opis": "Otkriva povratak bolesti pre standardnih metoda: prati tumorsku DNK u krvi, tokom i posle lečenja.",

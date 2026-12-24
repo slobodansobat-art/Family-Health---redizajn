@@ -78,6 +78,7 @@
     var poruka = alat.querySelector("[data-mc-rok-poruka]");
     var porukaNaslov = poruka.querySelector(".mc-rok__poruka-naslov");
     var porukaTekst = poruka.querySelector(".mc-rok__poruka-tekst");
+    var napomena = alat.querySelector(".mc-rok__napomena");
     var nedelja = Number(klizac.value);
     var prethodna = null;
 
@@ -99,6 +100,8 @@
       var p = porukaZa(nedelja);
       porukaNaslov.textContent = p.naslov;
       porukaTekst.textContent = popuni(p.tekst, { preostalo: preostalo, nedelja: FH.nedelja(preostalo) });
+      // Posle 38. nedelje napomena o roku više ne važi
+      if (napomena) napomena.hidden = !!p.bezNapomene;
       if (prethodna && p !== prethodna) animiraj(poruka);
       prethodna = p;
     }

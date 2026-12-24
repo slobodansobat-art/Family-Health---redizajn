@@ -1,0 +1,37 @@
+{
+  "_naziv": "Hvala (posle rezervacije matičnih ćelija)",
+  "seo": {
+    "naslov": "Hvala, primili smo vašu rezervaciju | Family Health",
+    "opis": "Zovemo vas istog radnog dana, da dogovorimo besplatan razgovor i set."
+  },
+  "potvrda": {
+    "naslov": "Hvala, primili smo vašu rezervaciju.",
+    "tekstMd": "Zovemo vas istog radnog dana, da dogovorimo besplatan razgovor i set. Pripremite očekivani termin porođaja i ime porodilišta.",
+    "tekstMdMobilni": "Zovemo vas istog radnog dana. Pripremite očekivani termin porođaja i ime porodilišta.",
+    "dugmeGlavno": {
+      "tekst": "Nazad na početnu",
+      "link": "/"
+    },
+    "dugmeSporedno": {
+      "tekst": "Besplatna škola Zdravo mama",
+      "link": "/skola-za-trudnice/"
+    },
+    "sledi": {
+      "naslov": "Šta sledi",
+      "koraci": [
+        {
+          "naslov": "Zovemo vas",
+          "tekst": "Dogovaramo termin besplatne konsultacije."
+        },
+        {
+          "naslov": "Razgovor sa lekarom",
+          "tekst": "Objašnjava prikupljanje, obradu i čuvanje i odgovara na sva pitanja."
+        },
+        {
+          "naslov": "Set pre porođaja",
+          "tekst": "Ako se odlučite, set stiže kod vas najkasnije do 38. nedelje."
+        }
+      ]
+    }
+  }
+}

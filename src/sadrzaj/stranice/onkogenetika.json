@@ -82,9 +82,9 @@
         }
       },
       {
-        "pitanje": "Postoji li personalizovana vakcina?",
+        "pitanje": "Postoji li personalizovana peptidna terapija?",
         "analiza": "Cancer Neo",
-        "opis": "Analizom egzoma tumora biramo peptide za vakcinu koja pomaže imunom sistemu da prepozna tumor.",
+        "opis": "Analizom egzoma tumora biramo peptide za terapiju koja pomaže imunom sistemu da prepozna tumor.",
         "uzorak": "Uzorak tumora i krv",
         "rezultat": "Analiza 4 do 6 nedelja",
         "dugme": {

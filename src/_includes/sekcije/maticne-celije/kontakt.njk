@@ -19,7 +19,7 @@
         <a href="tel:{{ k.mobilniLink }}">{{ k.mobilni }}</a>
       </p>
     </div>
-    {%- call forma("maticne-celije-konsultacije", "forma forma--bela mc-kontakt__forma") %}
+    {%- call forma("maticne-celije-konsultacije", "forma forma--bela mc-kontakt__forma", akcija="/maticne-celije/hvala/") %}
       {{ polje("mc-ime", "ime", d.forma.ime, autocomplete="name", obavezno=true) }}
       {{ polje("mc-tel", "telefon", d.forma.telefon, tip="tel", autocomplete="tel", obavezno=true) }}
       {{ polje("mc-email", "email", d.forma.email, tip="email", autocomplete="email", obavezno=true, klasa="polje--ceo-red") }}

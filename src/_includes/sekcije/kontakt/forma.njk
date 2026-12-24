@@ -4,10 +4,12 @@
       - tema je deo forme: radio dugmad (name="tema") izgledaju kao čipovi
       - tema može da ima svoje dodatno polje (data-za-temu; onkogenetika nema);
         polja drugih tema se sakrivaju i isključuju (disabled), pa se ne šalju
+      - nijedna tema nije unapred izabrana; kad posetilac dođe sa stranice o
+        onkogenetici, testovima ili matičnim ćelijama, bira se ta tema (kontakt.js)
       - bez JavaScript-a sva dodatna polja su vidljiva -#}
 {%- from "makroi/komponente.njk" import forma, polje, tekstPolje, saglasnost, posalji with context -%}
 {%- set d = stranice.kontakt.forma -%}
-{%- set izabrana = d.izabranaTema or 0 -%}
+{%- set izabrana = -1 -%}
 <section id="forma" class="kontakt-upit" aria-labelledby="kontakt-forma-naslov">
   <div class="kontejner">
     {% call forma("kontakt-upit", "kontakt-upit__okvir") %}
@@ -28,6 +30,7 @@
 
         {#- Kratko uputstvo za izabranu temu (JS menja koji se vidi) #}
         <div class="kontakt-upit__saveti" aria-live="polite">
+          <p class="kontakt-upit__savet" data-savet="">{{ d.savetPocetni }}</p>
           {%- for t in d.teme %}
           <p class="kontakt-upit__savet" data-savet="{{ t._polje }}"{% if loop.index0 != izabrana %} hidden{% endif %}>{{ t.savet }}</p>
           {%- endfor %}

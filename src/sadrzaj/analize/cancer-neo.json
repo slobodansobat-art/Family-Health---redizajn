@@ -1,9 +1,10 @@
 {
   "naziv": "Cancer Neo",
   "slug": "cancer-neo",
+  "pojmovi": "peptidi neoantigeni imuni sistem premium",
   "redosled": 70,
   "premium": true,
-  "opis": "Premium usluga: analiza egzoma tumora i izbor peptida za personalizovanu vakcinu.",
+  "opis": "Premium usluga: analiza egzoma tumora i izbor peptida za personalizovanu peptidnu terapiju.",
   "ciljevi": [
     "imu"
   ],

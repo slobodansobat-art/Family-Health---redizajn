@@ -1,6 +1,7 @@
 {
   "naziv": "Nasledni tumori, genetski panel",
   "slug": "nasledni-tumori",
+  "pojmovi": "brca nasledni porodica rak dojka jajnik",
   "redosled": 60,
   "premium": false,
   "opis": "Proverava da li postoji nasledna sklonost ka tumorima, važno i za ostale članove porodice.",

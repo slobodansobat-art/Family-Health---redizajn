@@ -27,7 +27,7 @@
         { "naziv": "Cancer Precision", "opis": "Izbor ciljane terapije, tkivo i krv", "meta": "4–6 nedelja", "link": "/onkogenetika/analize/cancer-precision/", "boja": "ljubicasta" },
         { "naziv": "Tečna biopsija", "opis": "Genetski profil tumora iz krvi", "meta": "iz krvi", "link": "/onkogenetika/analize/cancer-detect/", "boja": "crvena" },
         { "naziv": "MRD praćenje", "opis": "Rano otkrivanje povratka bolesti", "meta": "kontrola na 3–6 meseci", "link": "/onkogenetika/analize/mrd-pracenje/", "boja": "lavanda" },
-        { "naziv": "Cancer Neo", "opis": "Personalizovana vakcina protiv tumora", "meta": "4–6 nedelja", "link": "/onkogenetika/cancer-neo/", "boja": "premium", "oznaka": "Premium" }
+        { "naziv": "Cancer Neo", "opis": "Personalizovana peptidna terapija", "meta": "4–6 nedelja", "link": "/onkogenetika/cancer-neo/", "boja": "premium", "oznaka": "Premium" }
       ],
       "dno": [
         { "tekst": "Sve analize →", "link": "/onkogenetika/analize/", "istaknuto": true },
@@ -70,7 +70,7 @@
           { "naziv": "Pregled", "opis": "Sa kojim pitanjem dolazite", "link": "/onkogenetika/" },
           { "naziv": "Sve analize", "opis": "Katalog sa filterima", "link": "/onkogenetika/analize/" },
           { "naziv": "Cancer Precision", "opis": "Izbor ciljane terapije", "link": "/onkogenetika/analize/cancer-precision/" },
-          { "naziv": "Cancer Neo", "opis": "Personalizovana vakcina", "link": "/onkogenetika/cancer-neo/", "oznaka": "Premium" },
+          { "naziv": "Cancer Neo", "opis": "Personalizovana peptidna terapija", "link": "/onkogenetika/cancer-neo/", "oznaka": "Premium" },
           { "naziv": "Za lekare", "opis": "Uputite pacijenta", "link": "/za-lekare/" }
         ]
       },
@@ -120,7 +120,7 @@
         "link": "",
         "stavke": [
           { "tekst": "O nama i tim", "link": "/o-nama/" },
-          { "tekst": "Ostale genetske analize", "link": "/genetika/" },
+          { "tekst": "Ostala genetika", "link": "/genetika/" },
           { "tekst": "Blog", "link": "/blog/" },
           { "tekst": "Kontakt", "link": "/kontakt/" },
           { "tekst": "Politika privatnosti", "link": "/politika-privatnosti/" }

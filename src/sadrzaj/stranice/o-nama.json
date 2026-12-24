@@ -12,11 +12,11 @@
       "ime": "dr Aleksandar Antović",
       "opis": "Osnivač, specijalista interne medicine. Gostovao na RTS-u, N1, TV Prvoj, Euronews Srbija, RTV-u i Tanjugu.",
       "slika": "",
-      "slikaOpis": "Fotografija dr Antovića"
+      "slikaOpis": "[fotografija dr Antovića]"
     }
   },
   "put": {
-    "naslov": "Uzorak se vadi u Beogradu. Analizira se tamo gde je najbolje.",
+    "naslov": "Krv vadimo kod vas kući ili u ordinaciji. Analizira se tamo gde je najbolje.",
     "tekst": "Ne pravimo kompromis oko laboratorije. Biramo partnere po kvalitetu, a logistiku, dozvole i transport preuzimamo mi.",
     "mapaOpis": "Uzorci putuju iz Beograda u Tibingen, Nemačka, i u Veliku Britaniju",
     "polaziste": "Beograd",
@@ -44,7 +44,7 @@
         "detalji": "[datum i link ka snimku: dodati]",
         "link": "",
         "slika": "",
-        "slikaOpis": "Kadar iz emisije"
+        "slikaOpis": "[kadar iz emisije]"
       },
       {
         "kanal": "N1",
@@ -52,7 +52,7 @@
         "detalji": "[datum i link ka snimku: dodati]",
         "link": "",
         "slika": "",
-        "slikaOpis": "Kadar iz emisije"
+        "slikaOpis": "[kadar iz emisije]"
       },
       {
         "kanal": "TV Prva",
@@ -60,7 +60,7 @@
         "detalji": "[datum i link ka snimku: dodati]",
         "link": "",
         "slika": "",
-        "slikaOpis": "Kadar iz emisije"
+        "slikaOpis": "[kadar iz emisije]"
       },
       {
         "kanal": "Euronews Srbija",
@@ -68,7 +68,7 @@
         "detalji": "[datum i link ka snimku: dodati]",
         "link": "",
         "slika": "",
-        "slikaOpis": "Kadar iz emisije"
+        "slikaOpis": "[kadar iz emisije]"
       },
       {
         "kanal": "RTV",
@@ -76,7 +76,7 @@
         "detalji": "[datum i link ka snimku: dodati]",
         "link": "",
         "slika": "",
-        "slikaOpis": "Kadar iz emisije"
+        "slikaOpis": "[kadar iz emisije]"
       },
       {
         "kanal": "Tanjug",
@@ -84,7 +84,7 @@
         "detalji": "[datum i link ka snimku: dodati]",
         "link": "",
         "slika": "",
-        "slikaOpis": "Kadar iz emisije"
+        "slikaOpis": "[kadar iz emisije]"
       }
     ]
   },

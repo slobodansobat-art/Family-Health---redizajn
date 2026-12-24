@@ -1,0 +1,37 @@
+{
+  "_naziv": "Hvala (posle uputa lekara)",
+  "seo": {
+    "naslov": "Hvala, primili smo vaš uput | Family Health",
+    "opis": "Zovemo pacijenta istog radnog dana."
+  },
+  "potvrda": {
+    "naslov": "Hvala, primili smo vaš uput.",
+    "tekstMd": "Zovemo pacijenta istog radnog dana. Vi ne morate ništa da radite. Direktna linija za lekare: [062 554 860](tel:+38162554860).",
+    "tekstMdMobilni": "Zovemo pacijenta istog radnog dana. Direktna linija za lekare: [062 554 860](tel:+38162554860).",
+    "dugmeGlavno": {
+      "tekst": "Nazad na stranicu za lekare",
+      "link": "/za-lekare/"
+    },
+    "dugmeSporedno": {
+      "tekst": "Sve analize",
+      "link": "/onkogenetika/analize/"
+    },
+    "sledi": {
+      "naslov": "Šta sledi",
+      "koraci": [
+        {
+          "naslov": "Zovemo pacijenta",
+          "tekst": "Objašnjavamo analizu, cenu i proceduru."
+        },
+        {
+          "naslov": "Uzorak i slanje",
+          "tekst": "Dogovaramo uzorak i organizujemo transport do laboratorije."
+        },
+        {
+          "naslov": "Izveštaj stiže vama",
+          "tekst": "Šaljemo ga vama i pacijentu, a po potrebi ga zajedno tumačimo."
+        }
+      ]
+    }
+  }
+}

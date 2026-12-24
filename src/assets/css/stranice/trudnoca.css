@@ -639,3 +639,7 @@ html:not(.js) .trudnoca-vodic { display: none; }
   .trudnoca-izbor__cene { margin-top: 0; }
   .trudnoca-izbor__dugmad { margin: 0 0 0 auto; }
 }
+
+/* Test izabran u vodiču, iznad polja kontakt forme */
+.trudnoca-kontakt__izbor { margin: 0; padding-bottom: 14px; border-bottom: 1px solid var(--linija, #E6E0EE); font-size: 15px; }
+.trudnoca-kontakt__izbor[hidden] { display: none; }

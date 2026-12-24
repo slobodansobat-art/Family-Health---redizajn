@@ -1,8 +1,8 @@
 {
-  "_naziv": "Cancer Neo (personalizovana vakcina)",
+  "_naziv": "Cancer Neo (personalizovana peptidna terapija)",
   "seo": {
-    "naslov": "Cancer Neo – vakcina protiv tumora po meri | Family Health",
-    "opis": "Personalizovana vakcina protiv tumora: sekvenciranje egzoma tumora i zdravog tkiva i izbor neoantigena za peptidnu vakcinu, uz terapiju vašeg onkologa."
+    "naslov": "Cancer Neo – personalizovana peptidna terapija | Family Health",
+    "opis": "Personalizovana peptidna terapija: sekvenciranje egzoma tumora i zdravog tkiva i izbor neoantigena za izradu peptida, uz lečenje koje vodi vaš onkolog."
   },
   "hero": {
     "putanja": [
@@ -11,8 +11,8 @@
     ],
     "trenutna": "Cancer Neo",
     "oznaka": "Cancer Neo · Premium",
-    "naslovMd": "Vakcina dizajnirana prema genetskom zapisu *vašeg* tumora.",
-    "tekst": "Sekvenciramo egzom tumora i zdravog tkiva, pronalazimo promene koje postoje samo u ćelijama tumora i prema njima biramo peptide za personalizovanu vakcinu. Ona uči imuni sistem da prepozna baš te ćelije.",
+    "naslovMd": "Terapija dizajnirana prema genetskom zapisu *vašeg* tumora.",
+    "tekst": "Sekvenciramo egzom tumora i zdravog tkiva, pronalazimo promene koje postoje samo u ćelijama tumora i prema njima biramo peptide za personalizovanu peptidnu terapiju. Ona uči imuni sistem da prepozna baš te ćelije.",
     "dugmeGlavno": { "tekst": "Zakažite razgovor sa lekarom", "link": "#kontakt" },
     "dugmeSporedno": { "tekst": "Da li je za mene?", "link": "#za-vas" },
     "cinjenice": [
@@ -22,7 +22,7 @@
       { "oznaka": "Izrada", "vrednost": "U Nemačkoj" }
     ],
     "animacija": {
-      "opis": "Animacija: na površini ćelije tumora označava se šest neoantigena, a za svaki se bira peptid za vakcinu",
+      "opis": "Animacija: na površini ćelije tumora označava se šest neoantigena, a za svaki se bira peptid za terapiju",
       "oznakaPeptidi": "IZABRANI PEPTIDI",
       "oznakaCelija": "ĆELIJA TUMORA",
       "peptidi": ["KLMDVTRAY", "SPLEGHIVF", "RYFNEQWLA", "GLTDKIHAM", "YVSEPLRKA", "FAQNWTRLV"]
@@ -30,17 +30,17 @@
   },
   "zasto": {
     "nadnaslov": "Zašto je drugačija",
-    "naslov": "Nijedna dva tumora nisu ista. Ni dve vakcine.",
+    "naslov": "Nijedna dva tumora nisu ista. Zato se ni terapija ne ponavlja.",
     "uvod": "Standardne terapije su iste za sve pacijente sa istom dijagnozom. Cancer Neo polazi od promena koje postoje samo kod vas.",
     "kartice": [
-      { "naslov": "Samo za jednog pacijenta", "tekst": "Vakcina se dizajnira prema mutacijama pronađenim baš u vašem tumoru. Ne postoji gotova verzija koja se izdaje sa police." },
+      { "naslov": "Samo za jednog pacijenta", "tekst": "Terapija se dizajnira prema mutacijama pronađenim baš u vašem tumoru. Ne postoji gotova verzija koja se izdaje sa police." },
       { "naslov": "Ceo egzom, ne panel", "tekst": "Pregledamo oko 20.000 gena tumora i zdravog tkiva, da bismo pronašli sve promene koje imuni sistem može da prepozna." },
-      { "naslov": "Uz lečenje, ne umesto njega", "tekst": "Vakcina dopunjuje terapiju koju vodi vaš onkolog. Izveštaj i sve sledeće korake dogovaramo zajedno sa njim." }
+      { "naslov": "Uz lečenje, ne umesto njega", "tekst": "Peptidna terapija dopunjuje lečenje koje vodi vaš onkolog. Izveštaj i sve sledeće korake dogovaramo zajedno sa njim." }
     ]
   },
   "kakoDeluje": {
     "nadnaslov": "Kako deluje",
-    "naslov": "Vakcina pokazuje imunom sistemu šta tačno da traži.",
+    "naslov": "Peptidi pokazuju imunom sistemu šta tačno da traži.",
     "uvod": "Ćelije tumora nose promene koje zdrave ćelije nemaju. Kada imuni sistem nauči da ih prepozna, može da napadne tumor, a da poštedi zdravo tkivo.",
     "koraci": [
       {
@@ -51,11 +51,11 @@
         "oznake": ["neoantigeni, samo na tumoru"]
       },
       {
-        "naslov": "Vakcina uči imuni sistem",
-        "tekst": "Peptidi iz vakcine predstavljaju te promene T ćelijama, koje uče da ih prepoznaju.",
-        "ilustracija": "cancer-neo/vakcina-uci",
-        "ilustracijaOpis": "Peptidi iz vakcine pokazuju imunom sistemu metu, a T ćelije uče da je prepoznaju",
-        "oznake": ["peptidi iz vakcine", "T ćelije uče metu"]
+        "naslov": "Terapija uči imuni sistem",
+        "tekst": "Peptidi iz terapije predstavljaju te promene T ćelijama, koje uče da ih prepoznaju.",
+        "ilustracija": "cancer-neo/terapija-uci",
+        "ilustracijaOpis": "Peptidi iz terapije pokazuju imunom sistemu metu, a T ćelije uče da je prepoznaju",
+        "oznake": ["peptidi iz terapije", "T ćelije uče metu"]
       },
       {
         "naslov": "Imuni sistem prepoznaje tumor",
@@ -68,7 +68,7 @@
   },
   "proces": {
     "nadnaslov": "Proces",
-    "naslov": "Od uzorka do vakcine.",
+    "naslov": "Od uzorka do terapije.",
     "uvod": "Ceo put vodi jedan koordinator, koji vam se javlja posle svakog koraka.",
     "koordinator": {
       "ime": "[Ime koordinatora: dodati]",
@@ -81,7 +81,7 @@
       { "naslov": "Uzorak", "oznaka": "Iz patologije i krv", "tekst": "Uzorak tumora preuzimate iz patologije i donosite nama; objasnićemo vam tačno šta da tražite. Krv, kao zdravo tkivo, vadimo u ordinaciji ili kod vas kući." },
       { "naslov": "Sekvenciranje egzoma", "oznaka": "4–6 nedelja", "tekst": "U laboratoriji CeGaT u Nemačkoj sekvencira se egzom tumora i zdravog tkiva i određuje HLA tip, koji pokazuje šta vaš imuni sistem može da prepozna." },
       { "naslov": "Izbor neoantigena", "oznaka": "Bioinformatička analiza", "tekst": "Od svih pronađenih promena biraju se one sa najvećom verovatnoćom imunog odgovora, i za njih se dizajniraju peptidi." },
-      { "naslov": "Izrada i primena vakcine", "oznaka": "U dogovoru sa onkologom", "tekst": "Vakcina se izrađuje u Nemačkoj, prema izveštaju, i primenjuje u dogovoru sa vašim onkologom." }
+      { "naslov": "Izrada i primena terapije", "oznaka": "U dogovoru sa onkologom", "tekst": "Peptidi se izrađuju u Nemačkoj, prema izveštaju, a terapija se primenjuje u dogovoru sa vašim onkologom." }
     ]
   },
   "zaVas": {
@@ -91,7 +91,7 @@
     "pitanja": [
       "Imate dijagnozu solidnog tumora (na primer pluća, debelog creva, dojke, kože)?",
       "Postoji sačuvan uzorak tumora iz biopsije ili operacije?",
-      "Vaš onkolog zna da razmatrate personalizovanu vakcinu?"
+      "Vaš onkolog zna da razmatrate personalizovanu peptidnu terapiju?"
     ],
     "da": "Da",
     "ne": "Ne",
@@ -123,7 +123,7 @@
       "bezTkiva": {
         "tamna": false,
         "oznaka": "Razgovarajmo",
-        "naslov": "Bez tkiva tumora vakcina se ne može dizajnirati.",
+        "naslov": "Bez tkiva tumora terapija se ne može dizajnirati.",
         "tekst": "Ponekad tkivo postoji, a pacijent to ne zna: čuva ga patologija bolnice. Proveravamo to umesto vas, a ako ga nema, razgovaramo o drugim mogućnostima.",
         "dugme": true
       },
@@ -131,7 +131,7 @@
         "tamna": false,
         "oznaka": "Pre sledećeg koraka",
         "naslov": "Važno je da onkolog bude uključen.",
-        "tekst": "Vakcina se primenjuje uz lečenje koje vodi onkolog. Možemo da mu pošaljemo sve informacije, ili da razgovaramo zajedno.",
+        "tekst": "Terapija se primenjuje uz lečenje koje vodi onkolog. Možemo da mu pošaljemo sve informacije, ili da razgovaramo zajedno.",
         "dugme": true
       }
     }
@@ -141,7 +141,7 @@
     "naslov": "Sve na jednom mestu, uz jednu osobu koja vas vodi.",
     "cenaOznaka": "Izrada",
     "cena": "U Nemačkoj",
-    "cenaNapomena": "Analiza i izrada vakcine rade se u Nemačkoj, a ceo tok organizuje vaš lični koordinator.",
+    "cenaNapomena": "Analiza i izrada terapije rade se u Nemačkoj, a ceo tok organizuje vaš lični koordinator.",
     "dugme": { "tekst": "Zakažite razgovor sa lekarom", "link": "#kontakt" },
     "stavke": [
       "Lični koordinator tokom celog procesa",
@@ -158,12 +158,12 @@
     "naslov": "Pre nego što odlučite.",
     "direktnaLinija": "Direktna linija:",
     "pitanja": [
-      { "pitanje": "Da li vakcina zamenjuje hemioterapiju ili imunoterapiju?", "odgovor": "Ne. Personalizovana vakcina dopunjuje lečenje koje vodi vaš onkolog i ne zamenjuje standardnu terapiju." },
+      { "pitanje": "Da li peptidna terapija zamenjuje hemioterapiju ili imunoterapiju?", "odgovor": "Ne. Personalizovana peptidna terapija dopunjuje lečenje koje vodi vaš onkolog i ne zamenjuje standardnu terapiju." },
       { "pitanje": "Za koje tumore je Cancer Neo?", "odgovor": "Za solidne tumore kod kojih postoji dovoljno tumorskog tkiva za analizu. Da li je za vas, procenjuje lekar na prvom razgovoru. [indikacije: potvrditi]" },
       { "pitanje": "Šta ako nemam sačuvano tkivo?", "odgovor": "Tkivo iz biopsije ili operacije obično čuva patologija bolnice. Proveravamo to umesto vas. Ako tkiva nema, lekar predlaže druge mogućnosti." },
-      { "pitanje": "Koliko traje ceo proces?", "odgovor": "Analiza i izbor neoantigena traju 4 do 6 nedelja od prijema uzorka. Rok za izradu vakcine dogovaramo posle izveštaja. [potvrditi]" },
-      { "pitanje": "Kako se vakcina podnosi?", "odgovor": "[formulaciju o bezbednosti i mogućim neželjenim reakcijama potvrditi sa lekarom]" },
-      { "pitanje": "Ko izrađuje vakcinu?", "odgovor": "Vakcina se izrađuje u Nemačkoj, prema izveštaju analize. Primenjuje se u dogovoru sa vašim onkologom, a ceo tok organizuje vaš koordinator." }
+      { "pitanje": "Koliko traje ceo proces?", "odgovor": "Analiza i izbor neoantigena traju 4 do 6 nedelja od prijema uzorka. Rok za izradu terapije dogovaramo posle izveštaja. [potvrditi]" },
+      { "pitanje": "Kako se peptidna terapija podnosi?", "odgovor": "[formulaciju o bezbednosti i mogućim neželjenim reakcijama potvrditi sa lekarom]" },
+      { "pitanje": "Ko izrađuje terapiju?", "odgovor": "Peptidi se izrađuju u Nemačkoj, prema izveštaju analize. Terapija se primenjuje u dogovoru sa vašim onkologom, a ceo tok organizuje vaš koordinator." }
     ]
   },
   "kontakt": {

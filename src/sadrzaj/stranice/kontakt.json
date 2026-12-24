@@ -30,7 +30,7 @@
     "naslov": "Javićemo vam se istog radnog dana.",
     "tekst": "Izaberite temu, pa vas odmah povezujemo sa osobom koja se time bavi.",
     "temaOznaka": "Tema",
-    "izabranaTema": 1,
+    "savetPocetni": "Niste sigurni? Izaberite „Nešto drugo”.",
     "teme": [
       {
         "oznaka": "Onkogenetika",

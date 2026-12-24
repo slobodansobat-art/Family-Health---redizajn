@@ -34,7 +34,7 @@
 
   <div class="clanak-tekst__mreza">
     {#- Bočna kolona (samo desktop): obična grupa, ne <aside>, jer je unutar <main>;
-        sadržaj je <nav> sa svojim naslovom, oglas ima oznaku "Oglas". #}
+        sadržaj je <nav> sa svojim naslovom, ispod njega je baner. #}
     <div class="clanak-tekst__bok samo-desktop">
       {%- if naslovi.length or kalkulatorTrudnoce %}
       <nav class="clanak-sadrzaj" aria-labelledby="clanak-sadrzaj-naslov">
@@ -42,12 +42,8 @@
         <ul class="clanak-sadrzaj__lista">{{ linkoviSadrzaja | safe }}</ul>
       </nav>
       {%- endif %}
-      {%- set b = t.banerUzTekst %}
-      <aside class="blog-baner blog-baner--uspravni" aria-label="{{ b.oznaka }}: {{ b.opis }}">
-        <span class="blog-baner__oznaka">{{ b.oznaka }}</span>
-        <span class="blog-baner__naslov">{{ b.naslov }}</span>
-        <span class="blog-baner__opis">{{ b.opis }}</span>
-      </aside>
+      {%- set b = t.banerUzTekst %}{% set oblik = "uspravni" %}
+      {% include "sekcije/blog/baner-kartica.njk" %}
     </div>
 
     <div class="clanak-tekst__glavno">

@@ -1,6 +1,7 @@
 {
   "naziv": "Cancer Detect",
   "slug": "cancer-detect",
+  "pojmovi": "rak tumor karcinom dojka pluća crevo tečna biopsija krv bez biopsije",
   "redosled": 40,
   "premium": false,
   "opis": "Tečna biopsija: genetske promene tumora iz uzorka krvi, bez nove biopsije, i praćenje tokom lečenja.",

@@ -2,7 +2,7 @@
   "_naziv": "Symphony",
   "seo": {
     "naslov": "Symphony prenatalni test – svi hromozomi | Family Health",
-    "opis": "Symphony (Illumina VeriSeq NIPT) pregleda svih 46 hromozoma i sve mikrodelecije i mikroduplikacije veće od 1 Mb. Cena 790 €, rezultat za 5 radnih dana od prijema uzorka."
+    "opis": "Symphony (Illumina VeriSeq NIPT) pregleda svih 46 hromozoma i sve mikrodelecije i mikroduplikacije veće od 1 Mb. Cena 790 €, rezultat za 5 radnih dana od prijema uzorka."
   },
   "hero": {
     "putanja": [
@@ -14,7 +14,7 @@
     "naslov": "Symphony: svih 46 hromozoma iz jedne epruvete krvi.",
     "tekst": "Od 10. nedelje trudnoće, bez rizika za bebu. Pored najčešćih trizomija, Symphony pregleda svaki hromozom i sve mikrodelecije i mikroduplikacije veće od 1 Mb.",
     "vadjenje": "Krv vadimo u ordinaciji ili kod vas kući, u celoj Srbiji, bez naplate dolaska",
-    "dugme": { "tekst": "Zakažite Symphony, 790 €", "link": "#kontakt" },
+    "dugme": { "tekst": "Zakažite Symphony, 790 €", "link": "#kontakt" },
     "link": { "tekst": "Šta Symphony pregleda", "link": "#symphony-sta" },
     "cinjenice": [
       { "oznaka": "Od", "vrednost": "10. nedelje" },
@@ -144,7 +144,7 @@
     "rateTekst": "ili {broj} rate po {iznos}, bez kamate",
     "rateNapomena": "uz sve Banca Intesa kartice",
     "dugme": { "tekst": "Zakažite vađenje krvi", "link": "#kontakt" },
-    "popustMd": "**300 € popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi) [Niste sigurni koji test? Vodič kroz izbor →](/trudnoca-i-beba/#vodic)"
+    "popustMd": "**300 € popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi) [Niste sigurni koji test? Vodič kroz izbor →](/trudnoca-i-beba/#vodic)"
   },
   "faq": {
     "naslov": "Česta pitanja",
@@ -155,7 +155,7 @@
       { "pitanje": "Mogu li da saznam pol bebe?", "odgovor": "Da. Pol bebe se navodi u nalazu ako ga tražite." },
       { "pitanje": "Da li Symphony zamenjuje amniocentezu?", "odgovor": "Ne. Symphony je skrining test koji pokazuje verovatnoću. Amniocenteza je dijagnostička metoda i preporučuje se kada je rizik povišen ili ultrazvuk pokaže odstupanje." },
       { "pitanje": "Da li je test moguć kod blizanaca i posle vantelesne oplodnje?", "odgovor": "Da, Symphony se radi i kod blizanačke trudnoće. Za trudnoće posle vantelesne oplodnje [potvrditi sa laboratorijom]." },
-      { "pitanje": "Kako se pripremiti za vađenje krvi?", "odgovor": "Nije potrebna posebna priprema i ne morate biti našte. Pripremite poslednji nalaz ultrazvuka, a krv vadimo u našoj ordinaciji ili kod vas kući, a dolazak ne naplaćujemo." }
+      { "pitanje": "Kako se pripremiti za vađenje krvi?", "odgovor": "Nije potrebna posebna priprema i ne morate biti našte. Pripremite poslednji nalaz ultrazvuka. Krv vadimo u našoj ordinaciji ili kod vas kući, a dolazak ne naplaćujemo." }
     ]
   },
   "kontakt": {
@@ -166,7 +166,7 @@
       "telefon": "Telefon",
       "email": "Mejl adresa",
       "test": "Test",
-      "testVrednost": "Symphony, 790 €",
+      "testVrednost": "Symphony, 790 €",
       "nedelja": "Nedelja trudnoće",
       "dugme": "Pošaljite, javljamo se istog radnog dana"
     }

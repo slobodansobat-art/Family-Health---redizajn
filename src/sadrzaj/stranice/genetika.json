@@ -1,11 +1,11 @@
 {
-  "_naziv": "Ostale genetske analize",
+  "_naziv": "Ostala genetika",
   "seo": {
-    "naslov": "Ostale genetske analize | Family Health",
+    "naslov": "Ostala genetika | Family Health",
     "opis": "Genetske analize za planiranje porodice, plodnost i vantelesnu oplodnju, preventivni paneli i egzom. Besplatne konsultacije sa lekarom."
   },
   "hero": {
-    "nadnaslov": "Ostale genetske analize",
+    "nadnaslov": "Ostala genetika",
     "naslov": "Genetika za planiranje porodice, plodnost i prevenciju.",
     "tekst": "Krenite od situacije u kojoj ste. Pre svake analize imate besplatnu konsultaciju, da ne radite ništa što vam ne treba.",
     "crtez": { "mama": "MAMA", "tata": "TATA", "beba": "BEBA" }

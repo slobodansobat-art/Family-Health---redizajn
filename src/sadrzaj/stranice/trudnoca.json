@@ -36,7 +36,7 @@
     "oznakaSledeci": "Sledeći korak",
     "faze": [
       { "kada": "11–14. nedelja", "naslov": "Kombinovani (double) test", "tekst": "Obavezan pregled kod ginekologa: ultrazvuk bebe i krv." },
-      { "kada": "Uz kombinovani test", "naslov": "Prenatalni test", "tekst": "Harmony ili Symphony, iz krvi, od 10. nedelje. Od 490 €." },
+      { "kada": "Uz kombinovani test", "naslov": "Prenatalni test", "tekst": "Harmony ili Symphony, iz krvi, od 10. nedelje. Od 490 €." },
       { "kada": "Drugi trimestar", "naslov": "Škola za trudnice", "tekst": "Besplatna online predavanja lekara i psihologa." },
       { "kada": "Do 38. nedelje", "naslov": "Odluka o matičnim ćelijama", "tekst": "Potpisujete ugovor i dobijate set za porodilište." },
       { "kada": "Porođaj", "naslov": "Prikupljanje krvi iz pupčanika", "tekst": "Bezbolno za mamu i bebu. Kurir preuzima set." }
@@ -63,8 +63,8 @@
     "dugmeVise": "Sve o testu {porodica} →",
     "paketi": [
       { "porodica": "Harmony", "naziv": "Trio", "cena": 490, "opis": "Trizomije 13, 18 i 21. Može i kod blizanaca.", "rezultat": "3 radna dana", "rokRezultata": "3 radna dana", "link": "/trudnoca-i-beba/harmony/" },
-      { "porodica": "Harmony", "naziv": "Kvartet", "cena": 590, "opis": "Trizomije 13, 18 i 21 i polne aneuploidije", "rezultat": "3 radna dana", "rokRezultata": "3 radna dana", "link": "/trudnoca-i-beba/harmony/" },
-      { "porodica": "Harmony", "naziv": "Plus", "cena": 690, "opis": "Trizomije 13, 18 i 21, polne aneuploidije i DiGeorge mikrodelecija", "opisMobilni": "Kvartet i DiGeorge mikrodelecija", "rezultat": "3 radna dana", "rokRezultata": "3 radna dana", "link": "/trudnoca-i-beba/harmony/" },
+      { "porodica": "Harmony", "naziv": "Kvartet", "cena": 590, "opis": "Trizomije 13, 18 i 21 i polni hromozomi", "rezultat": "3 radna dana", "rokRezultata": "3 radna dana", "link": "/trudnoca-i-beba/harmony/" },
+      { "porodica": "Harmony", "naziv": "Plus", "cena": 690, "opis": "Trizomije 13, 18 i 21, polni hromozomi i DiGeorge mikrodelecija", "opisMobilni": "Kvartet i DiGeorge mikrodelecija", "rezultat": "3 radna dana", "rokRezultata": "3 radna dana", "link": "/trudnoca-i-beba/harmony/" },
       { "porodica": "Symphony", "naziv": "Symphony", "cena": 790, "opis": "Svi hromozomi 1–22, polni hromozomi i sve mikrodelecije i mikroduplikacije veće od 1 Mb", "opisMobilni": "Svi hromozomi i sve mikrodelecije i mikroduplikacije veće od 1 Mb", "rezultat": "5 radnih dana", "rokRezultata": "5 radnih dana", "link": "/trudnoca-i-beba/symphony/" }
     ],
     "redovi": [
@@ -82,7 +82,7 @@
     "bezIzbora": "Izaberite paket u tabeli ili odgovorite na pitanja vodiča.",
     "bezIzboraMobilni": "Izaberite paket ili odgovorite na pitanja vodiča iznad.",
     "bezIzboraDugme": { "tekst": "Na vodič ↑", "link": "#vodic" },
-    "popustMd": "**300 € popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi)"
+    "popustMd": "**300 € popusta na matične ćelije.** Svaka trudnica koja kod nas uradi prenatalni test ostvaruje 300 € popusta na osnovnu cenu čuvanja matičnih ćelija iz pupčanika. [Izračunajte cenu →](/maticne-celije/#paketi)"
   },
   "vodic": {
     "nadnaslov": "Vodič kroz izbor · 4 pitanja",
@@ -127,7 +127,7 @@
       "nedeljaPre": "Test možete uraditi od 10. nedelje, za {razlika}. Termin možete rezervisati već sada.",
       "nedeljaSada": "U {n}. nedelji ste: test možete uraditi već sada.",
       "rezultat": "Rezultat za {rok}.",
-      "popustMd": "**Uz ovaj test: 300 € popusta** na osnovnu cenu čuvanja matičnih ćelija.",
+      "popustMd": "**Uz ovaj test: 300 € popusta** na osnovnu cenu čuvanja matičnih ćelija.",
       "dugmeIzaberite": "Izaberite {paket} ↓",
       "dugme": { "tekst": "Zakažite", "link": "#kontakt" },
       "drugaOpcija": "Druga opcija"
@@ -150,8 +150,8 @@
       "odstupanje": "Kada kombinovani test ili ultrazvuk pokaže odstupanje, najviše informacija daje pregled svih hromozoma. O daljim koracima odlučuje vaš ginekolog: nekada se odmah preporučuje dijagnostički test. Razgovor sa našim lekarom je besplatan.",
       "najsiri": "Symphony je najširi prenatalni test iz krvi koji radimo: pregleda svih 46 hromozoma i sve mikrodelecije i mikroduplikacije veće od 1 Mb.",
       "posle35Brzina": "Posle 35. godine raste verovatnoća hromozomskih promena, pa preporučujemo pregled svih hromozoma. Rezultat stiže za 5 radnih dana.",
-      "posle35": "Harmony Plus pokriva tri najčešće trizomije, polne hromozome i DiGeorge sindrom, po nižoj ceni od Symphony testa.",
-      "cena": "Harmony Kvartet proverava tri najčešće trizomije i polne hromozome i otkriva pol bebe, po najpovoljnijoj ceni za taj obim.",
+      "posle35": "Harmony Plus pokriva tri najčešće trizomije, polne hromozome i DiGeorge sindrom, po nižoj ceni od Symphony testa. Najpovoljniji je Harmony Trio, ali on proverava samo tri najčešće trizomije.",
+      "cena": "Harmony Kvartet proverava tri najčešće trizomije i polne hromozome i otkriva pol bebe. Najpovoljniji je Harmony Trio, ali on proverava samo tri najčešće trizomije.",
       "ostalo": "Harmony daje rezultat za 3 radna dana. Plus je najširi Harmony paket: uz trizomije i polne hromozome proverava i DiGeorge sindrom."
     }
   },
@@ -173,15 +173,15 @@
       "tekstMobilni": "Prikupljanje, transport, obrada i čuvanje 20 godina u banci Cells4Life.",
       "cena": 1980,
       "brojRata": 12,
-      "rateTekst": "ili {broj} rata po {rata} bez kamate, uz sve Banca Intesa kartice. TotiCyte obrada +300 €.",
-      "rateTekstMobilni": "ili {broj} rata po {rata} bez kamate, uz Banca Intesa kartice. TotiCyte +300 €.",
+      "rateTekst": "ili {broj} rata po {rata} bez kamate, uz sve Banca Intesa kartice. TotiCyte obrada +300 €.",
+      "rateTekstMobilni": "ili {broj} rata po {rata} bez kamate, uz Banca Intesa kartice. TotiCyte +300 €.",
       "isticanje": "Paket plaćate tek kad stigne sertifikat o sačuvanim ćelijama.",
       "popust": 300,
       "popustTekst": "Uz prenatalni test kod nas: {cena} ({popust} popusta na osnovnu cenu).",
       "popustTekstMobilni": "Uz prenatalni test kod nas: {cena}.",
       "isticanjeMobilni": "Paket plaćate tek kad stigne sertifikat.",
-      "napomena": "Pored paketa: set za prikupljanje 120 € i državna taksa za iznošenje uzorka. Paketi i za 25, 30 i 50 godina.",
-      "napomenaMobilni": "Set 120 € i državna taksa plaćaju se posebno. Paketi i za 25, 30 i 50 godina.",
+      "napomena": "Pored paketa: set za prikupljanje 120 € i državna taksa za iznošenje uzorka. Paketi i za 25, 30 i 50 godina.",
+      "napomenaMobilni": "Set 120 € i državna taksa plaćaju se posebno. Paketi i za 25, 30 i 50 godina.",
       "dugme": { "tekst": "Izračunajte tačnu cenu", "link": "/maticne-celije/#paketi" }
     }
   },
@@ -208,6 +208,7 @@
       "ime": "Ime i prezime",
       "telefon": "Telefon",
       "email": "Mejl adresa",
+      "izabrano": "Izabrali ste:",
       "tema": "Šta vas zanima",
       "teme": ["Prenatalni testovi", "Matične ćelije", "Oba", "Škola za trudnice"],
       "nedelja": "Nedelja trudnoće",

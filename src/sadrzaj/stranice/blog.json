@@ -10,18 +10,27 @@
     "dalje": "Pročitajte članak →"
   },
   "baner": {
-    "oznaka": "Oglas",
-    "naslov": "Prostor za baner",
-    "opis": "970 × 250, preko cele širine",
-    "opisMobilni": "320 × 100, ispod istaknutog članka"
+    "naslov": "Besplatna škola za trudnice, online",
+    "tekst": "Četvrtkom od 14 do 16 h. Na kraju vas čeka vaučer za ultrazvuk.",
+    "dugme": "Prijavite se",
+    "link": "/skola-za-trudnice/#prijava",
+    "slika": "/assets/slike/zdravo-mama-logo.svg",
+    "slikaOpis": "Logo škole Zdravo mama",
+    "boja": "kajsija"
   },
   "lista": {
     "naslov": "Svi članci",
     "oznakaFiltera": "Teme",
     "sve": "Sve",
-    "kategorije": ["Trudnoća", "Prenatalni testovi", "Matične ćelije", "Onkogenetika", "Genetika"],
+    "kategorije": [
+      "Trudnoća",
+      "Prenatalni testovi",
+      "Matične ćelije",
+      "Onkogenetika",
+      "Genetika"
+    ],
     "oznakaPredloga": "[predlog teme]",
-  "prikaziJos": "Prikaži još članaka",
+    "prikaziJos": "Prikaži još članaka",
     "napomena": ""
   },
   "clanak": {
@@ -31,15 +40,22 @@
     "citanje": "čitanja",
     "srodniNaslov": "Pročitajte još",
     "banerUzTekst": {
-      "oznaka": "Oglas",
-      "naslov": "Prostor za baner",
-      "opis": "240 × 400, uz tekst"
+      "naslov": "Prenatalni test, a da ne izađete iz kuće",
+      "tekst": "Dolazimo besplatno, u celoj Srbiji. Od 10. nedelje.",
+      "dugme": "Izaberite test",
+      "link": "/trudnoca-i-beba/#testovi",
+      "slika": "/assets/slike/foto-harmony-vadjenje-krvi.webp",
+      "slikaOpis": "",
+      "boja": "mint"
     },
     "banerIspodTeksta": {
-      "oznaka": "Oglas",
-      "naslov": "Prostor za baner",
-      "opis": "728 × 90, između teksta i kalkulatora",
-      "opisMobilni": "300 × 250, između teksta i kalkulatora"
+      "naslov": "Matične ćelije se čuvaju samo na porođaju",
+      "tekst": "Prvi razgovor sa lekarom je besplatan i ne obavezuje vas.",
+      "dugme": "Saznajte više",
+      "link": "/maticne-celije/",
+      "slika": "/assets/slike/foto-maticne-roditelji.webp",
+      "slikaOpis": "",
+      "boja": "lavanda"
     }
   },
   "kalkulator": {
@@ -56,10 +72,26 @@
     "proveriteDatum": "Proverite datum",
     "napomena": "Kalkulator daje okvirnu procenu. Tačnu nedelju određuje vaš ginekolog, najpreciznije ultrazvukom u prvom trimestru.",
     "preporuke": [
-      { "doNedelje": 10, "tekst": "Prenatalni test je moguć od 10. nedelje", "link": "/trudnoca-i-beba/harmony/" },
-      { "doNedelje": 14, "tekst": "Pravo vreme za prenatalni test", "link": "/trudnoca-i-beba/harmony/" },
-      { "doNedelje": 25, "tekst": "Besplatna škola Zdravo mama", "link": "/skola-za-trudnice/" },
-      { "doNedelje": 44, "tekst": "Odluka o matičnim ćelijama", "link": "/maticne-celije/" }
+      {
+        "doNedelje": 10,
+        "tekst": "Prenatalni test je moguć od 10. nedelje",
+        "link": "/trudnoca-i-beba/harmony/"
+      },
+      {
+        "doNedelje": 14,
+        "tekst": "Pravo vreme za prenatalni test",
+        "link": "/trudnoca-i-beba/harmony/"
+      },
+      {
+        "doNedelje": 25,
+        "tekst": "Besplatna škola Zdravo mama",
+        "link": "/skola-za-trudnice/"
+      },
+      {
+        "doNedelje": 44,
+        "tekst": "Odluka o matičnim ćelijama",
+        "link": "/maticne-celije/"
+      }
     ]
   }
 }

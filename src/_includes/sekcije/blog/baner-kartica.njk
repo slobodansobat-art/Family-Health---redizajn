@@ -1,0 +1,10 @@
+{#- BLOG · baner (cela kartica je link). Očekuje: b (podaci), oblik ("siroki", "uspravni" ili "red").
+    Boja: b.boja = kajsija | mint | lavanda   ·   Stil: css/stranice/blog.css (.blog-baner) -#}
+<a href="{{ b.link }}" class="blog-baner blog-baner--{{ oblik }} blog-baner--{{ b.boja }}" data-baner>
+  {%- if b.slika %}<img src="{{ b.slika }}" alt="{{ b.slikaOpis }}" class="blog-baner__slika{% if '.svg' in b.slika %} blog-baner__slika--logo{% endif %}" loading="lazy" decoding="async">{% endif %}
+  <span class="blog-baner__telo">
+    <strong class="blog-baner__naslov">{{ b.naslov }}</strong>
+    <span class="blog-baner__opis">{{ b.tekst }}</span>
+  </span>
+  <span class="blog-baner__dugme">{{ b.dugme }}</span>
+</a>
