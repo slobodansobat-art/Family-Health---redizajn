@@ -51,6 +51,8 @@
     var odakle = "";
     try { var u = new URL(document.referrer); if (u.host === location.host) odakle = u.pathname; } catch (e) { /* bez prethodne stranice */ }
     var tema = /^\/(onkogenetika|za-lekare)/.test(odakle) ? "onko" : /^\/trudnoca-i-beba/.test(odakle) ? "nedelja" : /^\/(maticne-celije|cuvanje)/.test(odakle) ? "termin" : "";
+    // Link sa temom u adresi (#onko, #prenatal, #maticne) ima prednost
+    tema = { "#onko": "onko", "#prenatal": "nedelja", "#maticne": "termin" }[location.hash] || tema;
     radio.forEach(function (r) { if (tema && r.getAttribute("data-tema-polje") === tema) r.checked = true; });
   }
   primeni(false);

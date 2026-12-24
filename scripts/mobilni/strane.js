@@ -11,9 +11,10 @@ const PRICE = ["kako-sam-spasila-zivot-svom-bratu-prica-prvog-donora-maticnih-ce
 const slikaPrice = (i) => `/assets/slike${PRICE[i].slice(0, -1)}.webp`;
 const AKCIJA = `renderVals() {
     // Rok akcije iz CMS-a ("gggg-mm-dd", uključivo) i koliko je dana ostalo
-    const a = C.akcija, ima = !!(a.ukljuceno && a.naziv), d = new Date();
+    const a = C.akcija, d = new Date();
     const [g, m, dan] = (a.vaziDo || '').split('-').map(Number);
     const n = g ? Math.round((new Date(g, m - 1, dan) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5) : 0;
+    const ima = !!(a.ukljuceno && a.naziv) && n >= 0;
     const jos = n > 0 ? ' · još ' + n + (n % 10 === 1 && n % 100 !== 11 ? ' dan' : ' dana') : '';
     const MES = ['januara', 'februara', 'marta', 'aprila', 'maja', 'juna', 'jula', 'avgusta', 'septembra', 'oktobra', 'novembra', 'decembra'];
     return {
@@ -24,12 +25,14 @@ const MENI_JS = [[/const F = \{[\s\S]*?\n\s*const akt/, "const F = C.oblasti, k 
 
 export const STRANE = [
   s("pocetna", "Početna", "MobilePocetnaB", { forma: "pocetna-kontakt" }),
-  s("trudnoca", "Trudnoća i beba", "MobileNoviTrudnoca", { forma: "trudnoca-kontakt", js: [...CENE_TESTOVA, ["price: 790", "price: C.cenaSymphony"]] }),
+  s("trudnoca", "Trudnoća i beba", "MobileNoviTrudnoca", { forma: "trudnoca-kontakt", js: [...CENE_TESTOVA, ["price: 790", "price: C.cenaSymphony"], ["'tel:+381114387752'", "'tel:' + C.telefonLink"], ["oDabl: null, oPrio: null }),\n", "oDabl: null, oPrio: null }, fok),\n"]],
+    // izabrani test je uvek u formi (prazan dok se ne izabere), pod istim imenom kao na desktopu
+    html: [[/<input type="hidden" name="paket" value="\{\{ izb \}\}">/, ""], [/(<form [^>]*>)/, '$1<input type="hidden" name="test" value="{{ izb }}">']] }),
   s("harmony", "Harmony", "MobileNoviHarmony", { forma: "harmony-zakazivanje", js: CENE_TESTOVA }),
-  s("symphony", "Symphony", "MobileNoviSymphony", { forma: "symphony-zakazivanje" }),
+  s("symphony", "Symphony", "MobileNoviSymphony", { forma: "symphony-zakazivanje", html: [[/name="paket"/, 'name="test"']] }),
   s("maticne", "Matične ćelije", "MobileNoviMaticne", { forma: "maticne-celije-konsultacije", js: [
-    [/\[\s*\{ years: 20, price: 1980 \},[\s\S]*?price: 2980 \}\s*\]/, "C.paketi"], ["(prenat ? 300 : 0) + (toti ? 300 : 0)", "(prenat ? C.popust : 0) + (toti ? C.toti : 0)"]] }),
-  s("skola", "Škola Zdravo mama", "MobileNoviZdravoMama", { forma: "zdravo-mama", js: [
+    [/\[\s*\{ years: 20, price: 1980 \},[\s\S]*?price: 2980 \}\s*\]/, "C.paketi"], ["(prenat ? 300 : 0) + (toti ? 300 : 0)", "(prenat ? C.popust : 0) + (toti ? C.toti : 0)"], ["total / 12", "total / C.brojRata"]] }),
+  s("skola", "Škola Zdravo mama", "MobileNoviZdravoMama", { forma: "zdravo-mama", html: [[/<section id="kontakt"([^>]*)>/, '<section id="kontakt"$1><span id="prijava" aria-hidden="true"></span>']], js: [
     [/const P = \{[\s\S]*?const MES = \[[^\]]*\];/, "const P = C.predavaci, TEME = C.teme, MES = C.raspored.meseci;"],
     [/const ciklusi = \[[\s\S]*?\n {4}\];/, "const ciklusi = C.raspored.ciklusi.map((c) => ({ naziv: c.naziv, kratko: c.kratko, napomena: c.napomena, dani: c.termini.map((t) => [t.datum, t.predavaci]) }));"],
     ["return 'Četvrtak, ' + d", "return C.raspored.daniUNedelji[new Date(g, m - 1, d).getDay()] + ', ' + d"],
@@ -44,13 +47,13 @@ export const STRANE = [
     ],
     js: [[/renderVals\(\) \{[\s\S]*yes: true, jos: [^\n]*/, AKCIJA]] }),
   s("onko", "Onkogenetika", "MobileNoviOnkogenetika", { forma: "onkogenetika-upit" }),
-  s("analize", "Sve analize", "MobileNoviAnalize", { forma: "onko-analize-kontakt" }),
+  s("analize", "Sve analize", "MobileNoviAnalize", { forma: "onko-analize-kontakt", js: [[/const KLJ = \{[^\n]*\};/, "const KLJ = C.pojmovi;"]] }),
   s("precision", "Cancer Precision", "MobileNoviPrecision", { forma: "analiza-kontakt" }),
   s("essential", "Cancer Essential", "MobileNoviEssential", { forma: "analiza-kontakt" }),
   s("detect", "Cancer Detect", "MobileNoviDetect", { forma: "analiza-kontakt" }),
   s("mrd", "MRD praćenje", "MobileNoviMrd", { forma: "analiza-kontakt" }),
   s("advice", "Cancer Advice", "MobileNoviAdvice", { forma: "analiza-kontakt" }),
-  s("neo", "Cancer Neo", "MobileNoviNeo", { forma: "cancer-neo-razgovor" }),
+  s("neo", "Cancer Neo", "MobileNoviNeo", { forma: "cancer-neo-razgovor", html: [[/name="uzorak"/, 'name="parafinski_blok"']] }),
   s("lekari", "Za lekare", "MobileNoviZaLekare", { forma: "za-lekare-uputi" }),
   s("hvala", "Hvala", "MobileNoviHvala"),
   s("hvala-trudnoca", "Hvala, trudnoća", "MobileNoviHvalaTrudnoca"),

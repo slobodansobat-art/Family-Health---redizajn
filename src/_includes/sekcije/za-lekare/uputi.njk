@@ -25,7 +25,7 @@
       {{ polje("zl-pac", "pacijent", f.pacijent, autocomplete="off", obavezno=true) }}
       {{ polje("zl-ptel", "pacijent_telefon", f.pacijentTelefon, tip="tel", autocomplete="off", obavezno=true) }}
       <label for="zl-pok" class="saglasnost">
-        <input id="zl-pok" name="saglasnost_pacijenta" type="checkbox" required>
+        <input id="zl-pok" name="saglasnost_pacijenta" type="checkbox" value="da" required>
         <span>{{ f.saglasnostPacijenta }}</span>
       </label>
       {{ saglasnost("zl-ok") }}

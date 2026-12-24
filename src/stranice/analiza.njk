@@ -13,6 +13,7 @@ const pagination = {
   data: "analize",
   size: 1,
   alias: "analiza",
+  addAllPagesToCollections: true,
   before: (analize) => analize.filter((a) => a.imaStranicu && !a.posebanLink),
 };
 const permalink = (data) => `/onkogenetika/analize/${data.analiza.slug}/`;

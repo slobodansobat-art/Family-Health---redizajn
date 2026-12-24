@@ -16,7 +16,7 @@
           <li class="zm-partneri__stavka">{% if x.logoSlika %}<img src="{{ x.logoSlika }}" alt="{{ x.logoSlikaOpis or x.naziv }}" class="zm-partneri__logo" loading="lazy" decoding="async">{% else %}{{ x.naziv }}{% endif %}</li>
           {%- endfor %}
         </ul>
-        <p class="zm-napomena">{{ p.napomena }}</p>
+        {% if p.napomena %}<p class="zm-napomena">{{ p.napomena }}</p>{% endif %}
       </div>
       <p class="zm-faq__partneri-red samo-mobilni">{{ p.naslov }}: {% for x in p.lista %}{{ x.naziv }}{{ ", " if not loop.last else "." }}{% endfor %}</p>
     </div>

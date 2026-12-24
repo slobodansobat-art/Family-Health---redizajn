@@ -42,8 +42,8 @@
       "tekst": "Dolazak na vašu adresu je besplatan, u celoj Srbiji"
     },
     {
-      "id": "te21dbe",
-      "tekst": "3 rate po 263,33 €, bez kamate, uz Banca Intesa kartice"
+      "id": "t84af18",
+      "tekst": "3 rate po {rataSymphony}, bez kamate, uz Banca Intesa kartice"
     },
     {
       "id": "t61fd76",
@@ -258,12 +258,12 @@
       "tekst": "Radije pišete? Javite se na Viber"
     },
     {
-      "id": "te2c436",
-      "tekst": "Vladimira Popovića 6, Novi Beograd"
+      "id": "td9c633",
+      "tekst": "{adresa}, {mesto}"
     },
     {
-      "id": "tc6bd00",
-      "tekst": "Radnim danima 8–16 h"
+      "id": "t3b29eb",
+      "tekst": "{radnoVreme}"
     },
     {
       "id": "tb2e91f",

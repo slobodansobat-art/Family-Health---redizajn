@@ -105,14 +105,23 @@ function laptopCss(fajlovi) {
   return `/* ===== LAPTOP razmera (generisano u glavni.11ty.js) ===== */\n@media ${LAPTOP_USLOV} {\n${delovi.join("\n")}\n${ugnjezdeni.join("\n")}\n}`;
 }
 
+// Dva fajla: glavni.css (tokeni, osnova, komponente) treba svima; stranice.css (stil
+// pojedinačnih stranica i laptop razmera) telefon ne učitava, osim na blogu.
+const OSNOVNI = () => ["01-tokeni.css", "02-osnova.css", ...fajloviIz("komponente")];
+const spoji = (fajlovi) => fajlovi.map((f) => `/* ===== ${f} ===== */\n` + fs.readFileSync(path.join(KOREN, f), "utf8")).join("\n\n");
+
 export default class {
   data() {
-    return { permalink: "/assets/css/glavni.css", eleventyExcludeFromCollections: true };
+    return {
+      pagination: { data: "cssFajlovi", size: 1, alias: "cssFajl" },
+      cssFajlovi: ["glavni", "stranice"],
+      permalink: (d) => `/assets/css/${d.cssFajl}.css`,
+      eleventyExcludeFromCollections: true,
+    };
   }
-  render() {
-    const redosled = ["01-tokeni.css", "02-osnova.css", ...fajloviIz("komponente"), ...fajloviIz("stranice")];
-    return redosled
-      .map((f) => `/* ===== ${f} ===== */\n` + fs.readFileSync(path.join(KOREN, f), "utf8"))
-      .join("\n\n") + "\n\n" + laptopCss(redosled.slice(1));
+  render({ cssFajl }) {
+    if (cssFajl === "glavni") return spoji(OSNOVNI());
+    const stranice = fajloviIz("stranice");
+    return spoji(stranice) + "\n\n" + laptopCss([...OSNOVNI().slice(1), ...stranice]);
   }
 }

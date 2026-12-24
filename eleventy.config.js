@@ -89,6 +89,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("mdRed", (tekst) => (tekst ? md.renderInline(String(tekst)) : ""));
   // Cena u evrima: 1980 -> "1.980 €", 163.33 -> "163,33 €"
   eleventyConfig.addFilter("evra", (iznos) => formatirajEvre(iznos));
+  // Broj sa tačkom za hiljade, bez valute: 13140 -> "13.140"
+  eleventyConfig.addFilter("broj", (iznos) => formatirajEvre(iznos).replace(/\s*€/, ""));
   // Datum: "2026-07-14" -> "jul 2026."
   eleventyConfig.addFilter("mesecGodina", (datum) => {
     const d = new Date(datum);

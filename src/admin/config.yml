@@ -2725,9 +2725,8 @@ collections:
                     widget: string
                   - name: cena
                     label: Cena
+                    widget: hidden
                     required: false
-                    widget: number
-                    value_type: int
                   - name: opis
                     label: Opis
                     required: false
@@ -4231,6 +4230,7 @@ collections:
                     required: false
                     widget: number
                     value_type: int
+                    hint: "Jedino mesto za cenu paketa: odavde ide na sve stranice, osim prodajne (akcija)."
               - name: toti
                 label: Toti
                 required: false
@@ -6131,9 +6131,8 @@ collections:
                 widget: text
               - name: cena
                 label: Cena
+                widget: hidden
                 required: false
-                widget: number
-                value_type: int
               - name: brojRata
                 label: Broj rata
                 required: false
@@ -6681,6 +6680,7 @@ collections:
                     required: false
                     widget: number
                     value_type: int
+                    hint: "Jedino mesto za cenu testa: odavde ide na sve stranice, desktop i telefon."
                   - name: opis
                     label: Opis
                     required: false

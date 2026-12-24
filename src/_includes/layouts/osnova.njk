@@ -63,7 +63,9 @@
   <link rel="preload" href="/assets/fonti/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonti/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/glavni.css?v={{ izrada.verzija }}">
-  <link rel="stylesheet" href="/assets/css/mobilni.css?v={{ izrada.verzija }}" media="(max-width: 959px)">
+  {#- Desktop stil stranica; blog ga koristi i na telefonu #}
+  <link rel="stylesheet" href="/assets/css/stranice.css?v={{ izrada.verzija }}"{% if mob %} media="(min-width: 960px), print"{% endif %}>
+  <link rel="stylesheet" href="/assets/css/mobilni.css?v={{ izrada.verzija }}" media="screen and (max-width: 959px)">
   {%- if page.url == "/" %}
   {% include "partials/schema.njk" %}
   {%- endif %}
@@ -113,13 +115,15 @@
   {%- endif %}
   {#- Ostaje samo ekran koji se koristi: nema duplih id-jeva i formi. Prelaz preko
       960px (okretanje tableta) ponovo učitava stranicu. #}
-  <script>(function(){var m=matchMedia("(max-width: 959px)");document.querySelectorAll(m.matches?".desk":".mob").forEach(function(e){e.remove()});m.addEventListener("change",function(){location.reload()});if(location.hash.length>1){var c=document.getElementById(location.hash.slice(1));if(c)c.scrollIntoView()}})()</script>
+  <script>(function(){var m=matchMedia("screen and (max-width: 959px)");document.querySelectorAll(m.matches?".desk":".mob").forEach(function(e){e.remove()});m.addEventListener("change",function(){if(!matchMedia("print").matches)location.reload()});if(location.hash.length>1){var c=document.getElementById(location.hash.slice(1));if(c)c.scrollIntoView()}})()</script>
 
-  <script src="/assets/js/glavni.js?v={{ izrada.verzija }}" defer></script>
-  {#- Skripte ekrana: telefon učitava samo svoje, desktop samo svoje #}
+  {#- Skripte se učitavaju ovim redom (async=false): glavni.js uvek prvi, jer ostale
+      koriste FH. Telefon učitava samo skripte svog ekrana, desktop samo svoje. #}
   {%- if mob %}
-  <script>(function(){var t=matchMedia("(max-width: 959px)").matches;(t?[{% if ekran.podaci %}"mobilni.js","mobilni/{{ mob }}.js"{% endif %}{% for s in mobSkripte %}{% if ekran.podaci or not loop.first %},{% endif %}"{{ s }}"{% endfor %}]:{{ (skripte or []) | uJson | safe }}).forEach(function(f){var s=document.createElement("script");s.src="/assets/js/"+f+"?v={{ izrada.verzija }}";s.async=false;document.body.appendChild(s)})})()</script>
+  {%- set zaTelefon = (["mobilni.js", "mobilni/" + mob + ".js"] if ekran.podaci else []).concat(mobSkripte or []) %}
+  <script>(function(){var t=matchMedia("(max-width: 959px)").matches;["glavni.js"].concat(t?{{ zaTelefon | uJson | safe }}:{{ (skripte or []) | uJson | safe }}).forEach(function(f){var s=document.createElement("script");s.src="/assets/js/"+f+"?v={{ izrada.verzija }}";s.async=false;document.body.appendChild(s)})})()</script>
   {%- else %}
+  <script src="/assets/js/glavni.js?v={{ izrada.verzija }}" defer></script>
   {%- for skripta in skripte %}
   <script src="/assets/js/{{ skripta }}?v={{ izrada.verzija }}" defer></script>
   {%- endfor %}

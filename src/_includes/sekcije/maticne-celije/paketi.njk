@@ -78,7 +78,7 @@
         {%- for x in o.doplate %}
         <div class="mc-paketi__doplata">
           <dt>{{ x.naziv }}</dt>
-          <dd class="mc-paketi__doplata-iznos">{% if x.predznak %}{{ x.predznak }} {% endif %}{% if x.valuta == "EUR" %}{{ x.iznos | evra }}{% else %}{{ x.iznos | evra | replace(" €", "") }} {{ x.valuta }}{% endif %}</dd>
+          <dd class="mc-paketi__doplata-iznos">{% if x.predznak %}{{ x.predznak }} {% endif %}{% if x.valuta == "EUR" %}{{ x.iznos | evra }}{% else %}{{ x.iznos | broj }} {{ x.valuta }}{% endif %}</dd>
           <dd class="mc-paketi__doplata-napomena">{{ x.napomena }}</dd>
         </div>
         {%- endfor %}

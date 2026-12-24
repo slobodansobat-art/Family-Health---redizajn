@@ -32,7 +32,7 @@ Svaka treća žena porodi se carskim rezom, a procenat operativnog završavanja 
 
 Carski rez može da bude planiran ili hitan, odnosno, neplaniran.
 
-[![](/assets/slike/blog/carski-rez-1.webp)](/maticne-celije/)
+[![Sve o čuvanju matičnih ćelija](/assets/slike/blog/carski-rez-1.webp)](/maticne-celije/)
 
 ## Planirani carski rez
 Ako unapred znate da će se vaša beba roditi putem carskog reza, u prilici ste da se za ovaj način porođaja unapred pripremite. Znaćete datum vašeg porođaja što nije slučaj kada se planira vaginalni porođaj.

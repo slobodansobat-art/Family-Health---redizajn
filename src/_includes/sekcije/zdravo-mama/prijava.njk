@@ -16,7 +16,7 @@
     <div class="zm-prijava__uvod">
       <h2 id="zm-prijava-naslov" class="zm-naslov zm-prijava__naslov">{{ d.naslov }}</h2>
       <p class="zm-blag zm-prijava__tekst"><span class="samo-desktop">{{ d.tekst }}</span><span class="samo-mobilni">{{ d.tekstMobilni or d.tekst }}</span></p>
-      <p class="zm-prijava__napomena samo-desktop">{{ d.napomena }}</p>
+      {% if d.napomena %}<p class="zm-prijava__napomena samo-desktop">{{ d.napomena }}</p>{% endif %}
     </div>
 
     {% call forma("zdravo-mama", "forma zm-prijava__forma", false, "/skola-za-trudnice/hvala/") %}

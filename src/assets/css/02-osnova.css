@@ -191,8 +191,10 @@ section[id], [id].sidro { scroll-margin-top: 24px; }
 }
 
 /* --- Pomoćno: vidljivost po širini ekrana -------------------------------- */
-@media (max-width: 959px) { .samo-desktop { display: none !important; } }
-@media (min-width: 960px) { .samo-mobilni { display: none !important; } }
+@media screen and (max-width: 959px) { .samo-desktop { display: none !important; } }
+@media (min-width: 960px), print { .samo-mobilni { display: none !important; } }
+/* Štampa: list je uži od 960px, a na stranici je ostao samo jedan ekran */
+@media print { .mob.samo-mobilni { display: block !important; } #mobilni-meni, .mob nav[aria-label="Brzi kontakt"] { display: none !important; } }
 
 /* --- Prostor za donju traku na mobilnom ----------------------------------- */
 @media (max-width: 959px) { body:has(> .donja-traka) { padding-bottom: calc(76px + env(safe-area-inset-bottom)); } }

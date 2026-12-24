@@ -20,7 +20,7 @@ class Strana extends Osnova {
     const sp = packData[pk];
     // Popust 300 € na osnovnu cenu paketa, uz prenatalni test urađen kod nas
     const total = sp.price - (prenat ? C.popust : 0) + (toti ? C.toti : 0);
-    const summary = { title: T("ped4bb2") + sp.years + T("p81e327") + (toti ? T("p47eead") : ''), total: eur(total), monthly: eur(total / 12) };
+    const summary = { title: T("ped4bb2") + sp.years + T("p81e327") + (toti ? T("p47eead") : ''), total: eur(total), monthly: eur(total / C.brojRata) };
 
     const faqData = [
       { q: T("p99dad5"), a: T("pacfd4c") },

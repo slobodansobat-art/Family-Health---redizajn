@@ -1,6 +1,6 @@
 ---
 naslov: "Jutarnja mučnina u trudnoći – šta treba da znaš"
-opis: ""
+opis: "Zašto se javlja jutarnja mučnina u trudnoći, koliko traje i šta može da pomogne."
 kategorija: "Trudnoća"
 datum: 2025-06-24
 vremeCitanja: "2 min"

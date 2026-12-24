@@ -160,7 +160,7 @@
 {#- Saglasnost za obradu podataka. Tekst: src/sadrzaj/podesavanja.json -> pravno -#}
 {% macro saglasnost(id, tamna = false) -%}
 <label for="{{ id }}" class="saglasnost{% if tamna %} saglasnost--tamna{% endif %}">
-  <input id="{{ id }}" name="saglasnost" type="checkbox" required>
+  <input id="{{ id }}" name="saglasnost" type="checkbox" value="da" required>
   <span>{{ podesavanja.pravno.saglasnostTekst }} <a href="/politika-privatnosti/">{{ podesavanja.tekstovi.politikaPrivatnosti }}</a> {{ podesavanja.pravno.saglasnostNapomena }}</span>
 </label>
 {%- endmacro %}

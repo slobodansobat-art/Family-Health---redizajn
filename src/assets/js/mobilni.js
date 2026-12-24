@@ -24,7 +24,7 @@
   function put(e, op) {
     return e.trim().split(".").reduce(function (v, k) { return v == null ? undefined : v[k]; }, op);
   }
-  var CELA = /^\s*\{\{([^}]*)\}\}\s*$/;
+  var CELA = /^\{\{([^}]*)\}\}$/;
   function vrednost(s, op) {
     if (s.indexOf("{{") < 0) return s;
     var m = CELA.exec(s);

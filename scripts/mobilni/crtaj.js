@@ -28,12 +28,13 @@ export function podaci() {
   return {
     C: {
       cenaTrio: cena("Trio"), cenaKvartet: cena("Kvartet"), cenaPlus: cena("Plus"), cenaSymphony: cena("Symphony"),
-      paketi: mc.stavke.map((p) => ({ years: p.godina, price: p.cena })), popust, toti: mc.toti.cena,
-      raspored: zm.raspored,
+      paketi: mc.stavke.map((p) => ({ years: p.godina, price: p.cena })), popust, toti: mc.toti.cena, brojRata: rata, telefonLink: k.telefonLink,
+      raspored: zm.raspored, pojmovi: Object.fromEntries(fs.readdirSync("src/sadrzaj/analize").map((f) => json("src/sadrzaj/analize/" + f)).map((a) => [a.naziv, a.pojmovi || ""])),
       predavaci: Object.fromEntries(zm.predavaci.lista.map((p) => [p.kljuc, { ime: p.ime, zvanje: p.zvanje }])), teme: Object.fromEntries(zm.predavaci.lista.map((p) => [p.kljuc, p.tema])), akcija: lp.akcija,
     },
     oznake: {
       telefon: k.telefon, mobilni: k.mobilni, telefonLekari: k.lekari, telefonGinekolozi: k.ginekolozi, email: k.email,
+      adresa: k.adresa, mesto: k.mesto, radnoVreme: k.radnoVreme, radnoVremeSati: k.radnoVreme.replace(/^\D+/, ""), rataSymphony: formatirajEvre(cena("Symphony") / 3),
       cenaTrio: formatirajEvre(cena("Trio")), cenaKvartet: formatirajEvre(cena("Kvartet")), cenaPlus: formatirajEvre(cena("Plus")), cenaSymphony: formatirajEvre(cena("Symphony")),
       cenaMaticne: formatirajEvre(paket20), rataMaticne: formatirajEvre(paket20 / rata), cenaMaticnePopust: formatirajEvre(paket20 - popust), rataMaticnePopust: formatirajEvre((paket20 - popust) / rata),
       cenaAkcija: lp.cena.cena, ustedaAkcija: lp.cena.usteda, cenaSet: formatirajEvre(set), popustPrenatalni: formatirajEvre(popust), cenaToti: formatirajEvre(mc.toti.cena),
@@ -58,7 +59,7 @@ function ucitaj(kljuc, dodatnoC = {}) {
 
 // --- Izračunavanje vrednosti ----------------------------------------------------
 const put = (izraz, opseg) => izraz.trim().split(".").reduce((v, k) => (v == null ? undefined : v[k]), opseg);
-const CELA = /^\s*\{\{([^}]*)\}\}\s*$/;
+const CELA = /^\{\{([^}]*)\}\}$/;
 const vrednost = (s, op) => { if (s === "{{ true }}") return true; const m = CELA.exec(s); return m ? put(m[1], op) : s.replace(/\{\{([^}]*)\}\}/g, (_, e) => put(e, op) ?? ""); };
 
 function html(cv, op) {

@@ -69,7 +69,7 @@
   "predavaci": {
     "naslov": "Predavači",
     "tekst": "Lekari i stručnjaci koji svakodnevno rade sa trudnicama i bebama. Posle svakog predavanja ostaje vreme za vaša pitanja.",
-    "napomena": "Krugovi sa inicijalima su mesta za fotografije predavača. Teme označene sa [potvrditi] treba proveriti sa predavačima.",
+    "napomena": "",
     "mestoZaFoto": "Mesto za fotografiju",
     "lista": [
       { "kljuc": "jakovljevic", "ime": "dr Predrag Jakovljević", "zvanje": "specijalista ginekologije i akušerstva", "tema": "Trudnoća i porođaj", "slika": "", "slikaOpis": "dr Predrag Jakovljević" },
@@ -94,7 +94,7 @@
     "naslov": "Prijava za Zdravo mama",
     "tekst": "Prijava je besplatna i važi za prvi sledeći ciklus. Polja sa zvezdicom su obavezna.",
     "tekstMobilni": "Besplatno, za prvi sledeći ciklus. Polja sa zvezdicom su obavezna.",
-    "napomena": "Prijave stižu na poseban mejl škole: zdravomama@familyhealth.rs. Sve prijave mogu da se preuzmu kao tabela za Excel.",
+    "napomena": "",
     "napomenaMobilni": "Prijave stižu na poseban mejl škole: zdravomama@familyhealth.rs.",
     "poljeIme": "Ime i prezime",
     "poljeEmail": "Mejl adresa",
@@ -116,7 +116,7 @@
       { "naziv": "Bambo Nature", "logoSlika": "", "logoSlikaOpis": "Bambo Nature" },
       { "naziv": "Pregnacare", "logoSlika": "", "logoSlikaOpis": "Pregnacare" }
     ],
-    "napomena": "Kada stignu logoi partnera, idu umesto naziva."
+    "napomena": ""
   },
   "faq": {
     "naslov": "Česta pitanja",

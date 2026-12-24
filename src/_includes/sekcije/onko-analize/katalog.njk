@@ -76,6 +76,6 @@
     {#- Prazno stanje (JS ga prikazuje kad nijedna analiza ne odgovara) #}
     <p class="analize-prazno" data-analize-prazno hidden>{{ d.prazno }} <button type="button" class="analize-prazno__dugme" data-analize-ponisti>{{ d.praznoDugme }}</button></p>
 
-    <p class="analize-dopuna">{{ d.dopuna }}</p>
+    {% if d.dopuna %}<p class="analize-dopuna">{{ d.dopuna }}</p>{% endif %}
   </div>
 </section>

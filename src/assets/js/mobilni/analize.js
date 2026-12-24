@@ -127,20 +127,20 @@ class Strana extends Osnova {
     ];
     const goalName = Object.fromEntries(goalDefs);
     const data = [
-      { name: 'Cancer Precision', goals: ['ter'], what: T("p2cb6b7"), tissue: true, blood: true, sample: T("pef3433"), time: T("p49e459"), page: '/onkogenetika/analize/cancer-precision/' },
-      { name: 'Cancer Essential', goals: ['ter'], what: T("p2392ab"), tissue: true, blood: false, sample: T("pe91bba"), time: T("pb01ec1"), page: '/onkogenetika/analize/cancer-essential/' },
+      { name: T("p6aa93d"), goals: ['ter'], what: T("p2cb6b7"), tissue: true, blood: true, sample: T("pef3433"), time: T("p49e459"), page: '/onkogenetika/analize/cancer-precision/' },
+      { name: T("pcb80e3"), goals: ['ter'], what: T("p2392ab"), tissue: true, blood: false, sample: T("pe91bba"), time: T("pb01ec1"), page: '/onkogenetika/analize/cancer-essential/' },
       { name: T("p0cdda3"), goals: ['ter'], what: T("p3d8a94"), tissue: true, blood: true, sample: T("pef3433"), time: T("p49e459"), page: '/onkogenetika/analize/cancer-precision/#double-best' },
-      { name: 'Cancer Detect', goals: ['bez', 'pra'], what: T("p9d31b0"), tissue: false, blood: true, sample: T("p2f3d83"), time: T("p49e459"), page: '/onkogenetika/analize/cancer-detect/' },
-      { name: 'MRD praćenje', goals: ['pra'], what: T("pfb5663"), tissue: true, blood: true, sample: T("p3226bf"), time: T("pbbdc8d"), page: '/onkogenetika/analize/mrd-pracenje/' },
-      { name: 'Nasledni tumori, genetski panel', goals: ['nas'], what: T("p013f8b"), tissue: false, blood: true, sample: T("p4f97bb"), time: '[potvrditi]' },
-      { name: 'Cancer Neo', goals: ['imu'], what: T("p797ade"), tissue: true, blood: true, sample: T("pef3433"), time: T("p49e459"), page: '/onkogenetika/cancer-neo/' },
-      { name: 'Cancer Advice', goals: ['tum'], what: T("pd8e2e5"), tissue: false, blood: false, sample: T("p98b242"), time: T("p3b4eb3"), page: '/onkogenetika/analize/cancer-advice/' },
+      { name: T("p59e794"), goals: ['bez', 'pra'], what: T("p9d31b0"), tissue: false, blood: true, sample: T("p2f3d83"), time: T("p49e459"), page: '/onkogenetika/analize/cancer-detect/' },
+      { name: T("p113405"), goals: ['pra'], what: T("pfb5663"), tissue: true, blood: true, sample: T("p3226bf"), time: T("pbbdc8d"), page: '/onkogenetika/analize/mrd-pracenje/' },
+      { name: T("pecdd5c"), goals: ['nas'], what: T("p013f8b"), tissue: false, blood: true, sample: T("p4f97bb"), time: '[potvrditi]' },
+      { name: T("pc532da"), goals: ['imu'], what: T("p797ade"), tissue: true, blood: true, sample: T("pef3433"), time: T("p49e459"), page: '/onkogenetika/cancer-neo/' },
+      { name: T("pd5029e"), goals: ['tum'], what: T("pd8e2e5"), tissue: false, blood: false, sample: T("p98b242"), time: T("p3b4eb3"), page: '/onkogenetika/analize/cancer-advice/' },
       { name: T("p540201"), goals: ['ter'], what: T("p2e938b"), tissue: true, blood: false, sample: T("pbacf29"), time: '[potvrditi]' }
     ];
     const { goal, sample } = this.state;
     const bezKv = (x) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'dj');
     // Pretraga: bez kvačica, po delu reči (dojke = dojka), i po organima i vrsti analize
-    const KLJ = { 'Cancer Precision': T("p32f560"), 'Cancer Essential': T("p3c1b94"), 'Cancer Detect': T("p1c8124"), 'MRD praćenje': T("p5de565"), 'Cancer Neo': T("pb8ad0f"), 'Cancer Advice': T("pfb113b"), 'Nasledni tumori, genetski panel': T("p1d6f15") };
+    const KLJ = C.pojmovi;
     const reci = bezKv(this.state.query).split(/[^a-z0-9]+/).filter(Boolean).map((x) => x.length > 4 ? x.slice(0, -1) : x);
     const pogodak = (d) => { const h = bezKv(d.name + ' ' + d.what + ' ' + d.sample + ' ' + d.goals.map((g) => goalName[g]).join(' ') + ' ' + (KLJ[d.name] || '')).split(/[^a-z0-9]+/); return reci.every((x) => h.some((y) => y.startsWith(x))); };
     const shown = data.filter((d) =>

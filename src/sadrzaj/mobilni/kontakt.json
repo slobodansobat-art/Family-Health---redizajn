@@ -10,8 +10,8 @@
       "tekst": "Prvi razgovor je besplatan. Odgovaramo istog radnog dana."
     },
     {
-      "id": "t803960",
-      "tekst": "Pozovite, radnim danima 8–16 h"
+      "id": "te13709",
+      "tekst": "Pozovite, radnim danima {radnoVremeSati}"
     },
     {
       "id": "tb2e91f",
@@ -86,8 +86,8 @@
       "tekst": "Radnim danom"
     },
     {
-      "id": "t753264",
-      "tekst": "8–16 h"
+      "id": "t35aeb7",
+      "tekst": "{radnoVremeSati}"
     },
     {
       "id": "tfd5a09",
@@ -114,8 +114,8 @@
       "tekst": "Statična slika mape, bez kolačića [slika: dodati]"
     },
     {
-      "id": "t1c1b9b",
-      "tekst": "Vladimira Popovića 6 · Otvorite u mapama →"
+      "id": "t6acfd6",
+      "tekst": "{adresa} · Otvorite u mapama →"
     },
     {
       "id": "t7a999f",
@@ -126,12 +126,12 @@
       "tekst": "Direktna linija i uput za lekare"
     },
     {
-      "id": "te2c436",
-      "tekst": "Vladimira Popovića 6, Novi Beograd"
+      "id": "td9c633",
+      "tekst": "{adresa}, {mesto}"
     },
     {
-      "id": "tc6bd00",
-      "tekst": "Radnim danima 8–16 h"
+      "id": "t3b29eb",
+      "tekst": "{radnoVreme}"
     },
     {
       "id": "tb7ed50",

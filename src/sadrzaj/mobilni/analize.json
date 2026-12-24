@@ -130,12 +130,12 @@
       "tekst": "Radije pišete? Javite se na Viber"
     },
     {
-      "id": "te2c436",
-      "tekst": "Vladimira Popovića 6, Novi Beograd"
+      "id": "td9c633",
+      "tekst": "{adresa}, {mesto}"
     },
     {
-      "id": "tc6bd00",
-      "tekst": "Radnim danima 8–16 h"
+      "id": "t3b29eb",
+      "tekst": "{radnoVreme}"
     },
     {
       "id": "tb2e91f",
@@ -250,6 +250,10 @@
       "tekst": "Tumačenje nalaza"
     },
     {
+      "id": "p6aa93d",
+      "tekst": "Cancer Precision"
+    },
+    {
       "id": "p2cb6b7",
       "tekst": "Široka analiza tumora: 781 gen, fuzije, TMB, MSI i HRD, za izbor ciljane terapije."
     },
@@ -260,6 +264,10 @@
     {
       "id": "p49e459",
       "tekst": "4–6 nedelja"
+    },
+    {
+      "id": "pcb80e3",
+      "tekst": "Cancer Essential"
     },
     {
       "id": "p2392ab",
@@ -282,12 +290,20 @@
       "tekst": "Cancer Precision i tečna biopsija iz krvi zajedno: profil tumora iz tkiva i dodatni uvid iz krvi."
     },
     {
+      "id": "p59e794",
+      "tekst": "Cancer Detect"
+    },
+    {
       "id": "p9d31b0",
       "tekst": "Tečna biopsija: genetske promene tumora iz uzorka krvi, bez nove biopsije, i praćenje tokom lečenja."
     },
     {
       "id": "p2f3d83",
       "tekst": "Krv, 3 epruvete"
+    },
+    {
+      "id": "p113405",
+      "tekst": "MRD praćenje"
     },
     {
       "id": "pfb5663",
@@ -302,6 +318,10 @@
       "tekst": "kontrola na 3–6 meseci"
     },
     {
+      "id": "pecdd5c",
+      "tekst": "Nasledni tumori, genetski panel"
+    },
+    {
       "id": "p013f8b",
       "tekst": "Proverava da li postoji nasledna sklonost ka tumorima, važno i za ostale članove porodice."
     },
@@ -310,8 +330,16 @@
       "tekst": "Krv"
     },
     {
+      "id": "pc532da",
+      "tekst": "Cancer Neo"
+    },
+    {
       "id": "p797ade",
       "tekst": "Premium usluga: analiza egzoma tumora i izbor peptida za personalizovanu peptidnu terapiju."
+    },
+    {
+      "id": "pd5029e",
+      "tekst": "Cancer Advice"
     },
     {
       "id": "pd8e2e5",
@@ -336,34 +364,6 @@
     {
       "id": "pbacf29",
       "tekst": "Preseci tkiva"
-    },
-    {
-      "id": "p32f560",
-      "tekst": "rak tumor karcinom metastaze dojka pluca debelo debelog crevo kolorektalni prostata jajnik zeludac zeluca pankreas stitna stitasta zlezda melanom koza gliom mozak mozga ciljana terapija lek"
-    },
-    {
-      "id": "p3c1b94",
-      "tekst": "rak tumor karcinom dojka pluca debelo debelog crevo kolorektalni prostata jajnik zeludac zeluca pankreas stitna stitasta zlezda melanom koza gliom mozak mozga ciljana terapija lek"
-    },
-    {
-      "id": "p1c8124",
-      "tekst": "rak tumor karcinom dojka pluca debelo debelog crevo kolorektalni prostata tecna biopsija krv bez biopsije"
-    },
-    {
-      "id": "p5de565",
-      "tekst": "povratak recidiv kontrola posle operacije"
-    },
-    {
-      "id": "pb8ad0f",
-      "tekst": "peptidi neoantigeni imuni sistem premium"
-    },
-    {
-      "id": "pfb113b",
-      "tekst": "konzilijum drugo misljenje tumacenje onkolog"
-    },
-    {
-      "id": "p1d6f15",
-      "tekst": "brca nasledni porodica rak dojka jajnik"
     },
     {
       "id": "p2a75d6",

@@ -127,7 +127,7 @@
 .lp-faza--istaknuta .lp-faza__tacka { width: var(--lp-red); height: var(--lp-red); border: 0; background: var(--ljubicasta-600); color: var(--bela); display: flex; align-items: center; justify-content: center; }
 .lp-faza--istaknuta .lp-faza__naziv { font-size: 26px; line-height: 1.1; color: var(--ljubicasta-600); }
 .lp-faza--istaknuta .lp-faza__opis { color: var(--ljubicasta-800); font-weight: 500; }
-.lp-faza--istaknuta ~ .lp-faza { opacity: .6; }
+.lp-faza--istaknuta ~ .lp-faza { opacity: .85; }
 .lp-faza--istaknuta ~ .lp-faza .lp-faza__tacka { border: 0; background: var(--linija); }
 
 /* --- PRIČA (prva transplantacija 1988, link ka blogu) ---------------------- */

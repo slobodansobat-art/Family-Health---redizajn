@@ -11,7 +11,7 @@ class Strana extends Osnova {
     const target = w < 15 ? { t: T("pa36d6f"), s: w < 10 ? T("p6eacaa") : T("pd5d418"), h: '#testovi' }
       : w < 22 ? { t: T("p0c203f"), s: T("pd72abf"), h: '#skola' }
       : w < 38 ? { t: T("p7cd5a1"), s: T("pc77444"), h: '#maticne' }
-      : { t: T("pdc1d02"), s: T("p3c5d06"), h: 'tel:+381114387752' };
+      : { t: T("pdc1d02"), s: T("p3c5d06"), h: 'tel:' + C.telefonLink };
     const data = [
       { fam: T("p24505c"), name: T("pe644f1"), price: C.cenaTrio, kratko: T("p9973b2"), desc: T("p5aefa4") },
       { fam: T("p24505c"), name: T("p3ffda0"), price: C.cenaKvartet, kratko: T("p3753d8"), desc: T("p5fc703") },
@@ -78,7 +78,7 @@ class Strana extends Osnova {
       vSeg: [0, 1, 2, 3].map((i) => ({ bg: i <= st ? '#662D91' : '#E6E0EE' })),
       izb: odg.izb, imaIzb: !!odg.izb,
       vKreni: () => this.setState({ step: 0 }, fok), vNazad: () => this.setState({ step: st - 1 }, fok), vDalje: () => this.setState({ step: 3 }, fok),
-      vReset: () => this.setState({ step: 0, hrom: [], hromNe: false, svi: false, oBebe: null, oGod: null, oDabl: null, oPrio: null }),
+      vReset: () => this.setState({ step: 0, hrom: [], hromNe: false, svi: false, oBebe: null, oGod: null, oDabl: null, oPrio: null }, fok),
       vHrom: cur.key === 'oDabl' && odg.oDabl === 'odst', hGlavni: ['13', '18', '21'].map(hb), hOstali: ostali.map(hb), hSvi: odg.svi,
       hNe: { label: T("p447ec1"), ...boja(odg.hromNe), pick: () => this.setState({ hromNe: !odg.hromNe, hrom: [] }) },
       hDrugi: { label: T("p08f578"), ...boja(odg.svi), pick: () => this.setState({ svi: !odg.svi }) }

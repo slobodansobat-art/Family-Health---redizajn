@@ -25,6 +25,6 @@
       </li>
       {%- endfor %}
     </ul>
-    <p class="zm-napomena samo-desktop">{{ d.napomena }}</p>
+    {% if d.napomena %}<p class="zm-napomena samo-desktop">{{ d.napomena }}</p>{% endif %}
   </div>
 </section>

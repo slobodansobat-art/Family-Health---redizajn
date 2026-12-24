@@ -32,7 +32,7 @@ Nekada može zaista biti teško pri odlučivanju i selekciji stvari potrebnih za
 
 U daljem tekstu saznajte **kada** je najbolje spakovati torbu, kao i **šta** će vam biti najpotrebnije tokom dana u porodilištu.
 
-[![](/assets/slike/blog/torba-za-porodiliste-1.webp)](/maticne-celije/)
+[![Sve o čuvanju matičnih ćelija](/assets/slike/blog/torba-za-porodiliste-1.webp)](/maticne-celije/)
 
 ## Kada spakovati torbu za porodilište?
 Možda vam se čini da je nekoliko nedelja pre termina prerano za pakovanje torbe. Prosto ne biste želeli da torbu preskačete i da se o nju saplićete narednih mesec dana.

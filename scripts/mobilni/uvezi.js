@@ -32,11 +32,12 @@ function klasaZa(dekl) {
 const OZNAKE = [
   [/011 43 87 752/g, "{telefon}"], [/062 553 443/g, "{mobilni}"], [/062 554 860/g, "{telefonLekari}"],
   [/062 554 994/g, "{telefonGinekolozi}"], [/info@familyhealth\.rs/g, "{email}"],
+  [/Vladimira Popovića 6/g, "{adresa}"], [/Novi Beograd/g, "{mesto}"], [/Radnim danima 8–16[ \u00a0]h/g, "{radnoVreme}"], [/^8–16[ \u00a0]h$/, "{radnoVremeSati}"], [/(?<=danima )8–16[ \u00a0]h/g, "{radnoVremeSati}"],
 ];
 const CENE = [
   [/(?<![\d.,])490[ \u00a0]€/g, "{cenaTrio}"], [/(?<![\d.,])590[ \u00a0]€/g, "{cenaKvartet}"], [/(?<![\d.,])690[ \u00a0]€/g, "{cenaPlus}"],
   [/(?<![\d.,])790[ \u00a0]€/g, "{cenaSymphony}"], [/(?<![\d.,])1\.980[ \u00a0]€/g, "{cenaMaticne}"],
-  [/(?<![\d.,])165[ \u00a0]€/g, "{rataMaticne}"], [/(?<![\d.,])1\.680[ \u00a0]€/g, "{cenaMaticnePopust}"], [/(?<![\d.,])140[ \u00a0]€/g, "{rataMaticnePopust}"],
+  [/263,33[ \u00a0]€/g, "{rataSymphony}"], [/(?<![\d.,])165[ \u00a0]€/g, "{rataMaticne}"], [/(?<![\d.,])1\.680[ \u00a0]€/g, "{cenaMaticnePopust}"], [/(?<![\d.,])140[ \u00a0]€/g, "{rataMaticnePopust}"],
   [/Ušteda 600[ \u00a0]€/g, "{ustedaAkcija}"], [/(?<![\d.,])1\.380[ \u00a0]€/g, "{cenaAkcija}"], [/(?<![\d.,])120[ \u00a0]€/g, "{cenaSet}"],
   [/((?:popusta? od|štedite|−)[ \u00a0]?)300[ \u00a0]€/g, "$1{popustPrenatalni}"], [/(\+|doplaćuje[ \u00a0])300[ \u00a0]€/g, "$1{cenaToti}"],
 ];
@@ -90,6 +91,7 @@ function uvezi(strana) {
     if (strana.meni && ime === "a" && at.href === "{{ nazad }}") {
       ime = "button"; delete at.href; at = { type: "button", "data-zatvori-meni": "", ...at, style: at.style + "; padding: 0; cursor: pointer" + (/border:/.test(at.style) ? "" : "; border: 0") };
     }
+    if (at.type === "checkbox" && at.name) at = { ...at, value: "da" };
     if (ime === "main") at = { id: "sadrzaj", tabindex: "-1", ...at };
     if (ime === "form") {
       if (!forma) throw new Error("Forma bez imena: " + board);
