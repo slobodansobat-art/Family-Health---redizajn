@@ -1,4 +1,4 @@
-{#- CANCER NEO · "Zašto je drugačija": tri kartice sa rednim brojem
+{#- CANCER NEO · "Zašto je drugačija": tri stuba sa tankom linijom
     Sadržaj: stranice.cancerNeo.zasto   ·   Stil: css/stranice/cancer-neo.css (ZAŠTO) -#}
 {%- set d = stranice.cancerNeo.zasto -%}
 <section class="neo-zasto" aria-labelledby="neo-zasto-naslov">
@@ -13,7 +13,6 @@
     <ol class="neo-zasto__kartice">
       {%- for k in d.kartice %}
       <li class="neo-zasto__kartica">
-        <span class="neo-zasto__broj" aria-hidden="true">{{ "0" + loop.index if loop.index < 10 else loop.index }}</span>
         <h3 class="neo-zasto__naslov">{{ k.naslov }}</h3>
         <p class="neo-zasto__tekst">{{ k.tekst }}</p>
       </li>

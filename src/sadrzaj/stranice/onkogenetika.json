@@ -115,46 +115,22 @@
       {
         "naslov": "Razgovor sa lekarom",
         "podnaslov": "Besplatno",
-        "glava": "Prvo razgovaramo o nalazu",
-        "tekst": "Zakažite konsultacije ili nas pozovite. Na razgovoru lekar pregleda vaše nalaze i predlaže analizu koja ima smisla za vaš slučaj, uz okvirnu cenu, pre bilo kakve obaveze.",
-        "cinjenice": [
-          "Konsultacije su besplatne",
-          "Javljamo se istog radnog dana"
-        ],
-        "ilustracija": "onkogenetika/razgovor"
+        "tekst": "Lekar pregleda vaše nalaze i predlaže analizu, uz okvirnu cenu, pre bilo kakve obaveze."
       },
       {
         "naslov": "Uzorak",
-        "podnaslov": "Nije potrebna nova biopsija",
-        "glava": "Tkivo iz patologije i krv",
-        "tekst": "Uzorak tumora preuzimate iz patologije bolnice u kojoj je rađena biopsija ili operacija i donosite ga nama. Objasnićemo vam tačno šta da tražite. Krv vadimo u ordinaciji ili kod vas kući.",
-        "cinjenice": [
-          "Uzorak donosite vi",
-          "Dolazak na kućnu adresu ne naplaćujemo"
-        ],
-        "ilustracija": "onkogenetika/uzorak"
+        "podnaslov": "Bez nove biopsije",
+        "tekst": "Tkivo tumora donosite iz patologije, a mi vam kažemo šta da tražite. Krv vadimo u ordinaciji ili kod vas kući, bez naplate dolaska."
       },
       {
         "naslov": "Analiza u Nemačkoj",
         "podnaslov": "Obično 3 do 6 nedelja",
-        "glava": "Sekvenciranje tumora i zdravog tkiva",
-        "tekst": "Uzorci putuju u laboratoriju CeGaT u Tibingenu, gde se porede tumorsko i zdravo tkivo.",
-        "cinjenice": [
-          "Transport organizujemo mi",
-          "Rezultat za 3 do 6 nedelja"
-        ],
-        "ilustracija": "onkogenetika/analiza"
+        "tekst": "Laboratorija CeGaT u Tibingenu poredi tumorsko i zdravo tkivo. Transport organizujemo mi."
       },
       {
         "naslov": "Izveštaj i preporuka",
         "podnaslov": "Za vas i vašeg onkologa",
-        "glava": "Predlog ciljane terapije",
-        "tekst": "Izveštaj za svaku relevantnu promenu navodi da li postoji ciljani lek ili klinička studija. Po želji ga tumači konzilijum nemačkih onkologa, zajedno sa vašim lekarom.",
-        "cinjenice": [
-          "Izveštaj dobija i vaš onkolog",
-          "Po želji: Cancer Advice"
-        ],
-        "ilustracija": "onkogenetika/izvestaj"
+        "tekst": "Navodi da li za promenu postoji ciljani lek ili klinička studija. Po želji ga tumači konzilijum nemačkih onkologa."
       }
     ],
     "napomena": "Cena zavisi od vrste analize i panela. Okvirnu cenu dobijate na besplatnim konsultacijama, pre nego što se za bilo šta odlučite."

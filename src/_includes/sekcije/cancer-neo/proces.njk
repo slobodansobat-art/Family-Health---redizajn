@@ -17,14 +17,9 @@
     <ol class="neo-proces__koraci">
       {%- for k in d.koraci %}
       <li class="neo-proces__korak">
-        <span class="neo-proces__broj">{{ loop.index }}</span>
-        <div class="neo-proces__sadrzaj">
-          <div class="neo-proces__naslovi">
-            <h3 class="neo-proces__naslov">{{ k.naslov }}</h3>
-            <span class="neo-proces__oznaka">{{ k.oznaka }}</span>
-          </div>
-          <p class="neo-proces__tekst">{{ k.tekst }}</p>
-        </div>
+        <p class="neo-proces__oznaka">{{ k.oznaka }}</p>
+        <h3 class="neo-proces__naslov">{{ k.naslov }}</h3>
+        <p class="neo-proces__tekst">{{ k.tekst }}</p>
       </li>
       {%- endfor %}
     </ol>

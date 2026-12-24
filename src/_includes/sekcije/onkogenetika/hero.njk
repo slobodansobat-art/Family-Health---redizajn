@@ -1,8 +1,8 @@
-{#- ONKOGENETIKA · hero sa animiranom mrežom
+{#- ONKOGENETIKA · hero sa animiranom mrežom (crtež: js/stranice/onko-mreza.js)
     Sadržaj: stranice.onkogenetika.hero   ·   Stil: css/stranice/onkogenetika.css (.onko-hero) -#}
 {%- set d = stranice.onkogenetika.hero -%}
 <section class="onko-hero" aria-labelledby="onko-hero-naslov">
-  <div class="onko-hero__mreza" data-mreza-ponovo>{% onkoMreza "onkogenetika" %}</div>
+  <div class="onko-hero__mreza" aria-hidden="true"><canvas data-onko-mreza></canvas></div>
   <div class="kontejner onko-hero__unutra">
     <p class="onko-hero__nadnaslov">{{ d.nadnaslov }}</p>
     <h1 id="onko-hero-naslov" class="naslov-xl onko-hero__naslov">{{ d.naslov }}</h1>

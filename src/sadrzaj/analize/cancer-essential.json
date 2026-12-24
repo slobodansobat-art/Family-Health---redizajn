@@ -159,45 +159,17 @@
       },
       "koraci": {
         "naslov": "Šta je potrebno od vas",
-        "stavke": [
-          {
-            "naslov": "Konsultacije",
-            "podnaslov": "Besplatno",
-            "glava": "Prvo razgovaramo o nalazu",
-            "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu.",
-            "cinjenice": [
-              "Bez obaveze",
-              "Javljamo se istog radnog dana"
-            ],
-            "ilustracija": "analiza/nalaz"
-          },
-          {
-            "naslov": "Tkivo iz bolnice",
-            "podnaslov": "Donosite ga vi",
-            "glava": "Tkivo već postoji u patologiji",
-            "tekst": "Uzorak tumora čuva patologija bolnice u kojoj je rađena biopsija ili operacija. Preuzimate ga vi i donosite nama, a mi vam kažemo tačno šta da tražite.",
-            "cinjenice": [
-              "Nije potrebna nova biopsija",
-              "Uz uzorak: patohistološki nalaz"
-            ],
-            "ilustracija": "analiza/tkivo"
-          },
-          {
-            "naslov": "Izveštaj",
-            "podnaslov": "Za 3–4 nedelje",
-            "glava": "Izveštaj za vas i vašeg onkologa",
-            "tekst": "Izveštaj dobijate vi i vaš onkolog. Navodi pronađene promene i ciljane lekove za njih, a potpisuju ga dva nemačka onkologa.",
-            "cinjenice": [
-              "Ciljani lekovi za pronađene promene",
-              "Po želji: Cancer Advice konzilijum"
-            ],
-            "ilustracija": "analiza/izvestaj"
-          }
+        "viNaslov": "Vi donosite",
+        "vi": [
+          "Patohistološki nalaz i otpusnu listu",
+          "Tkivo tumora, koje čuva patologija bolnice. Kažemo vam tačno šta da tražite."
         ],
-        "poslednje": {
-          "tekst": "Zakažite konsultacije",
-          "link": "#kontakt"
-        }
+        "miNaslov": "Ostalo radimo mi",
+        "mi": [
+          "Besplatan razgovor sa lekarom, uz procenu i cenu",
+          "Uzorak šaljemo u laboratoriju u Nemačkoj",
+          "Izveštaj za 3 do 4 nedelje, sa potpisom dva nemačka onkologa"
+        ]
       },
       "cena": {
         "naslov": "Koliko košta?",

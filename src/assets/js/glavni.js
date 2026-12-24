@@ -247,31 +247,12 @@
     });
   }
 
-  /* --- Onko mreža: ponovo pokreni animaciju kad se sekcija pojavi --------- */
-  function pokreniMreze() {
-    if (!("IntersectionObserver" in window)) return;
-    var mreze = document.querySelectorAll("[data-mreza-ponovo]");
-    if (!mreze.length) return;
-    var vidjena = new WeakSet();
-    var posmatrac = new IntersectionObserver(function (unosi) {
-      unosi.forEach(function (u) {
-        if (!u.isIntersecting) return;
-        if (!vidjena.has(u.target)) { vidjena.add(u.target); return; }
-        u.target.classList.add("ponovo");
-        void u.target.offsetWidth; // prisilno osvežavanje da bi animacija krenula ispočetka
-        u.target.classList.remove("ponovo");
-      });
-    }, { threshold: 0.3 });
-    mreze.forEach(function (m) { posmatrac.observe(m); });
-  }
-
   function pokreni() {
     pokreniPadajuceMenije();
     pokreniMobilniMeni();
     pokreniKorake();
     pokreniTabove();
     pokreniFajlPolja();
-    pokreniMreze();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", pokreni);
   else pokreni();

@@ -1230,10 +1230,6 @@ collections:
                 label: Uvod
                 required: false
                 widget: text
-              - name: oznakaKoraka
-                label: Oznaka koraka
-                required: false
-                widget: string
               - name: koraci
                 label: Koraci
                 required: false
@@ -4936,27 +4932,10 @@ collections:
                     label: Podnaslov
                     required: false
                     widget: string
-                  - name: glava
-                    label: Glava
-                    required: false
-                    widget: string
                   - name: tekst
                     label: Tekst
                     required: false
                     widget: text
-                  - name: cinjenice
-                    label: Činjenice
-                    required: false
-                    widget: list
-                    label_singular: stavku
-                    field:
-                      name: stavka
-                      label: Stavka
-                      widget: string
-                  - name: ilustracija
-                    label: Ilustracija
-                    required: false
-                    widget: string
               - name: napomena
                 label: Napomena
                 required: false
@@ -8669,57 +8648,32 @@ collections:
                     label: Naslov
                     required: false
                     widget: string
-                  - name: stavke
-                    label: Stavke
+                  - name: viNaslov
+                    label: Vi Naslov
+                    required: false
+                    widget: string
+                  - name: vi
+                    label: Vi
                     required: false
                     widget: list
                     label_singular: stavku
-                    collapsed: true
-                    summary: "{{fields.naslov}}"
-                    fields:
-                      - name: naslov
-                        label: Naslov
-                        required: false
-                        widget: string
-                      - name: podnaslov
-                        label: Podnaslov
-                        required: false
-                        widget: string
-                      - name: glava
-                        label: Glava
-                        required: false
-                        widget: string
-                      - name: tekst
-                        label: Tekst
-                        required: false
-                        widget: text
-                      - name: cinjenice
-                        label: Činjenice
-                        required: false
-                        widget: list
-                        label_singular: stavku
-                        field:
-                          name: stavka
-                          label: Stavka
-                          widget: string
-                      - name: ilustracija
-                        label: Ilustracija
-                        required: false
-                        widget: string
-                  - name: poslednje
-                    label: Poslednje
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
+                  - name: miNaslov
+                    label: Mi Naslov
                     required: false
-                    widget: object
-                    collapsed: true
-                    fields:
-                      - name: tekst
-                        label: Tekst
-                        required: false
-                        widget: string
-                      - name: link
-                        label: Link
-                        required: false
-                        widget: string
+                    widget: string
+                  - name: mi
+                    label: Mi
+                    required: false
+                    widget: list
+                    label_singular: stavku
+                    field:
+                      name: stavka
+                      label: Stavka
+                      widget: string
               - name: cena
                 label: Cena
                 required: false

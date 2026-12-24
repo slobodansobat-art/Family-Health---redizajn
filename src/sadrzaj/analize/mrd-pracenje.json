@@ -150,56 +150,18 @@
       },
       "koraci": {
         "naslov": "Šta je potrebno od vas",
-        "stavke": [
-          {
-            "naslov": "Konsultacije",
-            "podnaslov": "Besplatno",
-            "glava": "Prvo razgovaramo o nalazu",
-            "tekst": "Zakažite konsultacije i ponesite patohistološki nalaz i otpusnu listu. Lekar procenjuje da li analiza ima smisla i predlaže cenu.",
-            "cinjenice": [
-              "Bez obaveze",
-              "Javljamo se istog radnog dana"
-            ],
-            "ilustracija": "analiza/nalaz"
-          },
-          {
-            "naslov": "Tkivo iz bolnice",
-            "podnaslov": "Donosite ga vi",
-            "glava": "Tkivo već postoji u patologiji",
-            "tekst": "Uzorak tumora čuva patologija bolnice u kojoj je rađena biopsija ili operacija. Preuzimate ga vi i donosite nama, a mi vam kažemo tačno šta da tražite.",
-            "cinjenice": [
-              "Nije potrebna nova biopsija",
-              "Uz uzorak: patohistološki nalaz"
-            ],
-            "ilustracija": "analiza/tkivo"
-          },
-          {
-            "naslov": "Vađenje krvi",
-            "podnaslov": "U ordinaciji ili kod kuće",
-            "glava": "Krv za otisak i za svaku kontrolu",
-            "tekst": "Uz tkivo, za otisak je potrebna i krv. Na svakoj sledećoj kontroli dovoljan je samo uzorak krvi, bez biopsije.",
-            "cinjenice": [
-              "Bez ponovne biopsije",
-              "Dolazak na kućnu adresu ne naplaćujemo"
-            ],
-            "ilustracija": "analiza/krv"
-          },
-          {
-            "naslov": "Kontrole",
-            "podnaslov": "Na 3–6 meseci",
-            "glava": "Rezultati kroz vreme",
-            "tekst": "Posle svake kontrole izveštaj dobijate vi i vaš onkolog. Rezultati se prikazuju grafički, pa se vidi kako se nalaz menja.",
-            "cinjenice": [
-              "Grafički prikaz svih kontrola",
-              "Samo uzorak krvi"
-            ],
-            "ilustracija": "analiza/grafikon"
-          }
+        "viNaslov": "Vi donosite",
+        "vi": [
+          "Patohistološki nalaz i otpusnu listu",
+          "Tkivo tumora, koje čuva patologija bolnice. Kažemo vam tačno šta da tražite."
         ],
-        "poslednje": {
-          "tekst": "Zakažite konsultacije",
-          "link": "#kontakt"
-        }
+        "miNaslov": "Ostalo radimo mi",
+        "mi": [
+          "Besplatan razgovor sa lekarom, uz procenu i cenu",
+          "Krv za otisak i za svaku kontrolu vadimo u ordinaciji ili kod vas kući",
+          "Uzorke šaljemo u laboratoriju u Nemačkoj",
+          "Kontrole na 3 do 6 meseci, sa grafičkim prikazom svih rezultata"
+        ]
       },
       "cena": {
         "naslov": "Koliko košta?",

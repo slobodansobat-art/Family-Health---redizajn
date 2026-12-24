@@ -181,45 +181,17 @@
       },
       "koraci": {
         "naslov": "Šta je potrebno od vas",
-        "stavke": [
-          {
-            "naslov": "Konsultacije",
-            "podnaslov": "Besplatno",
-            "glava": "Prvo razgovaramo o nalazima",
-            "tekst": "Zakažite konsultacije i ponesite nalaze koje imate. Naš lekar procenjuje da li konzilijum ima smisla i predlaže cenu.",
-            "cinjenice": [
-              "Bez obaveze",
-              "Novi uzorak nije potreban"
-            ],
-            "ilustracija": "analiza/nalaz"
-          },
-          {
-            "naslov": "Video poziv",
-            "podnaslov": "Naš lekar prevodi",
-            "glava": "Razgovor sa konzilijumom",
-            "tekst": "Sa nemačkim onkolozima razgovarate preko video poziva. Razgovor je na engleskom, a naš lekar ga vodi i prevodi.",
-            "cinjenice": [
-              "Na engleskom, uz prevod",
-              "Nalaze ne šaljete sami"
-            ],
-            "ilustracija": "analiza/video"
-          },
-          {
-            "naslov": "Izveštaj",
-            "podnaslov": "Za 2 nedelje",
-            "glava": "Preporuka za vašeg onkologa",
-            "tekst": "Pisani izveštaj, na engleskom, dobijate vi i vaš onkolog. Sadrži moguće terapije, obrazloženje i odgovarajuće kliničke studije.",
-            "cinjenice": [
-              "Standardne i dodatne opcije",
-              "Kliničke studije za vaš slučaj"
-            ],
-            "ilustracija": "analiza/izvestaj"
-          }
+        "viNaslov": "Vi donosite",
+        "vi": [
+          "Nalaze koje već imate. Novi uzorak nije potreban."
         ],
-        "poslednje": {
-          "tekst": "Zakažite konsultacije",
-          "link": "#kontakt"
-        }
+        "miNaslov": "Ostalo radimo mi",
+        "mi": [
+          "Besplatan razgovor sa lekarom, uz procenu i cenu",
+          "Nalaze pripremamo za konzilijum, vi ništa ne šaljete",
+          "Video poziv sa nemačkim onkolozima vodi i prevodi naš lekar",
+          "Pisani izveštaj za 2 nedelje, na engleskom"
+        ]
       },
       "cena": {
         "naslov": "Koliko košta?",

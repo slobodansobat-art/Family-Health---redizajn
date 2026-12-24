@@ -1,8 +1,7 @@
 {#- ANALIZA · panel "Za pacijente": objašnjenje + dijagram, koraci, cena
     Sadržaj: analiza.stranica.zaPacijente (dijagram.vrsta: krv, paneli, konzilijum ili bez = poređenje tkiva; prednosti = tri kartice)
-    Koraci: makro "koraci" (makroi/komponente.njk), ilustracije u ilustracije/analiza/
+    "Šta je potrebno od vas": koraci.vi (šta donosi pacijent) i koraci.mi (šta radimo mi)
     Stil: css/stranice/analiza.css (.analiza-objasnjenje, .analiza-koraci, .analiza-cena) -#}
-{%- from "makroi/komponente.njk" import koraci with context -%}
 {%- if imaPacijente -%}
 {%- set p = P -%}
 {#- Panel NIJE skriven u HTML-u: bez JS-a su vidljiva oba panela.
@@ -35,14 +34,13 @@
   </section>
   {%- endif %}
 
-  {#- Šta analiza donosi: tri kratke kartice (iz materijala firme) #}
+  {#- Šta analiza donosi: tri stuba sa tankom linijom (iz materijala firme) #}
   {%- if imaPrednosti %}
   <section class="kontejner analiza-prednosti" aria-labelledby="analiza-prednosti-naslov">
     <h2 id="analiza-prednosti-naslov" class="analiza__h2 analiza-prednosti__naslov">{{ p.prednosti.naslov }}</h2>
     <ul class="analiza-prednosti__lista">
       {%- for st in p.prednosti.stavke %}
       <li class="analiza-prednosti__stavka">
-        <span class="analiza-prednosti__broj" aria-hidden="true">{{ "0" + loop.index }}</span>
         <h3 class="analiza-prednosti__ime">{{ st.naslov }}</h3>
         <p>{{ st.tekst }}</p>
       </li>
@@ -51,11 +49,20 @@
   </section>
   {%- endif %}
 
-  {#- Šta je potrebno od vas (koraci) #}
+  {#- Šta je potrebno od vas: levo šta donosi pacijent, desno šta radimo mi #}
   {%- if imaKorake %}
   <section class="kontejner analiza-koraci" aria-labelledby="analiza-koraci-naslov">
     <h2 id="analiza-koraci-naslov" class="analiza__h2 analiza-koraci__naslov">{{ p.koraci.naslov }}</h2>
-    {{ koraci("analiza-koraci", p.koraci.stavke, "ljubicasta", p.koraci.poslednje if p.koraci.poslednje.tekst else null) }}
+    <div class="analiza-podela">
+      <div class="analiza-podela__vi">
+        <h3 class="analiza-podela__naslov">{{ p.koraci.viNaslov }}</h3>
+        <ul>{% for st in p.koraci.vi %}<li>{{ st }}</li>{% endfor %}</ul>
+      </div>
+      <div class="analiza-podela__mi">
+        <h3 class="analiza-podela__naslov">{{ p.koraci.miNaslov }}</h3>
+        <ul>{% for st in p.koraci.mi %}<li>{{ st }}</li>{% endfor %}</ul>
+      </div>
+    </div>
   </section>
   {%- endif %}
 

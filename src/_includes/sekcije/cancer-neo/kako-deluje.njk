@@ -13,7 +13,6 @@
       {%- for s in d.koraci %}
       <li class="neo-deluje__korak">
         <div class="neo-deluje__slika">{% include "ilustracije/" + s.ilustracija + ".njk" ignore missing %}</div>
-        <p class="neo-deluje__oznaka">{{ d.oznakaKoraka }} {{ loop.index }}</p>
         <h3 class="neo-deluje__naslov">{{ s.naslov }}</h3>
         <p class="neo-deluje__tekst">{{ s.tekst }}</p>
       </li>

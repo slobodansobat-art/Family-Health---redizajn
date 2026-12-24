@@ -1,12 +1,23 @@
-{#- ONKOGENETIKA · kako izgleda proces (zajednički makro "koraci", tema ljubičasta)
-    Sadržaj: stranice.onkogenetika.proces   ·   Ilustracije: _includes/ilustracije/onkogenetika/
-    Stil: css/komponente/koraci.css + css/stranice/onkogenetika.css (.onko-proces) -#}
+{#- ONKOGENETIKA · kako izgleda proces: linija sa tačkama, bez brojeva
+    Desktop: četiri kolone na jednoj liniji. Mobilni: linija ide nadole.
+    Sadržaj: stranice.onkogenetika.proces (podnaslov = kratka oznaka iznad naslova)
+    Stil: css/stranice/onkogenetika.css (.onko-proces) -#}
 {%- set d = stranice.onkogenetika.proces -%}
-{%- from "makroi/komponente.njk" import koraci with context -%}
 <section id="proces" class="onko-proces" aria-labelledby="onko-proces-naslov">
   <div class="kontejner">
     <h2 id="onko-proces-naslov" class="naslov-m onko-proces__naslov">{{ d.naslov }}</h2>
-    {{ koraci("onko-koraci", d.koraci, "ljubicasta", d.poslednjeDugme) }}
-    <p class="onko-proces__napomena">{{ d.napomena }}</p>
+    <ol class="onko-put">
+      {%- for k in d.koraci %}
+      <li class="onko-put__korak">
+        <p class="onko-put__oznaka">{{ k.podnaslov }}</p>
+        <h3 class="onko-put__naslov">{{ k.naslov }}</h3>
+        <p class="onko-put__tekst">{{ k.tekst }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+    <div class="onko-proces__napomena">
+      <p>{{ d.napomena }}</p>
+      {%- if d.poslednjeDugme.tekst %}<a href="{{ d.poslednjeDugme.link }}" class="dugme">{{ d.poslednjeDugme.tekst }}</a>{% endif %}
+    </div>
   </div>
 </section>

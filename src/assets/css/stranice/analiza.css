@@ -53,15 +53,15 @@
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px;
   padding-block: 14px;
 }
-.analiza-prekidac__tabovi { display: flex; padding: 4px; background: var(--ljubicasta-50); border-radius: 999px; }
+.analiza-prekidac__tabovi { display: flex; gap: 32px; }
 .analiza-prekidac__tab {
-  padding: 10px 22px; border: 0; border-radius: 999px;
-  background: transparent; color: var(--ljubicasta-650);
-  font-size: 15px; font-weight: 600; line-height: 1.4;
-  transition: background .25s ease, color .25s ease;
+  padding: 10px 0; border: 0; border-bottom: 2px solid transparent;
+  background: transparent; color: var(--tekst-blag);
+  font-size: 15px; font-weight: 500; line-height: 1.4;
+  transition: border-color .25s ease, color .25s ease;
 }
 .analiza-prekidac__tab:hover { color: var(--ljubicasta-800); }
-.analiza-prekidac__tab[aria-selected="true"] { background: var(--ljubicasta-600); color: var(--bela); }
+.analiza-prekidac__tab[aria-selected="true"] { border-bottom-color: var(--ljubicasta-600); color: var(--ljubicasta-600); }
 .analiza-prekidac__dugme { padding: 11px 20px; }
 
 /* --- Panel ZA LEKARE ------------------------------------------------------- */
@@ -165,10 +165,9 @@
 /* Šta analiza donosi: tri kartice */
 .analiza-prednosti { padding-block: 40px 20px; }
 .analiza-prednosti__naslov { margin-bottom: 28px; font-size: 36px; }
-.analiza-prednosti__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; list-style: none; }
-.analiza-prednosti__stavka { padding: 28px; border-radius: var(--zaobljenje); background: var(--ljubicasta-50); }
-.analiza-prednosti__broj { display: block; margin-bottom: 14px; font-family: var(--font-naslov); font-size: 28px; line-height: 1; color: var(--ljubicasta-500); }
-.analiza-prednosti__ime { margin-bottom: 8px; font-family: var(--font-tekst); font-size: 18px; font-weight: 600; color: var(--ljubicasta-800); }
+.analiza-prednosti__lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; list-style: none; }
+.analiza-prednosti__stavka { padding-top: 22px; border-top: 1px solid var(--ljubicasta-200); }
+.analiza-prednosti__ime { margin-bottom: 8px; font-family: var(--font-naslov); font-size: 27px; font-weight: 400; line-height: 1.2; color: var(--ljubicasta-600); }
 .analiza-prednosti__stavka p { color: var(--tekst-blag); }
 @media (max-width: 599px) {
   .analiza-dijagram--siroki { display: none; }
@@ -178,6 +177,15 @@
 /* Koraci (makro "koraci"; ovde samo razmak i boja ilustracije krvi) */
 .analiza-koraci { padding-block: 60px; }
 .analiza-koraci__naslov { margin-bottom: 32px; font-size: 36px; }
+.analiza-podela { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); border-radius: 32px; background: var(--ljubicasta-50); overflow: hidden; }
+.analiza-podela__vi, .analiza-podela__mi { padding: 36px 40px 28px; }
+.analiza-podela__vi { color: var(--ljubicasta-800); }
+.analiza-podela__mi { border-radius: 32px; background: var(--ljubicasta-800); color: var(--bela); }
+.analiza-podela__naslov { margin-bottom: 16px; font-family: var(--font-naslov); font-size: 30px; line-height: 1.15; }
+.analiza-podela__vi .analiza-podela__naslov { color: var(--ljubicasta-600); }
+.analiza-podela ul { list-style: none; }
+.analiza-podela li { padding: 14px 0; border-top: 1px solid var(--ljubicasta-200); }
+.analiza-podela__mi li { border-top-color: rgba(255, 255, 255, .16); }
 .analiza-ilustracija-krv { fill: var(--crvena-600); }
 
 /* Koliko košta */
@@ -259,7 +267,8 @@
   /* Prekidač: tabovi preko cele širine, bez prilepljivanja i bez dugmeta (dugme je u donjoj traci) */
   .analiza-prekidac { position: static; }
   .analiza-prekidac__unutra { display: block; }
-  .analiza-prekidac__tab { flex: 1; min-height: 44px; padding: 0 10px; }
+  .analiza-prekidac__tabovi { gap: 24px; }
+  .analiza-prekidac__tab { min-height: 46px; padding: 0; }
   .analiza-prekidac__dugme { display: none; }
 
   /* Za lekare */
@@ -312,40 +321,17 @@
   /* Koraci na mobilnom (kao u skici): redovi sa linijama, opis u kartici ispod koraka */
   .analiza-koraci { padding-block: 30px 0; }
   .analiza-koraci__naslov { margin-bottom: 14px; font-size: 28px; }
-  .analiza-koraci .koraci__linija { display: none; }
-  .analiza-koraci .koraci__lista { border-bottom: 1px solid var(--linija); }
-  .analiza-koraci .koraci__stavka { border-top: 1px solid var(--linija); }
-  .analiza-koraci .koraci__dugme { padding: 14px 0; }
-  .analiza-koraci .koraci__broj { width: 40px; height: 40px; font-size: 16px; border-color: var(--ljubicasta-100); }
-  .analiza-koraci .je-otvoren .koraci__broj { border-color: var(--ljubicasta-600); }
-  .analiza-koraci .koraci__naslov { font-size: 21px; line-height: 1.2; color: var(--tekst-blag); }
-  .analiza-koraci .je-otvoren .koraci__naslov { color: var(--ljubicasta-800); }
-  .analiza-koraci .koraci__podnaslov { font-size: 14px; }
-  .analiza-koraci .koraci__lista .koraci__panel {
-    display: flex; flex-direction: column; gap: 10px;
-    margin: 0 0 16px; padding: 18px; border-radius: 22px; background: var(--ljubicasta-50);
-  }
-  .analiza-koraci .koraci__lista .koraci__sadrzaj { gap: 10px; flex-basis: auto; font-size: 15px; color: var(--tekst); }
-  .analiza-koraci .koraci__lista .koraci__oznaka { display: block; font-size: 13px; }
-  .analiza-koraci .koraci__lista .koraci__glava { display: block; font-size: 24px; }
-  .analiza-koraci .koraci__lista .koraci__cinjenice li { font-size: 15px; }
-  /* "Sledeći korak": dugme sa obrubom; tekst je aria-label iz makroa */
-  .analiza-koraci .koraci__lista .koraci__dalje {
-    display: inline-flex; align-self: flex-start; gap: 6px; width: auto; height: auto;
-    margin-top: 4px; padding: 11px 18px;
-    border: 1px solid var(--ljubicasta-600); background: var(--bela); color: var(--ljubicasta-600);
-    box-shadow: none; font-size: 15px; font-weight: 600; border-radius: 999px;
-  }
-  .analiza-koraci .koraci__lista .koraci__dalje::before { content: attr(aria-label); }
-  .analiza-koraci .koraci__lista .koraci__dalje svg { width: 16px; height: 16px; }
-  .analiza-koraci .koraci__lista .koraci__dalje:hover { transform: none; background: var(--ljubicasta-50); }
+  .analiza-podela { display: block; border-radius: 28px; }
+  .analiza-podela__vi, .analiza-podela__mi { padding: 18px 18px 10px; }
+  .analiza-podela__mi { border-radius: 28px 28px 0 0; }
+  .analiza-podela__naslov { margin-bottom: 8px; font-size: 23px; }
+  .analiza-podela li { padding: 11px 0; font-size: 15px; }
 
   .analiza-prednosti { padding-block: 28px 0; }
   .analiza-prednosti__naslov { margin-bottom: 14px; font-size: 28px; }
-  .analiza-prednosti__lista { grid-template-columns: 1fr; gap: 10px; }
-  .analiza-prednosti__stavka { padding: 18px 20px; border-radius: 20px; }
-  .analiza-prednosti__broj { margin-bottom: 8px; font-size: 22px; }
-  .analiza-prednosti__ime { font-size: 17px; }
+  .analiza-prednosti__lista { grid-template-columns: 1fr; gap: 0; border-bottom: 1px solid var(--linija); }
+  .analiza-prednosti__stavka { padding: 14px 0; border-top-color: var(--linija); }
+  .analiza-prednosti__ime { margin-bottom: 3px; font-size: 22px; }
   .analiza-prednosti__stavka p { font-size: 15px; }
 
   .analiza-opcija { padding-block: 26px 0; }
