@@ -40,7 +40,7 @@
       "linija": [
         { "period": "10. nedelja", "tekst": "Prenatalni test Harmony ili Symphony, od {cenaTrio}", "link": "/trudnoca-i-beba/#testovi", "prazanKrug": false },
         { "period": "Drugi trimestar", "tekst": "Besplatna škola za trudnice", "link": "/skola-za-trudnice/", "prazanKrug": true },
-        { "period": "Do 38. nedelje", "tekst": "Odluka o matičnim ćelijama: {cenaMaticne} ili 12 rata po {rataMaticne}", "link": "/maticne-celije/", "prazanKrug": false },
+        { "period": "Do 38. nedelje", "tekst": "Odluka o matičnim ćelijama: {cenaMaticne} ili {brojRata} rata po {rataMaticne}", "link": "/maticne-celije/", "prazanKrug": false },
         { "period": "Porođaj", "tekst": "Bezbolno prikupljanje krvi iz pupčanika", "link": "/maticne-celije/", "prazanKrug": false }
       ],
       "sklopljenoNadnaslov": "Trudnoća i beba",
@@ -48,7 +48,7 @@
       "linkoviMobilni": [
         { "tekst": "Harmony, od {cenaTrio}", "link": "/trudnoca-i-beba/harmony/" },
         { "tekst": "Symphony, svi hromozomi", "link": "/trudnoca-i-beba/symphony/" },
-        { "tekst": "Matične ćelije, {cenaMaticne} ili 12 rata", "link": "/maticne-celije/" },
+        { "tekst": "Matične ćelije, {cenaMaticne} ili {brojRata} rata", "link": "/maticne-celije/" },
         { "tekst": "Škola Zdravo mama, besplatna", "link": "/skola-za-trudnice/" }
       ]
     }

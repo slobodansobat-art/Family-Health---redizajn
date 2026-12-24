@@ -46,7 +46,7 @@ class Strana extends Osnova {
       { q: T("p8bc238"), big: T("p255e13"), cap: T("p7a403f"), a: T("p62aa76") },
       { q: T("pd02783"), big: 'HTA', cap: T("pe75a96"), a: T("p4c27e0") },
       { q: T("p89abd4"), big: T("p4997c2"), cap: T("p00c7ee"), a: T("pe8abf0") },
-      { q: T("p597855"), big: T("p9e67b2"), cap: T("pd47206"), a: T("p9869f5") }
+      { q: T("p597855"), big: T("pa0bef2"), cap: T("pd47206"), a: T("p7bd8bb") }
     ];
     const bq = this.state.bq, seen = this.state.seen;
     // "Pročitano" raste samo kada korisnik klikne na pitanje ili na "Sledeće pitanje"
@@ -66,7 +66,7 @@ class Strana extends Osnova {
       { when: T("pc8990b"), title: T("pe0c87c"), head: T("p61876e"), text: T("ped56b7"), facts: [T("p429173"), T("p9e5f1a")] },
       { when: T("paad6d6"), title: T("p0fd066"), head: T("pcdcea1"), text: T("p71bf2d"), facts: [T("padae4d"), T("p92e3b5")] },
       { when: T("p8da221"), title: T("p4a8a06"), head: T("pb96edd"), text: T("pf13b68"), facts: [T("p8a3ed7"), T("pea0e5a")] },
-      { when: T("pae5aa5"), title: T("p2fd41e"), head: T("pecf49f"), text: T("p525e6c"), facts: [T("p4302e7"), T("p8e00c5")] },
+      { when: T("pae5aa5"), title: T("p2fd41e"), head: T("pecf49f"), text: T("p525e6c"), facts: [T("p4302e7"), T("pb557ba")] },
       { when: T("p77a697"), title: T("p009843"), head: T("pcda53f"), text: T("p0a7085"), facts: [T("p672ad4"), T("pcce490")] }
     ];
     const si = this.state.step;

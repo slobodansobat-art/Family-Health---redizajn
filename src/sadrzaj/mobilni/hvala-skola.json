@@ -50,8 +50,8 @@
       "tekst": "Do 38. nedelje"
     },
     {
-      "id": "t4e55fa",
-      "tekst": "Matične ćelije, 12 rata po {rataMaticne}"
+      "id": "t1d4258",
+      "tekst": "Matične ćelije, {brojRata} rata po {rataMaticne}"
     },
     {
       "id": "t59ef30",

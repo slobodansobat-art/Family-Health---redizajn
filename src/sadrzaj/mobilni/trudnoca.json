@@ -154,8 +154,8 @@
       "tekst": "Krv iz pupčanika može da se sačuva samo tada. Prikupljanje je bezbolno, u svim porodilištima u Srbiji."
     },
     {
-      "id": "t3aae43",
-      "tekst": "12 rata po {rataMaticne}"
+      "id": "t88e422",
+      "tekst": "{brojRata} rata po {rataMaticne}"
     },
     {
       "id": "t0e7a66",
@@ -174,8 +174,8 @@
       "tekst": "štedite {popustPrenatalni}"
     },
     {
-      "id": "td48f0c",
-      "tekst": ": {cenaMaticnePopust}, ili 12 rata po {rataMaticnePopust}"
+      "id": "t2d5870",
+      "tekst": ": {cenaMaticnePopust}, ili {brojRata} rata po {rataMaticnePopust}"
     },
     {
       "id": "t2de80b",

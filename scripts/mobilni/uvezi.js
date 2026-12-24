@@ -37,6 +37,7 @@ const OZNAKE = [
 const CENE = [
   [/(?<![\d.,])490[ \u00a0]€/g, "{cenaTrio}"], [/(?<![\d.,])590[ \u00a0]€/g, "{cenaKvartet}"], [/(?<![\d.,])690[ \u00a0]€/g, "{cenaPlus}"],
   [/(?<![\d.,])790[ \u00a0]€/g, "{cenaSymphony}"], [/(?<![\d.,])1\.980[ \u00a0]€/g, "{cenaMaticne}"],
+  [/(?<![\d.,])12(?= rata| ×)/g, "{brojRata}"], [/13\.140(?=[ \u00a0]RSD)/g, "{taksa}"],
   [/263,33[ \u00a0]€/g, "{rataSymphony}"], [/(?<![\d.,])165[ \u00a0]€/g, "{rataMaticne}"], [/(?<![\d.,])1\.680[ \u00a0]€/g, "{cenaMaticnePopust}"], [/(?<![\d.,])140[ \u00a0]€/g, "{rataMaticnePopust}"],
   [/Ušteda 600[ \u00a0]€/g, "{ustedaAkcija}"], [/(?<![\d.,])1\.380[ \u00a0]€/g, "{cenaAkcija}"], [/(?<![\d.,])120[ \u00a0]€/g, "{cenaSet}"],
   [/((?:popusta? od|štedite|−)[ \u00a0]?)300[ \u00a0]€/g, "$1{popustPrenatalni}"], [/(\+|doplaćuje[ \u00a0])300[ \u00a0]€/g, "$1{cenaToti}"],

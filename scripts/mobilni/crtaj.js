@@ -37,6 +37,7 @@ export function podaci() {
       telefonLink: k.telefonLink, lekariLink: k.lekariLink, ginekoloziLink: k.ginekoloziLink, satiOdDo: "od " + k.radnoVreme.replace(/^\D+/, "").replace("–", " do "),
       adresa: k.adresa, mesto: k.mesto, radnoVreme: k.radnoVreme, radnoVremeSati: k.radnoVreme.replace(/^\D+/, ""), rataSymphony: formatirajEvre(cena("Symphony") / 3),
       cenaTrio: formatirajEvre(cena("Trio")), cenaKvartet: formatirajEvre(cena("Kvartet")), cenaPlus: formatirajEvre(cena("Plus")), cenaSymphony: formatirajEvre(cena("Symphony")),
+      brojRata: String(rata), taksa: formatirajEvre(mc.obracun.doplate.find((d) => d.valuta === "RSD").iznos).replace(/\s*€/, ""),
       cenaMaticne: formatirajEvre(paket20), rataMaticne: formatirajEvre(paket20 / rata), cenaMaticnePopust: formatirajEvre(paket20 - popust), rataMaticnePopust: formatirajEvre((paket20 - popust) / rata),
       cenaAkcija: lp.cena.cena, ustedaAkcija: lp.cena.usteda, cenaSet: formatirajEvre(set), popustPrenatalni: formatirajEvre(popust), cenaToti: formatirajEvre(mc.toti.cena),
     },

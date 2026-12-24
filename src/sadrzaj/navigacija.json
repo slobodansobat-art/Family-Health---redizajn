@@ -81,7 +81,7 @@
           { "naziv": "Pregled", "opis": "Šta je važno, i kada", "link": "/trudnoca-i-beba/" },
           { "naziv": "Harmony", "opis": "od {cenaTrio}", "link": "/trudnoca-i-beba/harmony/" },
           { "naziv": "Symphony", "opis": "{cenaSymphony}, svi hromozomi", "link": "/trudnoca-i-beba/symphony/" },
-          { "naziv": "Matične ćelije", "opis": "{cenaMaticne} ili 12 rata", "link": "/maticne-celije/" },
+          { "naziv": "Matične ćelije", "opis": "{cenaMaticne} ili {brojRata} rata", "link": "/maticne-celije/" },
           { "naziv": "Zdravo mama", "opis": "Besplatna škola za trudnice", "link": "/skola-za-trudnice/" }
         ]
       }

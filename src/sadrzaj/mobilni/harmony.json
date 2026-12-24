@@ -174,8 +174,8 @@
       "tekst": "{cenaMaticnePopust}"
     },
     {
-      "id": "tf2840d",
-      "tekst": "umesto {cenaMaticne}, ili 12 rata po {rataMaticnePopust}, bez kamate, uz Banca Intesa kartice."
+      "id": "tdefd8e",
+      "tekst": "umesto {cenaMaticne}, ili {brojRata} rata po {rataMaticnePopust}, bez kamate, uz Banca Intesa kartice."
     },
     {
       "id": "t8f6e2d",
