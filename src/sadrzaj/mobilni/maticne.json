@@ -62,16 +62,16 @@
       "tekst": "sačuvanih ćelija, uz TotiCyte obradu"
     },
     {
-      "id": "t4a241c",
-      "tekst": "5 delova"
+      "id": "tf1f438",
+      "tekst": "4 odeljka"
     },
     {
       "id": "tc3da08",
       "tekst": "pa se odmrzava samo koliko treba"
     },
     {
-      "id": "t255e13",
-      "tekst": "2 lokacije"
+      "id": "t49c109",
+      "tekst": "Mogućnost čuvanja na 2 lokacije"
     },
     {
       "id": "t2fb4a1",
@@ -554,16 +554,16 @@
       "tekst": "Može li uzorak da se koristi više puta?"
     },
     {
-      "id": "p4a241c",
-      "tekst": "5 delova"
+      "id": "pf1f438",
+      "tekst": "4 odeljka"
     },
     {
-      "id": "p9ae1c1",
-      "tekst": "odmrzava se deo po deo"
+      "id": "p2771d5",
+      "tekst": "odmrzava se jedan po jedan"
     },
     {
-      "id": "p994490",
-      "tekst": "Uzorak delimo u pet delova, pa se odmrzava samo onoliko koliko terapija zahteva. Ostatak ostaje sačuvan za kasnije."
+      "id": "p8ec643",
+      "tekst": "Uzorak delimo u četiri odeljka, pa se odmrzava samo onoliko koliko terapija zahteva. Ostatak ostaje sačuvan za kasnije."
     },
     {
       "id": "p8bc238",
@@ -574,12 +574,12 @@
       "tekst": "2 lokacije"
     },
     {
-      "id": "p7a403f",
-      "tekst": "uz osiguranje za slučaj bankrota"
+      "id": "pd9548b",
+      "tekst": "mogućnost čuvanja, uz osiguranje za slučaj bankrota"
     },
     {
-      "id": "p62aa76",
-      "tekst": "Banka Cells4Life u Velikoj Britaniji čuva delove uzorka na dve lokacije. Banka i sama potpisuje vaš ugovor i osigurana je za slučaj bankrota."
+      "id": "p2dcbff",
+      "tekst": "Banka Cells4Life u Velikoj Britaniji nudi mogućnost čuvanja uzorka na dve lokacije. Banka i sama potpisuje vaš ugovor i osigurana je za slučaj bankrota."
     },
     {
       "id": "pd02783",
@@ -754,12 +754,12 @@
       "tekst": "Čuvanje na –196 °C"
     },
     {
-      "id": "pcda53f",
-      "tekst": "U pet delova, na dve lokacije"
+      "id": "pc42bc3",
+      "tekst": "U 4 odeljka, uz mogućnost čuvanja na 2 lokacije"
     },
     {
-      "id": "p0a7085",
-      "tekst": "Uzorak je podeljen u pet delova i čuva se na –196 °C, na dve lokacije banke Cells4Life. Kada zatreba, odmrzava se samo onoliko koliko je potrebno."
+      "id": "p4c9451",
+      "tekst": "Uzorak je podeljen u četiri odeljka i čuva se na –196 °C, uz mogućnost čuvanja na dve lokacije banke Cells4Life. Kada zatreba, odmrzava se samo onoliko koliko je potrebno."
     },
     {
       "id": "p672ad4",
@@ -806,12 +806,12 @@
       "tekst": "Do tri puta više, uz TotiCyte"
     },
     {
-      "id": "pa76353",
-      "tekst": "Da, odmrzava se deo po deo"
+      "id": "p3b7527",
+      "tekst": "Da, čuva se u 4 odeljka"
     },
     {
-      "id": "pd7c652",
-      "tekst": "Na dve lokacije, uz osiguranje"
+      "id": "p95806c",
+      "tekst": "Moguće na 2 lokacije, uz osiguranje"
     },
     {
       "id": "p4598e1",

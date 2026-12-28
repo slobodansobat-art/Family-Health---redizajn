@@ -72,8 +72,8 @@
     "napomena": "",
     "mestoZaFoto": "Mesto za fotografiju",
     "lista": [
-      { "kljuc": "jakovljevic", "ime": "dr Predrag Jakovljević", "zvanje": "specijalista ginekologije i akušerstva", "tema": "Trudnoća i porođaj", "slika": "", "slikaOpis": "dr Predrag Jakovljević" },
       { "kljuc": "antovic", "ime": "dr Aleksandar Antović", "zvanje": "specijalista interne medicine", "tema": "Matične ćelije iz pupčanika [potvrditi temu]", "slika": "", "slikaOpis": "dr Aleksandar Antović" },
+      { "kljuc": "jakovljevic", "ime": "dr Predrag Jakovljević", "zvanje": "specijalista ginekologije i akušerstva", "tema": "Trudnoća i porođaj", "slika": "", "slikaOpis": "dr Predrag Jakovljević" },
       { "kljuc": "zdjelar", "ime": "dr Snežana Zdjelar", "zvanje": "specijalista pedijatrije", "tema": "Najčešća pitanja za pedijatra", "slika": "", "slikaOpis": "dr Snežana Zdjelar" },
       { "kljuc": "dimic", "ime": "Zorica Dimić", "zvanje": "patronažna sestra", "tema": "Nega bebe u prvim danima [potvrditi temu]", "slika": "", "slikaOpis": "Zorica Dimić" },
       { "kljuc": "oketic", "ime": "dr Katarina Oketić", "zvanje": "specijalista anesteziologije", "tema": "Anestezija na porođaju [potvrditi temu]", "slika": "", "slikaOpis": "dr Katarina Oketić" },

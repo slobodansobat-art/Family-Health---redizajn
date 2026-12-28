@@ -126,13 +126,13 @@
       {
         "ikona": "odeljci",
         "naslov": "Više odeljaka, više fleksibilnosti",
-        "tekst": "Uzorak se čuva u pet odvojenih delova. Ako zatreba, odmrzava se samo potreban deo, a ostatak ostaje sačuvan za kasnije.",
-        "napomena": "[potvrditi broj odeljaka i uslove korišćenja]"
+        "tekst": "Uzorak se čuva u četiri odvojena odeljka. Ako zatreba, odmrzava se samo potreban odeljak, a ostatak ostaje sačuvan za kasnije.",
+        "napomena": "[potvrditi uslove korišćenja]"
       },
       {
         "ikona": "banka",
         "naslov": "Banka Cells4Life, Velika Britanija",
-        "tekst": "Uzorak se čuva u specijalizovanoj banci sa dugogodišnjim iskustvom, uz licencu britanske agencije HTA. Delovi uzorka čuvaju se na dve lokacije.",
+        "tekst": "Uzorak se čuva u specijalizovanoj banci sa dugogodišnjim iskustvom, uz licencu britanske agencije HTA. Postoji i mogućnost čuvanja na 2 lokacije.",
         "napomena": "[dodati: procenat iskorišćenih uzoraka]"
       }
     ],

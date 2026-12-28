@@ -42,8 +42,8 @@ class Strana extends Osnova {
 
     const bData = [
       { q: T("p3c6c20"), big: T("p345658"), cap: T("p14a7fb"), a: T("pf460d3") },
-      { q: T("pf4b587"), big: T("p4a241c"), cap: T("p9ae1c1"), a: T("p994490") },
-      { q: T("p8bc238"), big: T("p255e13"), cap: T("p7a403f"), a: T("p62aa76") },
+      { q: T("pf4b587"), big: T("pf1f438"), cap: T("p2771d5"), a: T("p8ec643") },
+      { q: T("p8bc238"), big: T("p255e13"), cap: T("pd9548b"), a: T("p2dcbff") },
       { q: T("pd02783"), big: 'HTA', cap: T("pe75a96"), a: T("p4c27e0") },
       { q: T("p89abd4"), big: T("p4997c2"), cap: T("p00c7ee"), a: T("pe8abf0") },
       { q: T("p597855"), big: T("pa0bef2"), cap: T("pd47206"), a: T("p7bd8bb") }
@@ -67,7 +67,7 @@ class Strana extends Osnova {
       { when: T("paad6d6"), title: T("p0fd066"), head: T("pcdcea1"), text: T("p71bf2d"), facts: [T("padae4d"), T("p92e3b5")] },
       { when: T("p8da221"), title: T("p4a8a06"), head: T("pb96edd"), text: T("pf13b68"), facts: [T("p8a3ed7"), T("pea0e5a")] },
       { when: T("pae5aa5"), title: T("p2fd41e"), head: T("pecf49f"), text: T("p525e6c"), facts: [T("p4302e7"), T("pb557ba")] },
-      { when: T("p77a697"), title: T("p009843"), head: T("pcda53f"), text: T("p0a7085"), facts: [T("p672ad4"), T("pcce490")] }
+      { when: T("p77a697"), title: T("p009843"), head: T("pc42bc3"), text: T("p4c9451"), facts: [T("p672ad4"), T("pcce490")] }
     ];
     const si = this.state.step;
     const steps = stepData.map((d, i) => ({
@@ -92,7 +92,7 @@ class Strana extends Osnova {
 
     return {
       setPut: FHM.put,
-      packs, summary, faqA: faqs.slice(0, 4), faqB: faqs.slice(4), bank: bData.map((q, i) => ({ ...q, odg: [T("p6867a9"), T("pa76353"), T("pd7c652"), T("p4598e1"), T("pf86ce5"), T("pfc6a3c")][i] })), yes: true, wKasno: w >= 38, wNaVreme: w < 38, wStop: 'calc(14px + (100% - 28px) * ' + ((w - 12) / 30).toFixed(3) + ')', paketText: summary.title,
+      packs, summary, faqA: faqs.slice(0, 4), faqB: faqs.slice(4), bank: bData.map((q, i) => ({ ...q, odg: [T("p6867a9"), T("p3b7527"), T("p95806c"), T("p4598e1"), T("pf86ce5"), T("pfc6a3c")][i] })), yes: true, wKasno: w >= 38, wNaVreme: w < 38, wStop: 'calc(14px + (100% - 28px) * ' + ((w - 12) / 30).toFixed(3) + ')', paketText: summary.title,
       bqs, ba: { q: bData[bq].q, big: bData[bq].big, cap: bData[bq].cap, a: bData[bq].a, n: bq + 1 },
       bCls: this.state.bflip ? 'fh-pb' : 'fh-pa',
       seenText: T("p1a8bc8") + seen.length + T("p5f4800"),
