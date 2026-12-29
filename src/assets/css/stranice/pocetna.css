@@ -77,13 +77,16 @@
 /* --- Onko deo -------------------------------------------------------------- */
 .pocetna-hero__mreza {
   position: absolute; right: -130px; top: 30px; width: 560px; height: 560px;
-  transition: transform 1s var(--prelaz);
+  transition: transform 1s var(--prelaz), opacity .45s ease;
 }
+.pocetna-hero__mreza canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .pocetna-hero__deo--onko.je-prosiren .pocetna-hero__mreza { transform: scale(1.18) translateX(-60px); }
 /* Tekst uvek iznad mreže (tačke ne smeju da prekriju slova) */
 .pocetna-hero__deo--onko .pocetna-hero__osnovno, .pocetna-hero__deo--onko .pocetna-hero__dodatno { z-index: 1; }
 /* Uži laptop: panel je uži, pa se mreža pomera udesno i stišava */
 @media (min-width: 960px) and (max-width: 1279px) { .pocetna-hero__mreza { right: -230px; opacity: .7; } }
+/* Kad je spisak otvoren, mreža se utiša da bi beli tekst preko nje bio čitljiv */
+@media (min-width: 960px) { .pocetna-hero__deo--onko.je-prosiren .pocetna-hero__mreza { opacity: .22; } }
 
 .pocetna-hero__deo--onko .pocetna-hero__osnovno { left: 52px; top: 52px; bottom: 44px; width: var(--onko-baza); gap: 22px; }
 .pocetna-hero__deo--onko .pocetna-hero__nadnaslov { color: var(--ljubicasta-400); }

@@ -1,11 +1,12 @@
 /* =============================================================================
-   ONKO MREŽA: animacija u uvodu Onkogenetike, nacrtana na <canvas>
+   ONKO MREŽA: animacija u uvodu Onkogenetike i na početnoj, nacrtana na <canvas>
    -----------------------------------------------------------------------------
    Belo jezgro, niti i tačke koje se izviju iz sredine; zatim prsten polako
    prelazi sa tačke na tačku. T = x, y, veličina, boja, ima li nit.
    Isti crtež je na kanvasu (desktop i mobilni). Kad je u uređaju uključeno
    "smanji pokrete", prikazuje se mirna slika.
-   Oznake: src/_includes/sekcije/onkogenetika/hero.njk (data-onko-mreza)
+   Oznake: src/_includes/sekcije/onkogenetika/hero.njk i pocetna/hero.njk
+   (data-onko-mreza). Na početnoj ponovni ulazak pokreće pocetna.js.
    ========================================================================== */
 (function () {
   "use strict";

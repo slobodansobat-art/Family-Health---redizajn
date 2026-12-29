@@ -5,7 +5,8 @@
     Bez JS-a oba dela ostaju u osnovnom stanju (svi glavni linkovi rade).
     Mobilni: dve kartice jedna ispod druge, bez širenja.
     Sadržaj: stranice.pocetna.hero   ·   Stil: css/stranice/pocetna.css
-    Ponašanje: js/stranice/pocetna.js ([data-pocetna-hero]) -#}
+    Ponašanje: js/stranice/pocetna.js ([data-pocetna-hero])
+    Mreža u onko delu: js/stranice/onko-mreza.js (ista kao na Onkogenetici) -#}
 {%- from "makroi/osnovni.njk" import slika -%}
 {%- set d = stranice.pocetna.hero -%}
 {%- set o = d.onko -%}
@@ -26,7 +27,7 @@
 
       {#- ===== Onkogenetika ===== #}
       <div class="pocetna-hero__deo pocetna-hero__deo--onko" data-deo="onko">
-        <div class="pocetna-hero__mreza" aria-hidden="true" data-pocetna-mreza>{% onkoMreza "pocetna" %}</div>
+        <div class="pocetna-hero__mreza" aria-hidden="true" data-pocetna-mreza><canvas data-onko-mreza></canvas></div>
 
         {#- Osnovni sadržaj #}
         <div class="pocetna-hero__osnovno">

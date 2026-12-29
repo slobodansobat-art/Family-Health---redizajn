@@ -33,9 +33,8 @@
       });
       // Svaki ulazak u onko deo ponovo pokreće formiranje mreže (kao u skici)
       if (mreza && deo.classList.contains("pocetna-hero__deo--onko")) {
-        mreza.classList.add("ponovo");
-        void mreza.offsetWidth; // osvežavanje, da animacija krene ispočetka
-        mreza.classList.remove("ponovo");
+        var crtez = mreza.querySelector("canvas");
+        if (crtez && crtez.ponovo) crtez.ponovo(); // tek kad se prethodni ulazak završi
       }
     }
 
